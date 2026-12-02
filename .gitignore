@@ -2,3 +2,7 @@
 /*/*
 !/modding/**
 !/*/.gitkeep
+!/ascensions-site/**
+/ascensions-site/__pycache__/
+/ascensions-site/dist/data.js
+/ascensions-site/dist/icons/

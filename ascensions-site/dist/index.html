@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Epic Encounters Ascension &amp; Artifact Searcher</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="data.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="masthead">
+      <div>
+        <h1>Epic Encounters</h1>
+        <p id="version"></p>
+      </div>
+      <nav aria-label="Reference pages">
+        <a id="ascensions-link" href="?">Ascensions</a>
+        <a id="artifacts-link" href="?view=artifacts">Artifacts</a>
+      </nav>
+    </div>
+    <form role="search" id="search-form">
+      <label class="visually-hidden" for="query">Keyword search</label>
+      <input type="search" id="query" placeholder="Keyword search…" autocomplete="off">
+      <output id="results" aria-live="polite"></output>
+    </form>
+  </header>
+  <div class="layout" id="layout">
+    <aside id="sidebar" hidden>
+      <details open>
+        <summary>Clusters</summary>
+        <label class="visually-hidden" for="cluster-query">Cluster search</label>
+        <input type="search" id="cluster-query" placeholder="Cluster search…" autocomplete="off">
+        <nav id="clusters" aria-label="Ascension clusters"></nav>
+      </details>
+    </aside>
+    <main id="content">
+      <p id="empty" hidden>No results.</p>
+      <noscript>Enable JavaScript to browse the local reference.</noscript>
+    </main>
+  </div>
+  <dialog id="keyword-dialog" aria-labelledby="keyword-name">
+    <form method="dialog"><button type="submit">Close</button></form>
+    <h2 id="keyword-name"></h2>
+    <div id="keyword-description"></div>
+  </dialog>
+  <footer>Adapted from <a href="https://github.com/marrollar/DoS2_EE_AscensionsSearcher">marrollar’s Ascension and Artifact Searcher</a>.</footer>
+</body>
+</html>
