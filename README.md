@@ -46,3 +46,13 @@ Git 忽略原始包、解包文件、打包成品以及网站生成的 `dist/dat
 新建插件时生成新 UUID，并让 `meta.lsx` 的 `Folder` 与 `Mods/` 下的目录名一致。每个插件使用独立的 `ModTable`。更新已有插件时沿用其 UUID。
 
 运行打包和安装脚本后，在游戏的模组菜单中启用 `Epic Encounters: Core Systems` 和 `EEHelloWorld`，然后进入测试存档。在 Script Extender 控制台查找 `[EEHelloWorld] Loaded`。如需开启控制台，在游戏的 `DefEd/bin/OsirisExtenderSettings.json` 中设置 `"CreateConsole": true` 后重启游戏。[控制台设置](https://github.com/Norbyte/ositools#configuration)
+
+## EE 简体中文 Add-on
+
+`EEChineseLocalization` 依赖英文 Core Systems 1.3.5.8 和 Origins 1.0.6.6。安装汉化 `.pak` 后，将游戏语言设为简体中文，按 Core Systems、Origins、汉化 Add-on 的顺序启用。
+
+重新生成时，先用 `unpack-ee.cmd` 准备英文包资源，再用 Divine 把 `resource/EE 161 中文版/Epic_Encounters_Core v1358.pak` 解包到 `unpacked/.ee161-core/`。运行 `py -3 scripts/localization/build.py`，随后运行 `pack-mod.cmd` 并选择 `EEChineseLocalization`。项目内若使用便携 .NET 8，在运行 Divine 和打包前将当前 PowerShell 的 `DOTNET_ROOT` 指向该运行时目录。
+
+定稿术语来自 [EE 译名校对表](EE%20译名校对表.md)。单条补译和旧译修正维护在 [additional.tsv](scripts/localization/additional.tsv)。构建时生成 [新增译文清单](EE%20汉化新增译文.md) 和 Add-on 资源。
+
+游戏内可用测试档抽查「源力注能」技能、飞升「天马」星簇、「风暴之眼」神器、Origins 的「酸蚀孢子」、游戏日志和四种词条融合失败提示。退出测试档后关闭汉化，再用同一测试档核对原包文本。

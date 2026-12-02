@@ -1,0 +1,179 @@
+# 一行一个文本键，以 Tab 分隔键和译文。换行使用 <br>。
+AMER_Versioning_Downgrade	<font color="ebc808" size="26" face="Averia Serif">史诗遭遇</font><br><p align="left"> <font color="c80030">警告！</font> 当前模组版本低于此存档使用的版本。请先安装最新版，再继续游戏。
+h0580f26cg207fg494cgbe80g9d468b0c4996	<font size="22" color="D7001F">请停止！</font><br>游戏未能生成有效的剧情数据，模组无法运行。可能是游戏版本过旧或模组设置有误。如果启用了需要 Norbyte 脚本扩展器的模组，也请确认已安装扩展器。
+h1145733eg9ec6g4f50ga44bg313f8a4e1cb2	<font size="22" color="D7001F">请停止！</font><br>游戏未能生成有效的剧情数据，模组无法运行。可能是游戏版本过旧或模组设置有误。如果启用了需要 Norbyte 脚本扩展器的模组，也请确认已安装扩展器。
+h966d6fabgc29cg4602gad0dg0c50f9418e24	<font size="22" color="D7001F">请停止！</font><br>游戏未能生成有效的剧情数据，模组无法运行。可能是游戏版本过旧或模组设置有误。如果启用了需要 Norbyte 脚本扩展器的模组，也请确认已安装扩展器。
+h7fed35c0g8587g4a61g8b8dg510daa3777a1	此角色已被附身。
+h6c4d2dd4g9217g4f8dg88e5gece3947fcd46	生命值决定你在死亡前能承受多少伤害，也影响敌人对你施加重创或蹂躏的难度。<br><br><font color="a8a8a8" face="Averia Serif">默认情况下，每累积承受相当于总生命值7.5%的物理或魔法伤害，分别获得1层重创或蹂躏。未达阈值的伤害会继续累积，直至达到阈值。</font>
+Glyph Signal	符记信号
+Stats_AMER_FearAura	恐惧
+Stats_AMER_Story_Immobile	致残
+CON_Herb_Drudanae_Quest	德鲁丹草
+| Ancient Eternal Blade |	古老永恒之刃
+Lightning flashes from this ancient blade, crackling around the wielder's arm with fiery splendour.	这把古老的剑刃上闪着雷光，炽烈的电弧噼啪作响，缠绕在持剑者的手臂上。
+Cone_Quest_DispelIllusion_Description	驱散苍白人设置的隐身和幻象。
+Cone_Quest_QsLaboratory_MustardGasTurret_Description	向前方喷吐毒液，造成[1]伤害。
+Cone_Quest_DispelIllusion_DisplayName	驱散幻象
+Cone_Quest_TreasuryOfTheOne_TurretCone_DisplayName	石化重压
+Cone_Quest_QsLaboratory_DiseaseTurret_DisplayName	未知气体
+Cone_Quest_QsLaboratory_SpiritVisionTurret_DisplayName	未知气体
+Cone_Quest_QsLaboratory_MustardGasTurret_DisplayName	毒液喷射
+Cone_Quest_QsLaboratory_MustardGasTurret_StatsDescription	圆锥角度：[3]<br>长度：[2]
+Projectile_Quest_ThrowingKnife_Braccus_Description	向敌人投掷一把飞刀，造成[1]伤害。可以触发背刺！
+Projectile_QUEST_Grenade_Lute_Description	弹奏鲁特琴。
+Projectile_QuestLightningThrow_Description	疯女巫在她的游戏中会用到这一招。
+Projectile_Quest_EnemyLaunchVoidlingHatchlingForward_Description	向前投掷一只虚空幼体。
+Projectile_Quest_RC_DW_HiddenTinkerer_Grenade_Molotov_Strong_Description	这个看似无害的瓶子会在[2]半径内造成[1]伤害。
+Projectile_Quest_KrakenRay_DisplayName	原初之火
+Projectile_QuestLightningThrow_DisplayName	闪电追逐
+Projectile_Quest_RC_MIL_WinterBuff_DisplayName	寒冬祝福
+Projectile_Quest_RC_MIL_AutumnBuff_DisplayName	秋日祝福
+Projectile_Quest_RC_MIL_SpringBuff_DisplayName	春日祝福
+Projectile_Quest_RC_MIL_SummerBuff_DisplayName	盛夏祝福
+Projectile_Quest_CoS_PortalMaster_Channeling_DisplayName	来自深渊的呼唤
+Projectile_Quest_Kraken_Tentacle_Water_DisplayName	触须尖刺
+Projectile_Quest_ExecuteMeistr_DisplayName	异界飞弹
+Projectile_Quest_EnemyLaunchVoidlingHatchlingForward_DisplayName	召唤虚空幼体
+Projectile_Quest_RC_DW_HiddenTinkerer_Grenade_Molotov_Strong_DisplayName	燃烧瓶
+Projectile_Quest_KrakenRay_Poison_DisplayName	深渊吐息
+Projectile_Quest_KrakenRay_Lightning_DisplayName	远古雷霆
+Projectile_Quest_KrakenRay_Water_DisplayName	深渊之水
+Shout_QUEST_PlayLute_Description	弹奏鲁特琴。
+Shout_Quest_LadyVengeanceBoon_Description	鼓舞周围的队友，提高他们的主要属性。
+Shout_Quest_FireImmunityAura_Description	烈焰之舌保护你，立即攻击靠近的敌人。
+Shout_Quest_PromiseBreak_Description	解除你对神王立下的誓约。
+Shout_Quest_DallisDragonForm_Description	化为龙形，切换种族天赋、技能和标签。
+Shout_QUEST_PlayLute_DisplayName	鼓舞
+Shout_Quest_LadyVengeanceBoon_DisplayName	复仇
+Shout_Quest_FireImmunityAura_DisplayName	火焰免疫光环
+Shout_Quest_SpreadingPlague_DisplayName	空气传播的瘟疫
+Shout_Quest_PromiseBreak_DisplayName	破誓
+Shout_Shout_CAS01_CauseMadness_DisplayName	哗变
+Shout_Quest_DallisDragonForm_DisplayName	化身为龙
+Shout_QUEST_PlayLute_StatsDescription	范围：[1]<br>鼓舞使目标的力量、敏捷、能力和体质各提高1点。
+Shout_Quest_LadyVengeanceBoon_StatsDescription	范围：[1]<br>鼓舞使目标的力量、敏捷、能力和体质各提高1点。
+QUEST_REVERED_Description	你感受到了队友为你祈祷所带来的力量。
+QUEST_FEAR_AURA_Description	这个生物散发出令人绝望和恐惧的压迫光环。
+AMER_EG_BRACCUSIMMORTAL_Description	布拉克斯操控着海怪。只要海怪还活着，他就不会死亡。
+AMER_EG_KRAKENSUMMON_Description	每有一条附肢被杀死，海怪便受到其最大生命值25%的不可抵抗物理和雷电伤害。<br>如果该附肢是首领，伤害提高50%。
+QUEST_REVERED_DisplayName	受敬仰
+AMER_FEARAURA_DisplayName	恐惧
+QUEST_FEAR_AURA_DisplayName	恐惧光环
+AMER_EG_BRACCUSIMMORTAL_DisplayName	不死
+AMER_STORY_IMMOBILE_DisplayName	致残
+AMER_EG_KRAKENSUMMON_DisplayName	虚空附肢
+VEILED_UNDEAD_Description	你身上的衣物掩盖了你的亡灵身份，周围的人无法察觉。
+VEILED_UNDEAD_DisplayName	伪装的亡灵
+Target_Quest_PurgeCharacter_Description	清除目标角色自身的秘源。
+Target_Quest_SummonTheDoctor_Description	召唤医生。
+Target_Quest_CorneredSourcerer_LavaPortal_Description	打开通往熔岩位面的传送门。
+Target_Quest_ARX_FishBarrel_Description	通知医生，他的鱼已经备好。
+Target_Target_Vulture_BlindPeck_Description	使附近的目标带电和目眩，造成[2]伤害。
+Target_Vulture_BlindPeck_Description	使附近的目标带电和目眩，造成[2]伤害。
+Target_Quest_PurgeCharacter_DisplayName	净化
+Target_Quest_SummonTheDoctor_DisplayName	召唤医生
+Target_Quest_CorneredSourcerer_LavaPortal_DisplayName	熔岩传送门
+Target_Quest_Possess_DisplayName	附身
+Target_Quest_ARX_FishBarrel_DisplayName	医生的鱼
+Target_Target_Vulture_BlindPeck_DisplayName	啄眼
+Target_Vulture_BlindPeck_DisplayName	啄眼
+Target_Quest_PurgeCharacter_StatsDescription	范围：[1]
+Teleportation_Quest_Doctor_AllyResurrect_Description	阿德拉玛利克调动无穷的恶魔精华，复活他的神谕者盟友。
+Teleportation_Quest_Doctor_AllyResurrect_DisplayName	恶魔复生
+Teleportation_Quest_Doctor_AllyResurrect_StatsDescription	范围：[1]
+Zone_Quest_EnemyTentacleSweep_Description	触须猛击！
+Zone_Quest_EnemyTentacleSweep_DisplayName	触须猛击
+Jump_DEV06_DevourerJump_Description	使自己加速，然后传送远离危险。
+Jump_DEV06_DevourerJump_StatsDescription	范围：[1]
+Jump_CON03_ShamblingRetreat_DisplayName	迅速掘地
+Jump_HorrorRetreat_DisplayName	战术位移
+Jump_VUL02_VultureJump_DisplayName	秃鹫滑翔
+Jump_VUL02_VultureJump_Description	使自己加速，然后传送远离危险。
+Jump_VUL02_VultureJump_StatsDescription	范围：[1]
+Projectile_CON00_ContaminationSpore_DisplayName	腐蚀汁液
+Projectile_CON00_ContaminationSpore_Description	挤压孢子，喷出酸液造成[1]伤害。
+Projectile_CON00_ContaminationSpore_Flawed_DisplayName	腐蚀汁液
+Projectile_CON00_ContaminationSpore_Flawed_Description	挤压孢子，喷出酸液造成[1]伤害。
+Projectile_CON02_Flower_AcidBall_DisplayName	酸蚀孢子
+Projectile_CON00_SetBonus_Description	射出充满腐蚀性酸液的孢子，总计造成[1]伤害。
+Shout_CAS03_CaptainSummon_DisplayName	船长号令
+Shout_CAS03_CaptainSummon_Description	使周围的敌人因恐惧而逃跑。
+Shout_CAS03_CaptainSummon_StatsDescription	半径：[1]
+Shout_CAS03_CaptainEscape_DisplayName	迅捷机动
+Shout_CAS03_CaptainEscape_Description	对范围内的敌人造成[1]伤害。施法者获得光环，对敌人施加缄默和窒息。
+Shout_CON00_ActivateSpores_Description	念出咒语，引爆附近所有污染孢子，造成伤害并释放毒雾。
+Shout_DEV06_ConsumeSpirits_Description	你的目光穿透回音之厅的帷幕。
+Shout_DEV06_EtherealPrison_DisplayName	灵体牢狱
+Shout_DEV06_EtherealPrison_Description	使周围的敌人因恐惧而逃跑。
+Shout_DEV06_EtherealPrison_StatsDescription	半径：[1]
+Shout_DEV06_RealityTear_DisplayName	现实裂隙
+Shout_DEV06_RealityTear_Description	施展一次旋风攻击，对周围命中的敌人造成[1]伤害。
+Shout_CAS01_CauseMadness_DisplayName	哗变
+Target_Vulture_ConsumeCorpse_DisplayName	吞噬祭品
+Target_Vulture_ConsumeCorpse_Description	吞噬一具尸体，恢复生命值并使伤害提高[1]%。
+Target_Vulture_BlindPeck_StatsDescription	范围：[1]<br>眩晕使目标无法移动或行动。
+Target_Vulture_EnemyConsumeCorpse_DisplayName	吞噬祭品
+Target_Vulture_EnemyConsumeCorpse_Description	吞噬一具尸体，恢复生命值并提高伤害。获得1点秘源。
+Target_CON00_ScionsCurse_DisplayName	后裔诅咒
+Target_CON00_ScionsCurse_Description	降低目标[1]物理护甲，并施加酸蚀。
+Target_CON03_HelmetCharm_DisplayName	污染
+Target_CON03_HelmetCharm_Description	降低目标[1]物理护甲，并施加酸蚀。
+Target_DEV06_CauseMadness_DisplayName	疯狂凝视
+Origins/AMER_ORI_MeditateGranted.lsj	感觉……不太一样了。
+
+# 三列条目用精确子串修订旧译，保留该条目的其他格式和内容。
+Cone_SteamLance_Description	生成净化的蒸汽，移除[4]度[3]长的锥形范围之内队友的虚弱，脆弱，易碎状态。同时治疗队友[1]，对会因治疗收到伤害的敌人造成[1]和[2]。	产生净化蒸汽，移除[4]度、长[3]的锥形范围内队友的虚弱、脆弱、易碎和瘟疫。在3回合内为队友及会因治疗受伤的敌人提供[1]治疗，并对敌人造成[2]。
+Projectile_LaunchOilBlob_Description	移动中在[1]半径范围内制造油性地表	移动时制造半径1m的油面
+Projectile_LaunchOilBlob_Description	死亡后，黑色凝胶一分为二，之后不再分裂且不计入召唤物数量。	黑色凝胶死亡时触发两次基础效果，并分裂成两只凝胶。分裂后的凝胶不会再次分裂，也不计入召唤上限。
+Projectile_Grenade_Flashbang_Description	半径为[2]	半径为[1]
+Rain_Water_Empowered_Description	对敌人造成[1]	对敌人造成[2]
+Target_Curse_Description	[3]%闪避几率以和	[3%]闪避率和
+Target_Restoration_Description	立即治疗[1]，之后每回合恢复[1]。	立即恢复[1]，之后每回合恢复等量生命值。
+Target_BlackShroud_Empowered_Description	亵渎目标位置，制造一具尸体，并对[2]范围内的所有角色施加2回合目眩III，在目标位置制造一具尸体。	亵渎目标位置，对[2]范围内所有角色造成[1]并施加最高III级的目眩，持续2回合。同时在目标位置制造一具尸体。
+Target_Equalize_Description	将目标区域里的角色和非图腾召唤物的生命值和护甲百分比汇总，在每个目标上重新分配20%的生命值和护甲	平衡目标位置半径[1]内角色及非图腾召唤物的生命值和护甲比例，向每个目标分配或从其扣除至多20%的生命值和护甲
+h3886606fg0cc0g49b9g9bbcg3ea8baa4c040	当你站在相应的元素地形上时，降低相应的元素学派技能的行动力花费[2]AP，技能最少需要花费1AP（当站在相应的元素地形上）。	站在与法术元素相同的地表上时，[1]使法术少消耗[2]点行动点数，最低消耗1点。
+AMER_Ascension_Centurion_MUTA_EmulateDragonBlaze	消耗1层	消耗3层
+AMER_Ascension_Demolitionist_AdaptSpenderSIBoost	消耗4层	消耗3层
+AMER_Ascension_Centurion_MUTA_AdaptSpendEmulateChainLight	消耗3层	消耗4层
+AMER_UI_Ascension_Force_TheConqueror_Node_2	+1.5%)机率	+3%)几率
+AMER_UI_Ascension_Force_Wrath_Node_2	造成额外伤害，伤害值等于1%(每点	额外造成伤害。每点
+AMER_UI_Ascension_Force_Wrath_Node_2	+1%)你的最大生命值	使伤害增加相当于你最大生命值1%的数额
+AMER_UI_Ascension_Entropy_Decay_Node_4	)体质。	额外-1%)体质。
+AMER_UI_Ascension_Entropy_Decay_Node_4	秘源献祭	秘源占卜
+AMER_UI_Ascension_Entropy_Demilich_Node_2	传送4m范围内的所有尸体到你身边，如果没有足够空间传送则会失败。	将可见目标点4m内的非首领尸体传送到离你最近的可用位置，最远离你3m。空间不足时传送失败。
+AMER_UI_Ascension_Entropy_Demilich_Node_2	地表不再影响你的召唤物。	地表和云雾不再影响你的召唤物。
+AMER_UI_Ascension_KeywordDesc_Abeyance	受到115%那个数额的伤害	受到相当于该数额额外增加15%的伤害
+AMER_UI_Ascension_KeywordDesc_Defiance	在你的回合开始时被夹击了	你的回合开始时5m内有至少两名敌人
+AMER_UI_Ascension_KeywordDesc_Occultist	它会造成+10%(每层灾祸持续期间受到的重创或蹂躏+10%，最多+200%)其基础伤害。	它会造成基础伤害。目标在灾祸持续期间每承受1层重创或蹂躏，伤害提高10%，20层时最多提高200%。
+AMER_UI_Ascension_KeywordDesc_Elementalist	数额等于你拥有的元素主义者10%堆叠层数乘以10%你的最大生命值。	你每有1层元素主义者，就会受到相当于你最大生命值10%的伤害。
+AMER_UI_Ascension_Life_TheRabbit_Node_4	+5%元素抗性	+5点元素抗性
+AMER_UI_Ascension_Life_TheRabbit_Node_4.0	+5%元素抗性	+5点元素抗性
+AMER_UI_Ascension_Life_TheHind_Node_3.0	生命低于一半	生命值低于50%
+AMER_UI_Ascension_Form_TheChalice_Node_4.1	适应</font> 赋予(+2%,每1层	适应</font>的效果：每层
+AMER_UI_Ascension_Form_TheChalice_Node_4.1	增加2%)元素抗性.	使元素抗性提高2%。
+AMER_UI_Ascension_Entropy_TheHyena_Node_4.2	等于你的最大生命值3%（每击中一个敌人+3%）的伤害	伤害，每击中一名敌人就额外造成相当于你最大生命值3%的伤害
+AMER_UI_Ascension_Force_TheTiger_Node_3.0	除非范围已经超过10m	若原范围更远则保留原范围
+AMER_UI_Ascension_Inertia_TheHippopotamus_Node_2.2	每回合一次，当你激活	每轮一次，当你激活
+AMER_UI_Ascension_Inertia_TheHippopotamus_Node_2.2	 不论你当前生命值是否超过90%	，无视当前生命值。
+Projectile_BallisticShot_Description	每隔一米	每移动1m
+Shout_ElectricFence_NEW_Description	对最远的非召唤物队友	对13m内最远的非召唤物队友
+Shout_ElectricFence_NEW_Description	所有非召唤物队友施加环电结界	所有图腾以外的队友施加环电结界
+Shout_HealingTears_Description	花费所有AP。	最高天之泪没有次数限制。
+Shout_VacuumAura_Description	对在8m范围内的敌人施加缄默，同样在你或敌人回合开始时再次对其范围内的敌人施加缄默。	敌人进入8m范围时，或在你的回合开始或该敌人的回合开始时位于8m内，重新对其施加本次施法的状态。
+Shout_AMER_Benevolence_Mercy_Description	对8范围内	对8m范围内
+AMER_ARTIFACTPOWER_FAMINE_DISPLAY_Description	触发纯洁	触发匮乏
+AMER_ARTIFACTPOWER_FAMINE_DISPLAY_Description	3m半径范围内	5m范围内
+AMER_ARTIFACTPOWER_FAMINE_DisplayName	触发纯洁	触发匮乏
+AMER_EYEOFTHESTORM_Description	+2.5每点大气学派	每点大气学派额外+2.5%
+Projectile_LaunchOilBlob_Description	Catagenic Eruption	恶毒爆发
+Target_DeathsDoor_Description	获得+50%的额外抗性	最多获得+50%的额外抗性
+Target_DeathWish_Description	对你自己和目标队友	对你自己或一名目标队友
+Target_Challenge_Description	进入一场超过3回合的死亡决斗	进行一场持续3回合的生死决斗
+Target_Challenge_Description	在满血时最多可获得+50%伤害	对方生命值为100%时，最高获得+50%伤害
+h6f77e8f2g044eg44a8gacb8g64457aac8c8f	另外提升你造成重创和蹂躏的能力，你只需要造成目标5%最大生命值的伤害即可造成一层堆叠。	此外，施加重创或蹂躏所需的伤害降低相当于目标总生命值的2.5%。
+AMER_ARTIFACTPOWER_LIGHTSPIRE_DISPLAY_Description	<font size="17"><br>- 当你在被夹击时使用秘源点数，对3m范围内你可见的每个敌人施放闪电术</font>	<font size="17"><br>- 当你消耗秘源且周围5m内有至少两名敌人时，对这些敌人各施放一次闪电术。</font>
+AMER_ARTIFACTPOWER_LIGHTSPIRE_DisplayName	<font size="17"><br>- 当你在被夹击时使用秘源点数（5m内有至少两个敌人），对5m范围内你可见的每个敌人施放闪电术</font>	<font size="17"><br>- 当你消耗秘源且周围5m内有至少两名敌人时，对这些敌人各施放一次闪电术。</font>
+AMER_ARTIFACTPOWER_PARAGON_DISPLAY_Description	你的生命虚空现在对非召唤物队友激活，而非你自己，造成他们25%生命值（+4每点领袖）的伤害，最多达到65%	生命虚空现在对非召唤物队友激活，以其生命值计算基础伤害，并造成该伤害的25%（每点领袖额外+4%，最高65%）。
+AMER_ARTIFACTPOWER_PARAGON_DisplayName	你的生命虚空现在对非召唤物队友激活，而非你自己，造成他们25%生命值（+4每点领袖）的伤害，最多达到65%	生命虚空现在对非召唤物队友激活，以其生命值计算基础伤害，并造成该伤害的25%（每点领袖额外+4%，最高65%）。
+AMER_ARTIFACTPOWER_PESTILENCE_DISPLAY_Description	当一个你可见的敌人结束中毒状态，对其5m范围内的敌人造成毒素伤害并施加2回合中毒，花费1AP（反应动作）	当可见敌人的中毒状态结束时，花费1AP执行反应动作，对其重新施加2回合中毒。
+AMER_ARTIFACTPOWER_SANGUINEHARVEST_DisplayName	当你使用技能效果治疗队友时，你有5%几率（每点你投入的记忆点数+5%）激活他们的爆裂攻击，每个队友每轮一次	使用技能治疗队友时，记忆高于10点的部分每多1点，就有5%的几率为该队友激活爆裂攻击。每轮对每名队友最多触发一次。

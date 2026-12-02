@@ -70,23 +70,35 @@ function Unpack-EE {
 
         $nonce = [guid]::NewGuid().ToString('N')
         $staging = Join-Path $unpacked.FullName ".$($package.BaseName).$nonce.pending"
-        Invoke-Divine -Arguments @('-a', 'extract-package', '-s', $package.FullName, '-d', $staging)
-        if (!(Test-Path -LiteralPath (Join-Path $staging 'Mods') -PathType Container)) {
-            throw "Extracted package missing Mods directory at $staging"
-        }
-
         $backup = $null
-        if ($exists) {
-            $backups = Join-Path $unpacked.FullName '.backups'
-            New-Item -ItemType Directory -Path $backups -Force | Out-Null
-            $backup = Join-Path $backups "$($package.BaseName)_$nonce"
-            Move-ProjectFolder $destination $backup
-        }
         try {
+            Invoke-Divine -Arguments @('-a', 'extract-package', '-s', $package.FullName, '-d', $staging)
+            if (!(Test-Path -LiteralPath (Join-Path $staging 'Mods') -PathType Container)) {
+                throw "Extracted package missing Mods directory at $staging"
+            }
+            if ($exists) {
+                $backups = Join-Path $unpacked.FullName '.backups'
+                New-Item -ItemType Directory -Path $backups -Force | Out-Null
+                $backupPath = Join-Path $backups "$($package.BaseName)_$nonce"
+                Move-ProjectFolder $destination $backupPath
+                $backup = $backupPath
+            }
             Move-ProjectFolder $staging $destination
         } catch {
             if ($backup -and !(Test-Path -LiteralPath $destination)) { Move-ProjectFolder $backup $destination }
             throw
+        } finally {
+            if (Test-Path -LiteralPath $staging) {
+                $pending = Get-Item -LiteralPath $staging -Force
+                $resolved = (Resolve-Path -LiteralPath $staging).ProviderPath
+                if ($resolved -eq $staging -and (Split-Path -Parent $resolved) -eq $unpacked.FullName -and
+                    !($pending.Attributes -band [IO.FileAttributes]::ReparsePoint) -and
+                    !(Get-ChildItem -LiteralPath $resolved -Recurse -Force -Attributes ReparsePoint)) {
+                    Remove-Item -LiteralPath $resolved -Recurse -Force -ErrorAction Continue
+                } else {
+                    Write-Warning "Could not safely clean temporary extraction at $staging"
+                }
+            }
         }
         Write-Host "Unpacked $destination"
         if ($backup) { Write-Host "Previous extraction saved to $backup" }
@@ -120,10 +132,17 @@ function Pack-Mod {
     $staging = Join-Path $build ($module.Name + '.pending.pak')
     $package = Join-Path $build ($module.Name + '.pak')
 
-    Invoke-Divine -Arguments @('-a', 'create-package', '-s', $mod.FullName, '-d', $staging)
-    if (!(Test-Path -LiteralPath $staging -PathType Leaf)) { throw 'Divine did not create the package.' }
-    Invoke-Divine -Arguments @('-a', 'list-package', '-s', $staging)
-    [IO.File]::Move($staging, $package)
+    try {
+        Invoke-Divine -Arguments @('-a', 'create-package', '-s', $mod.FullName, '-d', $staging)
+        if (!(Test-Path -LiteralPath $staging -PathType Leaf)) { throw 'Divine did not create the package.' }
+        Invoke-Divine -Arguments @('-a', 'list-package', '-s', $staging)
+        [IO.File]::Move($staging, $package)
+    } finally {
+        if (Test-Path -LiteralPath $staging -PathType Leaf) {
+            Remove-Item -LiteralPath $staging -Force -ErrorAction Continue
+        }
+        if (!(Get-ChildItem -LiteralPath $build -Force)) { [IO.Directory]::Delete($build) }
+    }
     Write-Host "Packed $package"
 }
 
@@ -144,17 +163,22 @@ function Install-Mod {
     New-Item -ItemType Directory -Path $gameMods -Force | Out-Null
     $nonce = [guid]::NewGuid().ToString('N')
     $staging = Join-Path $gameMods ".$($package.Name).$nonce.pending"
-    Copy-Item -LiteralPath $package.FullName -Destination $staging
     $backup = $null
-    if ($exists) {
-        $backup = "$target.$nonce.bak"
-        [IO.File]::Move($target, $backup)
-    }
     try {
+        Copy-Item -LiteralPath $package.FullName -Destination $staging
+        if ($exists) {
+            $backupPath = "$target.$nonce.bak"
+            [IO.File]::Move($target, $backupPath)
+            $backup = $backupPath
+        }
         [IO.File]::Move($staging, $target)
     } catch {
         if ($backup -and !(Test-Path -LiteralPath $target)) { [IO.File]::Move($backup, $target) }
         throw
+    } finally {
+        if (Test-Path -LiteralPath $staging -PathType Leaf) {
+            Remove-Item -LiteralPath $staging -Force -ErrorAction Continue
+        }
     }
     if ($backup) { Write-Host "Previous package saved to $backup" }
     Write-Host "Installed $target"

@@ -1,0 +1,1027 @@
+<?xml version='1.0' encoding='utf-8'?>
+<save>
+  <header version="2" />
+  <version major="3" minor="6" revision="6" build="0" />
+  <region id="Quests">
+    <node id="root">
+      <children>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Ascension" type="22" />
+          <attribute id="QuestTitle" value="飞升" handle="hff8d5a07gfd8cg58aegba89g88d95c785f11" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="在史诗遭遇中，通过使用冥想技能，飞升系统能够让你的队伍得到提升。在这里，你可以选择角色使用飞升点数（通过升级或者完成某些任务获得）。&lt;br&gt;&lt;br&gt;双击，进入Force、Life、Entropy，Form或Inertia，就能看到更多的节点。&lt;br&gt;&lt;br&gt;试着使用你的飞升点数获得相应的增益，不过要注意，你在选择高阶节点时需要先满足它的前置条件。&lt;br&gt;&lt;br&gt;试着用这些来优化你的Build，而且重新选择节点不会有任何代价。" handle="hc9b4535fg5739g5cdcg9885g53ae60a868ea" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Statuses" type="22" />
+          <attribute id="QuestTitle" value="层级状态，重创/蹂躏" handle="h0cfe99c1g2900g52fagbc7egca5040e733b9" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="史诗遭遇用层级状态来重新平衡像是冻结、晕眩这类的常见状态。没有状态能像以前一样可以完全控制目标，相反，它们能各自施加一个独特的效果(通常在第3级层级状态下)，如沉默或缴械--同时，它们都会造成抗性的减少。&lt;br&gt;&lt;br&gt;堆叠状态有1、2、3三种等级（具体见下文所述），根据它在施加时的情况而定。第1级是最弱的，不过非常可靠，每次状态的施加总是能让目标至少出现第1级状态。第2级出现在第3级状态失败且目标无相关类型护甲的情况下。第3级状态的施加需要目标的重创（对应物理状态）或蹂躏（对应魔法状态）堆叠7层或以上，注意第3级状态无视护甲。&lt;br&gt;&lt;br&gt;当在战斗中，一个角色受到相当于7.5%总生命值的物理伤害或元素伤害时，就会被施加1层重创和蹂躏（分别地）。不足的伤害将和下次造成的伤害一起累积，直到满足条件。有很多效果和技能可以直接施加堆叠层数，同时也有很多效果可以减少堆叠所需要的伤害量。&lt;br&gt;&lt;br&gt;层级状态无视抗性，这对在史诗遭遇中打败敌人非常重要。魔法状态（那些需要施加蹂躏后的第3级堆叠造成的状态）减少物理抗性，物理状态则正好相反。这意味着你的队伍在高等级遭遇战中，在同时具有物理伤害能力和元素伤害能力的情况下会有很大的优势。&lt;br&gt;“物理抗性”指的是物理和穿刺伤害，“元素抗性”指的是火焰、冰霜、雷电、大地和毒素伤害。&lt;br&gt;&lt;br&gt;下面是所有层级状态的详细列表&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='c80030'&gt;失调&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -10%移动速度。&lt;br&gt;» -15%闪避几率。&lt;br&gt;» -5元素抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被物理护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -20%移动速度。&lt;br&gt;» -30%闪避几率。&lt;br&gt;» -15元素抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层重创)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -20%移动速度。&lt;br&gt;» -30%闪避几率。&lt;br&gt;» 缴械。&lt;br&gt;» -50元素抗性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='7f25d4'&gt;制伏&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 降低对状态源攻击的可能性，如果仍然进行攻击，会对攻击者造成冰霜伤害。&lt;br&gt;» -5元素抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被物理护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 不太可能攻击这种状态的来源;无论用任何方式攻击它都会使攻击者遭受冰霜伤害。&lt;br&gt;» -1AP恢复。&lt;br&gt;» -15元素抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层重创)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 非常不可能攻击这种状态的来源;无论用任何方式攻击它都会使攻击者遭受冰霜伤害。&lt;br&gt;» -3AP恢复。&lt;br&gt;» -50元素抗性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='b823cb'&gt;脆弱&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 15%易于被施加重创或蹂躏。&lt;br&gt;» -5元素抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被物理护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 30%易于被施加重创或蹂躏。&lt;br&gt;» -15元素抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层重创)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 35%易于被施加重创或蹂躏。&lt;br&gt;» 会被治疗造成伤害。&lt;br&gt;» -50元素抗性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='639594'&gt;虚弱&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -15%伤害。&lt;br&gt;» -1%伤害（目标角色每等级）。&lt;br&gt;» -5%能力效果。&lt;br&gt;» -5元素抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被物理护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -15%伤害。&lt;br&gt;» -2.5%伤害（目标角色每等级）。&lt;br&gt;» -15%能力效果。&lt;br&gt;» -15元素抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层重创)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -20%伤害。&lt;br&gt;» -2.5%伤害（目标角色每等级）。&lt;br&gt;» -50%能力效果。&lt;br&gt;» -50元素抗性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='797980'&gt;目眩&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -30%命中率。&lt;br&gt;» -5物理抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被魔法护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -45%命中率。&lt;br&gt;» -15%闪避几率。&lt;br&gt;» 无法发现潜行目标。&lt;br&gt;» -15物理抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层蹂躏)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -50%命中率。&lt;br&gt;» -15%闪避几率。&lt;br&gt;» 视野范围变为3m。&lt;br&gt;» 无法发现潜行目标。&lt;br&gt;» -50物理抗性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='c80030'&gt;减速&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -20%移动速度。&lt;br&gt;» -5物理抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被魔法护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -40%移动速度。&lt;br&gt;» -15物理抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层蹂躏)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -70%移动速度。&lt;br&gt;» -1AP恢复。&lt;br&gt;» -50物理抗性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='797980'&gt;缄默&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 必须在使用移动技能后支付2AP，或者为未支付的每1个AP遭受2层重创和蹂躏堆叠。&lt;br&gt;» -5物理抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被魔法护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 必须在使用移动技能后支付3AP，或者为未支付的每1个AP遭受2层重创和蹂躏堆叠。&lt;br&gt;» -10先攻。&lt;br&gt;» -15物理抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层蹂躏)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 必须在使用移动技能后支付3AP，或者为未支付的每1个AP遭受2层重创和蹂躏堆叠。&lt;br&gt;» -10先攻。&lt;br&gt;» 被施加沉默。&lt;br&gt;» -50物理抗性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size=&quot;24&quot;&gt;&lt;font color='b823cb'&gt;恐惧&lt;/font&gt; —&lt;/font&gt;&lt;br&gt;第1级：&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» -45%藉机攻击的命中率。&lt;br&gt;» -5物理抗性。&lt;/font&gt;&lt;br&gt;第2级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt;（被魔法护甲抵挡）：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 无法施展藉机攻击。&lt;br&gt;» 每一回合花费1AP从敌人处逃跑。&lt;br&gt;» 无法发现潜行目标。&lt;br&gt;» -15物理抗性。&lt;/font&gt;&lt;br&gt;第3级&lt;font size=&quot;16&quot; face=&quot;Averia Serif&quot;&gt; (消耗目标7层蹂躏)：&lt;/font&gt;&lt;font size=&quot;16&quot;&gt;&lt;br&gt;» 无法施展藉机攻击。&lt;br&gt;» 每一回合花费2AP从敌人处逃跑。&lt;br&gt;» 无法发现潜行目标。&lt;br&gt;» -50物理抗性。&lt;/font&gt;  " handle="h09313735g33dfg59a8gac46g2f17808d6cdc" type="28" />
+              <attribute id="DevComment" value="Status list should be imported from online sheets" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Greatforge" type="22" />
+          <attribute id="QuestTitle" value="伟大锻造" handle="h2508d29cg77fdg5b52g9a48g58d20a3a49a8" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="伟大锻造是史诗遭遇中全新的工艺形式，通过使用冥想技能打开飞升界面，点击砧和锤的图标按钮来切换飞升和伟大锻造的界面。&lt;br&gt;&lt;br&gt;开始锻造时你需要选择需要锻造的物品。点击空格处将你的物品和伟大锻造炉组合。一旦你完成这个步骤，你会看到大量的制作选项；当你有所需材料时，选择你喜欢的，点击确定。&lt;br&gt;&lt;br&gt;记住，聚合选项只能用于标签为神器的独特装备，他们在史诗遭遇中非常稀有但具有强大的力量，你可以在世界中随机发现他们。" handle="h4fc17157gd92ag5b24gaf40gc43ebceb57f9" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_SourceInfusion" type="22" />
+          <attribute id="QuestTitle" value="源力注能和秘源再生" handle="h4bc6a37ag35c9g5f55g9825g65a394cb2571" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="源力注能是史诗遭遇为秘源点数系统重新打造的。你会发现在游戏中所有的法术都被设定为0秘源点数消耗，不过在它们的的描述中仍然有关于源力注能的说明。这些注能效果是当你拥有满足条件的秘源点数注能时在施法后对法术所附加的额外效果。&lt;br&gt;&lt;br&gt;你可以在战斗时用源力注能法术选择源力注能的点数（取决于你所拥有的秘源点数），这个法术没有冷却也不耗费AP——所以你可以在战斗中多次使用。&lt;br&gt;&lt;br&gt;秘源再生是在史诗遭遇中在战斗时获得秘源点数的重要手段——在史诗遭遇中区别了战斗时的秘源点和非战斗时的秘源点。一般来说，你在战斗开始时没有秘源点，但在第二个回合通过秘源再生你能获得1个秘源点数，这个效果会在之后持续两个回合，这样每个觉得都会拥有3个秘源点数。&lt;br&gt;&lt;br&gt;有一些办法可以增加你的秘源点数汲取，不过你通常需要尽早在汲取到1个秘源点数时，为花费这个秘源点数还是储存该秘源点数以累计后释放更强大的法术作出决策。" handle="h92807790g8becg50b0ga918g8718b6a55317" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Initiative" type="22" />
+          <attribute id="QuestTitle" value="先攻和预备状态" handle="h28ea3ef4ge48cg5f8ag8b0dgca2242fe92aa" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="&quot;预备状态&quot;是史诗遭遇中先攻系统的附属系统。&lt;br&gt;&lt;br&gt;如果当前回合中，前一个行动的敌人的先攻低于当前行动的角色，那么在战斗中，该角色可能会被认定为进入预备状态。&lt;br&gt;&lt;br&gt;一般来说，一个预备状态的角色会额外恢复1AP，如果先攻值超过前一个行动的敌人的两倍，那么额外恢复2AP。某些效果会让预备状态获得更大的增益。" handle="hca3f1039g16e4g50d3gbeeagc8e8741c9da6" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Runes" type="22" />
+          <attribute id="QuestTitle" value="符文" handle="h959ab515gf03fg5561g84b0gc7bb09259c07" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="史诗遭遇提供新的19个符文让你去试验，所有的装备都可以镶嵌符文，不过一些新的限制被强加到符文上。&lt;br&gt;- 每件装备不能镶嵌超过1种以上类型的符文，双持武器也适用于这个限制。&lt;br&gt;- 取出镶嵌的符文会损坏符文——唯一能够无损取出符文的办法是用伟大锻造炉来制作。" handle="h4b2a0803g7a46g57d7g9c56g26a3c2462b95" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Reactions" type="22" />
+          <attribute id="QuestTitle" value="反应动作" handle="h877ba17bg2522g5d14g8135gb5758772381e" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="在史诗遭遇中，反应动作系统是角色参与战斗的全新方式，它可以从飞升或神器中得到。从本质上讲，它们是一个角色在没有轮到自己的时候，对特定事件做出的反应。&lt;br&gt;&lt;br&gt;每个反应动作都有他特定的激活条件，不过每个反应动作有需要至少1AP ，除非反应动作另有说明，或者角色有某种方式可以增加其消耗(像是伺机而动这种天赋)。&lt;br&gt;&lt;br&gt;你可以围绕反应动作系统来构建你的队伍，不过要注意这些行动的AP消耗。" handle="hf90f053dgce35g571bga812g8fbc86d1730c" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Death" type="22" />
+          <attribute id="QuestTitle" value="复活疾病" handle="h61513699g9979g513fg950bg29357dae1651" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="在史诗遭遇中，角色在战斗力已行动过的本轮回合中复活将失去行动能力。在本轮回合结束前复活一个角色要慎重考虑。&lt;br&gt;&lt;br&gt;&lt;font size=&quot;22&quot;&gt;在试着利用机制让角色无限复活时同样要慎重考虑。&lt;/font&gt;" handle="hfd24f3fegc3aag54a7g89a7gaca80d5b6a81" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Resistances" type="22" />
+          <attribute id="QuestTitle" value="抗性" handle="h12318e30gea9bg5d72g93e9g8cf56637c4fe" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="在史诗遭遇中，一般情况下会将队伍成员的抗性封顶50%，利用一些效果可以超过这个限制。" handle="h71a891c9gd3b4g58eagbe9cg1b611ace2553" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="2" type="1" />
+          <attribute id="QuestID" value="EE_Dodging" type="22" />
+          <attribute id="QuestTitle" value="闪避疲劳" handle="h16a05cfcgafe3g5376gb0e1g7cb771de65fe" type="28" />
+          <attribute id="Shareable" value="1" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="每次角色在战斗中闪避一次攻击，他就会获得闪避疲劳，暂时-13%闪避。这个效果在他的回合开始时结束。" handle="h10a11665gf8efg5fb6gb02fgde150b4751c6" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="0" type="4" />
+              <attribute id="QuestRewardLevel" value="0" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Default" type="22" />
+            </node>
+          </children>
+        </node>
+        <node id="Quest">
+          <attribute id="CategoryID" value="EE_Tutorial" type="22" />
+          <attribute id="MainQuest" value="0" type="19" />
+          <attribute id="QuestBroadcastLevel" value="0" type="1" />
+          <attribute id="QuestID" value="EE_ArtifactReward" type="22" />
+          <attribute id="QuestTitle" value="神器" handle="hddc7959bg4d27g50b3g8207g9ec8b382125c" type="28" />
+          <attribute id="Shareable" value="0" type="19" />
+          <attribute id="SortingPriority" value="0" type="4" />
+          <children>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="1" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_1" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="2" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_2" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="3" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_3" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="4" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_4" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="5" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_5" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="6" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_6" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="7" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_7" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="8" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_8" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="9" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_9" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="10" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_10" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="11" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_11" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="12" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_12" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="13" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_13" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="14" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_14" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="15" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_15" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="16" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_16" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="17" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_17" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="18" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_18" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="19" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_19" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="20" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_20" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="21" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_21" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="22" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_22" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="23" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_23" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="24" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_24" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="25" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_25" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="26" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_26" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="27" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_27" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="28" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_28" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="29" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_29" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="30" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_30" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="31" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_31" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="32" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_32" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="33" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_33" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="34" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_34" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+            <node id="QuestState">
+              <attribute id="Achievement" value="" type="22" />
+              <attribute id="Act" value="0" type="4" />
+              <attribute id="Description" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="DevComment" value="" type="22" />
+              <attribute id="Gain" value="0" type="4" />
+              <attribute id="Mystery" value="" type="22" />
+              <attribute id="MysteryAction" value="0" type="1" />
+              <attribute id="MysteryDescription" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+              <attribute id="Objective" value="" type="22" />
+              <attribute id="QuestRewardCount" value="1" type="4" />
+              <attribute id="QuestRewardLevel" value="35" type="4" />
+              <attribute id="ReputationGain" value="0" type="4" />
+              <attribute id="StatTriggerGUID" value="" type="22" />
+              <attribute id="Status" value="Reward_35" type="22" />
+              <children>
+                <node id="QuestRewardOptionalTables">
+                  <attribute id="QuestRewardOptionalTables" value="ST_AMER_UNI_Quest_5" type="22" />
+                </node>
+              </children>
+            </node>
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
