@@ -6,6 +6,27 @@ from skills import read_skills
 
 
 class SkillsExportTest(unittest.TestCase):
+    def test_chinese_translation_by_handle_and_key(self):
+        fields = {"SkillType": "Projectile", "DisplayName": "NAME", "Description": "DESC",
+                  "DescriptionRef": "Deals [1] in a [2] radius.",
+                  "StatsDescriptionParams": "Damage;ExplodeRadius", "ExplodeRadius": "4"}
+        sources = [("EE Core", Path("core"))]
+        handles = {"name-handle": "酸蚀孢子", "description-handle": "对[2]米内的目标造成[1]。"}
+        overrides = {"DESC": "description-handle"}
+
+        def translate(key, text, handle):
+            return handles.get(overrides.get(key, handle), text)
+
+        with patch("skills.read_stats", return_value=[("Projectile_Test", fields)]), \
+             patch.object(Path, "is_file", autospec=True, side_effect=lambda path: path.name == "Projectile_DisplayName.lsb"), \
+             patch("skills.lsb_localization", return_value=[("NAME", ("Acid Spores", "name-handle"))]):
+            skill, = read_skills(sources, str.strip, translate)
+
+        self.assertEqual(skill["name"], "Acid Spores")
+        self.assertEqual(skill["description"], "Deals [damage] in a 4 m radius.")
+        self.assertEqual(skill["zh"]["name"], "酸蚀孢子")
+        self.assertEqual(skill["zh"]["description"], "对4米内的目标造成[伤害值]。")
+
     def test_origins_override_and_inherited_tooltip(self):
         definitions = {
             "EE Core": '''new entry "Projectile_Base"

@@ -1,12 +1,12 @@
 # Epic Encounters 本地检索站
 
-直接双击 `dist/index.html` 即可离线浏览 Ascensions、Artifacts 和 Skills。Skills 按学派分组，可用名称、效果或技能 ID 搜索，也可以按学派筛选。悬浮、键盘聚焦或点按技能图标即可查看效果和消耗。点击说明中的黄色关键词可以查看定义。
+直接双击 `dist/index.html` 即可离线浏览飞升、神器和技能。页面默认显示简体中文，右上角可切换到 English。技能按学派分组，可用名称、效果或技能 ID 搜索，也可以按学派筛选。悬浮、键盘聚焦或点按技能图标即可查看效果和消耗。点击说明中的黄色关键词可以查看定义。
 
 ## 从解包文件重新生成数据
 
 在资源管理器双击 [scripts/build-site.cmd](../scripts/build-site.cmd)。脚本需要带有 `py` 启动器的 Windows Python 3.9 或更新版本，只用标准库。完成后打开或刷新 `dist/index.html`。需要检查提取逻辑时，双击 [scripts/test-site.cmd](../scripts/test-site.cmd)。
 
-脚本读取 `unpacked/Epic_Encounters_Core_63bb9b65-2964-4c10-be5b-55a63ec02fa0/` 中的 DOS2 DE 资源，生成 `dist/data.js` 和 `dist/icons/`。这两项是本地生成文件。静态站目录可以整体复制到其他位置后使用。
+脚本读取 `unpacked/Epic_Encounters_Core_63bb9b65-2964-4c10-be5b-55a63ec02fa0/` 的英文资源和 [EEChineseLocalization](../modding/EEChineseLocalization/) 的简体中文资源，生成 `dist/data.js` 和 `dist/icons/`。更新汉化资源后，再运行一次生成脚本即可刷新页面译文。静态站目录可以整体复制到其他位置后使用。
 
 节点和神器来自本地 EE Core Systems。节点按上游的五个 Aspect 和三个 Tier 排序，用 Mod 奖励脚本排除未使用的节点说明。神器名称优先取本地 Focused Rune 的显示名，图标从本地 DDS 图集裁切。
 

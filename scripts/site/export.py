@@ -12,6 +12,8 @@ from skills import read_skills
 
 PROJECT = Path(__file__).resolve().parents[2]
 SITE = PROJECT / "ascensions-site"
+ADDON = PROJECT / "modding" / "EEChineseLocalization"
+ADDON_FOLDER = "EEChineseLocalization_4cc1fe18-1dbf-485f-a6df-0812ebb0bf71"
 CORE = "Epic_Encounters_Core_63bb9b65-2964-4c10-be5b-55a63ec02fa0"
 ORIGINS = "Epic_Encounters_d2d724e6-13c2-47c3-b356-19c3ff8bc622"
 CLUSTER_ORDER = {
@@ -33,6 +35,11 @@ REWARD = re.compile(r"^(?:DB_AMER_UI_Ascension_Node_Reward_(?:SpecialLogic|FlexS
                     r"PROC_AMER_UI_Ascension_Node_AddReward_FromReal)\(")
 NODE = re.compile(r"Node_(\d+)(?:\.(\d+))?")
 BULLET = '<font color="cb9780">&gt;</font>'
+IMPLICIT = re.compile(r"(?:Gain:|获得：)</font>(?:<br>)*(.*?)(?:<br>)*"
+                      r"(?:<font color=['\"]a8a8a8['\"]>(?:Additionally, you may choose from:|"
+                      r"(?:并且，)?你可以选择：)</font>|$)", re.S)
+REACTION = re.compile(r'<br><font color=[\'"]cb9780[\'"]>&gt;</font>\s*'
+                      r'<font color=[\'"]ebc808[\'"]\s*>(?:Reaction:|反应动作[：:])')
 SCHOOL_TEXTURES = {"Huntsman": "Marksman", "Necromancer": "Necromancy", "Pyrokinetic": "Pyromancer", "Summoning": "Summoner"}
 
 
@@ -41,7 +48,8 @@ def clean(value):
     value = re.sub(r"<p align=['\"](?:left|center)['\"]>|</p>|\s+(?:face|size)=(['\"])[^'\"]*\1", "", value)
     return re.sub(
         r"(?:<br>)*<font color=['\"]a8a8a8['\"]>(?:You may choose from:|"
-        r"Click on this node again to allocate it, granting:|Click on a node to view its properties\.)</font>(?:<br>)*",
+        r"Click on this node again to allocate it, granting:|Click on a node to view its properties\.|"
+        r"再次点击该节点进行分配，获得：|点击节点查看其属性。)</font>(?:<br>)*",
         "", value, flags=re.IGNORECASE,
     ).strip()
 
@@ -60,7 +68,7 @@ def live_node_ids(rewards_path):
     return used
 
 
-def ascensions(localization, used):
+def ascensions(localization, used, *, chinese=False):
     groups = []
     for aspect, tiers in CLUSTER_ORDER.items():
         for tier, cluster_ids in enumerate(tiers, 1):
@@ -79,34 +87,45 @@ def ascensions(localization, used):
                         description = description.replace("Aerotheurge", "Spellcaster's Finesse: <br>Aerotheurge", 1)
                     if child:
                         node["choices"].append({"id": child, "description": description})
-                    elif "Gain:" in description:
-                        node["implicit"] = description.split("Gain:", 1)[1].split("Additionally, you may choose from:", 1)[0].strip()
+                    elif gain := IMPLICIT.search(description):
+                        node["implicit"] = gain[1].strip()
                     elif cluster == "Demilich" and parent == "5" and "Node_5.0" not in properties:
                         node["choices"].insert(0, {"id": "0", "description": description})
                 if not nodes:
                     raise ValueError(f"No playable nodes found for {aspect}/{cluster}")
-                groups.append({"id": cluster, "name": re.sub(r"(?<=[a-z])(?=[A-Z])", " ", cluster),
+                name = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", cluster)
+                if chinese and properties.get("Title"):
+                    name = re.sub(r"<[^>]+>", "", properties["Title"]).split("/", 1)[0].strip()
+                groups.append({"id": cluster, "name": name,
                                "aspect": aspect, "tier": tier,
                                "description": clean(next(value for key, value in properties.items() if key.startswith("Desc"))),
                                "rewards": clean(properties["Rewards"]), "nodes": list(nodes.values())})
     return groups
 
 
-def keyword_descriptions(localization):
-    descriptions = {}
-    for key, (value, _) in localization.items():
+def keyword_descriptions(localization, translations):
+    descriptions, chinese = {}, {}
+    for key, (value, handle) in localization.items():
         if not key.startswith(PREFIX + "KeywordDesc_"):
             continue
         name = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", key.split("KeywordDesc_", 1)[1])
-        description = clean(value).split(":", 1)[1].removeprefix("</font>").strip()
-        if name in {"Elementalist", "Predator", "Centurion", "Celestial", "Occultist"}:
-            description = re.split(r'<br><font color=[\'"]cb9780[\'"]>&gt;</font>\s*<font color=[\'"]ebc808[\'"]\s*>Reaction:', description)[0]
-        descriptions[name] = description
-    return dict(sorted(descriptions.items()))
+        for text, localized in ((value, False), (translations.get(handle), True)):
+            if not text:
+                continue
+            heading, _, description = clean(text).partition("</font>")
+            description = description.strip()
+            if name in {"Elementalist", "Predator", "Centurion", "Celestial", "Occultist"}:
+                description = REACTION.split(description, 1)[0]
+            if localized:
+                title = re.sub(r"<[^>]+>", "", heading).strip().rstrip(":：")
+                chinese[name] = {"name": title, "description": description}
+            else:
+                descriptions[name] = description
+    return descriptions, chinese
 
 
-def artifacts(public):
-    names, icons = {}, {}
+def artifacts(public, translations):
+    names, chinese_names, icons = {}, {}, {}
     for path in sorted((public / "RootTemplates").glob("*.lsf")):
         if path.name == "_merged.lsf":
             continue
@@ -114,10 +133,21 @@ def artifacts(public):
             stats = item["Stats"].removeprefix("AMER_UNI_")
             icon = item.get("Icon", "")
             if stats.endswith("_Rune") and "DisplayName" in item:
-                name = item["DisplayName"][0].strip().removeprefix("Focused ").removeprefix("Focus of ")
-                names[stats.removesuffix("_Rune").upper()] = name
+                value, handle = item["DisplayName"]
+                item_id = stats.removesuffix("_Rune").upper()
+                names[item_id] = value.strip().removeprefix("Focused ").removeprefix("Focus of ")
+                chinese_names[item_id] = translations.get(handle, "").removeprefix("聚合：")
             elif icon.startswith("AMER_UNI_"):
                 icons[stats.upper()] = (stats, icon)
+
+    # Deck has no Focused Rune template. Its equipment title is Anomaly.
+    progression = dict(lsb_localization(public / "Localization" / "ItemProgression.lsb"))
+    chinese_names["DECK"] = translations.get(progression.get("Anomaly", ("", ""))[1], "")
+
+    def effect(value):
+        description = re.sub(r"^(?:Artifact Power:|神器威能：)\s*<font>", "", clean(value)).removesuffix("</font>")
+        description = description.replace("<br>- ", BULLET + " ", 1)
+        return description.replace("<br>- ", "<br>" + BULLET + " ")
 
     records = []
     statuses = public / "Localization" / "Stats" / "Status_CONSUME_DisplayName.lsb"
@@ -128,10 +158,10 @@ def artifacts(public):
         item_id = match[1]
         stats, icon = icons[item_id]
         name = names.get(item_id) or re.sub(r"(?<=[a-z])(?=[A-Z])", " ", stats)
-        description = clean(value).removeprefix("Artifact Power:<font>").removesuffix("</font>")
-        description = description.replace("<br>- ", BULLET + " ", 1)
-        description = description.replace("<br>- ", "<br>" + BULLET + " ")
-        records.append({"id": item_id, "name": name, "icon": icon, "description": description, "handle": handle})
+        description = effect(value)
+        records.append({"id": item_id, "name": name, "icon": icon, "description": description, "handle": handle,
+                        "zh": {"name": chinese_names.get(item_id) or name,
+                               "description": effect(translations.get(handle) or value)}})
     return sorted(records, key=lambda item: item["name"].casefold())
 
 
@@ -145,14 +175,27 @@ def export():
     version = ".".join(str((version >> shift) & mask) for shift, mask in ((28, 15), (24, 15), (16, 255), (0, 65535)))
     localization = dict(lsb_localization(mod / "Localization" / "AMER_UI_Ascension.lsb"))
     used = live_node_ids(mod / "Story" / "RawFiles" / "Goals" / "AMER_GLO_UI_Ascension_NodeRewards_Definitions.txt")
+    chinese_xml = ADDON / "Mods" / ADDON_FOLDER / "Localization" / "Chinese" / "chinese.xml"
+    translations = {entry.attrib["contentuid"]: entry.text for entry in ElementTree.parse(chinese_xml).getroot()}
+    chinese_stats = ADDON / "Public" / ADDON_FOLDER / "Localization" / "Stats"
+    keyed = dict(row for path in sorted(chinese_stats.glob("*.lsb")) for row in lsb_localization(path))
+
+    def translate_skill(key, value, handle):
+        value, handle = keyed.get(key, (value, handle))
+        return translations.get(handle) or value
+
     groups = ascensions(localization, used)
-    items = artifacts(public)
-    keywords = keyword_descriptions(localization)
+    chinese_loc = {key: (translations.get(handle) or value, handle)
+                   for key, (value, handle) in localization.items()}
+    for group, translated in zip(groups, ascensions(chinese_loc, used, chinese=True)):
+        group["zh"] = {key: translated[key] for key in ("name", "description", "rewards", "nodes")}
+    items = artifacts(public, translations)
+    keywords, chinese_keywords = keyword_descriptions(localization, translations)
     skill_sources = [("EE Core", public)]
     origins_public = unpacked / ORIGINS / "Public" / ORIGINS
     if origins_public.is_dir():
         skill_sources.append(("EE Origins", origins_public))
-    skills = read_skills(skill_sources, clean)
+    skills = read_skills(skill_sources, clean, translate_skill)
     textures = public / "Assets" / "Textures"
     artifact_keys = {item["icon"] for item in items}
     skill_keys = {skill["icon"] for skill in skills if skill["icon"]}
@@ -195,7 +238,7 @@ def export():
             raise ValueError(f"Invalid icon filename: {name}")
         (icon_dir / f"{name}.png").write_bytes(png)
     payload = {"version": version, "ascensions": groups, "artifacts": items, "skills": skills,
-               "schoolIcons": school_icons, "keywords": keywords}
+               "schoolIcons": school_icons, "keywords": keywords, "keywordsZh": chinese_keywords}
     pending = dist / "data.js.tmp"
     pending.write_text("window.EE_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
                        encoding="utf-8")

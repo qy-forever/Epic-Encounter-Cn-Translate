@@ -16,6 +16,16 @@ SCHOOLS = {
 }
 DISTANCES = {"AreaRadius", "ExplodeRadius", "HitRadius", "Range", "TargetRadius"}
 COUNTS = {"AmountOfTargets", "ForkLevels", "MaxAttacks", "MinSurfaces", "ProjectileCount", "StrikeCount"}
+PARAMETERS_ZH = {
+    "accuracy boost": "命中率加成", "action points": "行动点", "air resistance": "雷电抗性",
+    "angle": "角度", "armor": "护甲值", "aura radius": "光环半径", "charges": "充能次数",
+    "constitution": "体质", "critical chance": "暴击率", "damage": "伤害值", "damage boost": "伤害加成",
+    "damage percentage": "伤害百分比", "distance damage multiplier": "距离伤害倍率", "dodge boost": "闪避加成",
+    "earth resistance": "大地抗性", "explode radius": "爆炸半径", "fire resistance": "火焰抗性",
+    "heal amount": "治疗量", "intelligence": "智力", "life steal": "生命偷取", "magic armor": "魔法护甲值",
+    "max distance": "最大距离", "poison resistance": "毒素抗性", "stealth damage multiplier": "潜行伤害倍率",
+    "strength": "力量", "wits": "智慧",
+}
 
 
 def read_stats(public):
@@ -30,7 +40,7 @@ def read_stats(public):
             yield skill_id, fields
 
 
-def fill_placeholders(text, fields, parameters):
+def fill_placeholders(text, fields, parameters, *, chinese=False):
     parameters = parameters.split(";")
 
     def replace(match):
@@ -41,18 +51,18 @@ def fill_placeholders(text, fields, parameters):
         value = fields.get(parameter, "")
         if re.fullmatch(r"\d+(?:\.\d+)?", value):
             if parameter in DISTANCES:
-                has_unit = text[match.end():].startswith(("m", " m"))
+                has_unit = text[match.end():].startswith(("m", " m", "米", " 米"))
                 return value if has_unit else f"{value} m"
             if parameter in COUNTS:
                 return value
         # The game resolves scaled damage and values from other stats at runtime.
-        label = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", parameter.rsplit(":", 1)[-1])
-        return f"[{label.lower()}]"
+        label = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", parameter.rsplit(":", 1)[-1]).lower()
+        return f"[{PARAMETERS_ZH.get(label, label) if chinese else label}]"
 
     return PLACEHOLDER.sub(replace, text)
 
 
-def read_skills(sources, clean):
+def read_skills(sources, clean, translate=None):
     stats, localization, source_by_skill = {}, {}, {}
     for source, public in sources:
         for skill_id, fields in read_stats(public):
@@ -66,7 +76,7 @@ def read_skills(sources, clean):
             for field in ("DisplayName", "Description", "StatsDescription"):
                 path = localization_dir / f"{kind}_{field}.lsb"
                 if path.is_file():
-                    localization.update((key, value) for key, (value, _) in lsb_localization(path))
+                    localization.update(lsb_localization(path))
 
     inherited = {}
 
@@ -80,8 +90,21 @@ def read_skills(sources, clean):
             inherited[skill_id] = {**resolve(fields.get("parent"), (*parents, skill_id)), **fields}
         return inherited[skill_id]
 
-    def localized(fields, key):
-        return localization.get(fields.get(key)) or fields.get(key + "Ref", "")
+    def tooltip(fields, translate=None):
+        def localized(field):
+            key = fields.get(field)
+            value, handle = localization.get(key, ("", ""))
+            value = value or fields.get(field + "Ref", "")
+            return translate(key, value, handle) if translate else value
+
+        parameters = fields.get("StatsDescriptionParams", "")
+        description = fill_placeholders(localized("Description"), fields, fields.get("DescriptionParams", parameters),
+                                        chinese=bool(translate))
+        return {
+            "name": clean(localized("DisplayName")).strip("|").strip(),
+            "description": clean(description).strip("|").strip(),
+            "statsText": clean(fill_placeholders(localized("StatsDescription"), fields, parameters, chinese=bool(translate))),
+        }
 
     skills = []
     for skill_id in stats:
@@ -89,24 +112,19 @@ def read_skills(sources, clean):
         stat_name = skill_id.partition("_")[2]
         if fields.get("IsEnemySkill") == "Yes" or stat_name.startswith(("Enemy", "AMER_TEST_", "TEST")):
             continue
-        name = clean(localized(fields, "DisplayName")).strip("|").strip()
-        if not name:
+        text = tooltip(fields)
+        if not text["name"] or not unescape(re.sub(r"</?[A-Za-z][^>]*>", "", text["description"] + text["statsText"])).strip():
             continue
         ability = fields.get("Ability", "None")
         school = SCHOOLS.get(ability, ability if ability and ability != "None" else "Other")
-        parameters = fields.get("StatsDescriptionParams", "")
-        description = fill_placeholders(localized(fields, "Description"), fields,
-                                        fields.get("DescriptionParams", parameters))
-        description = clean(description).strip("|").strip()
-        stats_text = clean(fill_placeholders(localized(fields, "StatsDescription"), fields, parameters))
-        if not unescape(re.sub(r"</?[A-Za-z][^>]*>", "", description + stats_text)).strip():
-            continue
-        skills.append({
-            "id": skill_id, "name": name, "school": school,
+        skill = {
+            "id": skill_id, "school": school, **text,
             "kind": fields.get("SkillType", ""), "source": source_by_skill[skill_id],
             "icon": fields.get("Icon", ""),
-            "description": description, "statsText": stats_text,
             "ap": fields.get("ActionPoints", ""), "sp": fields.get("Magic Cost", ""),
             "cooldown": fields.get("Cooldown", ""), "memory": fields.get("Memory Cost", ""),
-        })
+        }
+        if translate:
+            skill["zh"] = tooltip(fields, translate)
+        skills.append(skill)
     return sorted(skills, key=lambda skill: (skill["name"].casefold(), skill["id"]))
