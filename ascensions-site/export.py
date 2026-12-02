@@ -1,4 +1,4 @@
-"""Export EE Core's Ascensions, Artifacts, and keyword descriptions without SQL."""
+"""Export EE Ascensions, Artifacts, Skills, and keyword descriptions without SQL."""
 
 from collections import defaultdict
 import json
@@ -6,11 +6,13 @@ from pathlib import Path
 import re
 from xml.etree import ElementTree
 
-from resources import atlas_icons, lsb_localization, lsf_items
+from resources import atlas_icons, dds_icon, lsb_localization, lsf_items
+from skills import read_skills
 
 
 SITE = Path(__file__).resolve().parent
 CORE = "Epic_Encounters_Core_63bb9b65-2964-4c10-be5b-55a63ec02fa0"
+ORIGINS = "Epic_Encounters_d2d724e6-13c2-47c3-b356-19c3ff8bc622"
 CLUSTER_ORDER = {
     "Force": ["TheHatchet TheHornet TheSerpent TheFalcon",
               "TheScorpion TheManticore TheArcanist TheTiger TheArcher", "TheConqueror TheKraken Wrath"],
@@ -30,6 +32,7 @@ REWARD = re.compile(r"^(?:DB_AMER_UI_Ascension_Node_Reward_(?:SpecialLogic|FlexS
                     r"PROC_AMER_UI_Ascension_Node_AddReward_FromReal)\(")
 NODE = re.compile(r"Node_(\d+)(?:\.(\d+))?")
 BULLET = '<font color="cb9780">&gt;</font>'
+SCHOOL_TEXTURES = {"Huntsman": "Marksman", "Necromancer": "Necromancy", "Pyrokinetic": "Pyromancer", "Summoning": "Summoner"}
 
 
 def clean(value):
@@ -132,7 +135,8 @@ def artifacts(public):
 
 
 def export():
-    core = SITE.parent / "unpacked" / CORE
+    unpacked = SITE.parent / "unpacked"
+    core = unpacked / CORE
     mod = core / "Mods" / CORE
     public = core / "Public" / CORE
     module = ElementTree.parse(mod / "meta.lsx")
@@ -143,11 +147,42 @@ def export():
     groups = ascensions(localization, used)
     items = artifacts(public)
     keywords = keyword_descriptions(localization)
-    icon_keys = {item["icon"] for item in items}
-    icons = dict(atlas_icons(public / "Assets" / "Textures" / "Icons" / "AMER_Icons_Master.dds",
-                             public / "GUI" / "AMER_Icons_Master.lsx", icon_keys))
-    if not items or not keywords or icons.keys() != icon_keys:
-        raise ValueError(f"Incomplete EE export. Missing icons: {sorted(icon_keys - icons.keys())}")
+    skill_sources = [("EE Core", public)]
+    origins_public = unpacked / ORIGINS / "Public" / ORIGINS
+    if origins_public.is_dir():
+        skill_sources.append(("EE Origins", origins_public))
+    skills = read_skills(skill_sources, clean)
+    textures = public / "Assets" / "Textures"
+    artifact_keys = {item["icon"] for item in items}
+    skill_keys = {skill["icon"] for skill in skills if skill["icon"]}
+    icons = dict(atlas_icons(textures / "Icons" / "AMER_Icons_Master.dds",
+                             public / "GUI" / "AMER_Icons_Master.lsx", artifact_keys | skill_keys))
+    if not items or not keywords or artifact_keys - icons.keys():
+        raise ValueError(f"Incomplete EE export. Missing icons: {sorted(artifact_keys - icons.keys())}")
+    if not skills or not any(skill["description"] for skill in skills):
+        raise ValueError("No skills with tooltips found in the unpacked EE files")
+    skill_icon_dir = SITE / "skill-icons"
+    for key in sorted(skill_keys - icons.keys()):
+        if not re.fullmatch(r"[A-Za-z0-9_]+", key):
+            continue
+        file = skill_icon_dir / f"{key}.png"
+        if file.is_file():
+            png = file.read_bytes()
+            if not png.startswith(b"\x89PNG\r\n\x1a\n"):
+                raise ValueError(f"Invalid PNG skill icon: {file}")
+            icons[key] = png
+    school_icons = {}
+    for skill in skills:
+        if skill["icon"] in icons:
+            continue
+        # shortcut: unmatched skills use local school artwork until their icon is available.
+        skill["icon"] = ""
+        school = skill["school"]
+        texture = textures / f"AMER_FX_Icon_Library_{SCHOOL_TEXTURES.get(school, school)}.dds"
+        if school not in school_icons and texture.is_file():
+            icon = f"School_{school}"
+            school_icons[school] = icon
+            icons[icon] = dds_icon(texture)
     assert groups[0]["id"] == "TheHatchet" and "Abeyance" in keywords
     assert len({item["id"] for item in items}) == len(items)
 
@@ -158,7 +193,8 @@ def export():
         if not re.fullmatch(r"[A-Za-z0-9_]+", name):
             raise ValueError(f"Invalid icon filename: {name}")
         (icon_dir / f"{name}.png").write_bytes(png)
-    payload = {"version": version, "ascensions": groups, "artifacts": items, "keywords": keywords}
+    payload = {"version": version, "ascensions": groups, "artifacts": items, "skills": skills,
+               "schoolIcons": school_icons, "keywords": keywords}
     pending = dist / "data.js.tmp"
     pending.write_text("window.EE_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
                        encoding="utf-8")
@@ -166,7 +202,7 @@ def export():
     node_count = sum(len(cluster["nodes"]) for cluster in groups)
     choice_count = sum(len(node["choices"]) for cluster in groups for node in cluster["nodes"])
     print(f"EE Core {version}: {len(groups)} clusters, {node_count} nodes, {choice_count} choices, "
-          f"{len(items)} artifacts, {len(keywords)} keywords, {len(icons)} icons")
+          f"{len(items)} artifacts, {len(skills)} skills, {len(keywords)} keywords, {len(icons)} icons")
 
 
 if __name__ == "__main__":

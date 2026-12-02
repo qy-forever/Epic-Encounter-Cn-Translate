@@ -4,7 +4,8 @@ const get = (id) => document.getElementById(id);
 const content = get("content");
 const search = get("query");
 const current = new URL(location.href);
-const artifactsPage = current.searchParams.get("view") === "artifacts";
+const requestedView = current.searchParams.get("view");
+const view = ["artifacts", "skills"].includes(requestedView) ? requestedView : "ascensions";
 const data = window.EE_DATA;
 
 function element(tag, text, className) {
@@ -109,26 +110,173 @@ function createArtifact(item) {
   return { panel, title: item.name, entries: [description] };
 }
 
+function createSkill(skill, bindDetails) {
+  const panel = element("button", "", "skill-tile");
+  panel.type = "button";
+  const name = addRichText(element("span", "", "skill-name"), skill.name, false);
+  const symbol = element("span", "", skill.icon ? "skill-symbol" : "skill-symbol fallback-icon");
+  symbol.setAttribute("aria-hidden", "true");
+  const icon = skill.icon || data.schoolIcons?.[skill.school];
+  if (icon) {
+    const image = element("img");
+    image.src = `icons/${icon}.png`;
+    image.alt = "";
+    image.width = image.height = 48;
+    image.loading = "lazy";
+    symbol.append(image);
+  } else {
+    symbol.textContent = skill.school.slice(0, 1);
+  }
+  panel.append(symbol, name);
+
+  const details = element("div");
+  const title = element("h3", name.textContent);
+  title.id = "skill-detail-title";
+  const subtitle = [skill.school, skill.kind, skill.source].filter(Boolean);
+  const metadata = element("p", subtitle.join(" · "), "skill-meta");
+  const description = addRichText(element("div", "", "skill-description"), skill.description);
+  const statsText = addRichText(element("p", "", "skill-meta"), skill.statsText);
+  const stats = element("dl", "", "skill-stats");
+  for (const [label, value] of [["AP", skill.ap], ["Source", skill.sp], ["Cooldown", skill.cooldown], ["Memory", skill.memory]]) {
+    if (!/^\d+$/.test(value)) continue;
+    const item = element("div");
+    item.append(element("dt", label), element("dd", value));
+    stats.append(item);
+  }
+  const skillId = element("code", skill.id, "skill-id");
+  details.append(title, metadata, stats, description, statsText, skillId);
+  bindDetails(panel, details);
+  return { panel, title: `${title.textContent} ${skill.id} ${subtitle.join(" ")}`, entries: [description, statsText], school: skill.school };
+}
+
+function skillDetailsController() {
+  const details = get("skill-details");
+  let active = null;
+  let pinned = false;
+  let hideTimer;
+
+  function hide() {
+    clearTimeout(hideTimer);
+    active?.setAttribute("aria-expanded", "false");
+    active = null;
+    pinned = false;
+    details.hidden = true;
+  }
+
+  function place() {
+    if (!active) return;
+    const tile = active.getBoundingClientRect();
+    const { width, height } = details.getBoundingClientRect();
+    const viewportWidth = document.documentElement.clientWidth;
+    if (tile.bottom <= 0 || tile.top >= innerHeight) {
+      hide();
+      return;
+    }
+    const top = tile.bottom + 6 + height <= innerHeight - 8 ? tile.bottom + 6 : tile.top - height - 6;
+    details.style.left = `${Math.max(8, Math.min(tile.left, viewportWidth - width - 8))}px`;
+    details.style.top = `${Math.max(8, top)}px`;
+  }
+
+  function show(button, body) {
+    clearTimeout(hideTimer);
+    if (active !== button) {
+      hide();
+      active = button;
+      active.setAttribute("aria-expanded", "true");
+      details.replaceChildren(body);
+      details.hidden = false;
+    }
+    place();
+  }
+
+  function scheduleHide() {
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => {
+      if (!pinned && !active?.matches(":hover, :focus-visible") && !details.matches(":hover, :focus-within")) hide();
+    }, 180);
+  }
+
+  details.addEventListener("pointerenter", () => clearTimeout(hideTimer));
+  details.addEventListener("pointerleave", scheduleHide);
+  details.addEventListener("focusout", scheduleHide);
+  window.addEventListener("resize", place);
+  window.addEventListener("scroll", place, { passive: true });
+  document.addEventListener("pointerdown", (event) => {
+    if (active && !active.contains(event.target) && !details.contains(event.target)) hide();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !active || get("keyword-dialog").open) return;
+    if (details.contains(document.activeElement)) active.focus({ preventScroll: true });
+    hide();
+  });
+
+  function bind(button, body) {
+    button.setAttribute("aria-controls", details.id);
+    button.setAttribute("aria-expanded", "false");
+    button.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "touch") show(button, body);
+    });
+    button.addEventListener("pointerleave", scheduleHide);
+    button.addEventListener("focus", () => {
+      if (button.matches(":focus-visible")) show(button, body);
+    });
+    button.addEventListener("blur", scheduleHide);
+    button.addEventListener("click", (event) => {
+      if (active === button && pinned) {
+        hide();
+        return;
+      }
+      show(button, body);
+      pinned = active === button;
+      if (pinned && event.detail === 0) details.focus({ preventScroll: true });
+    });
+  }
+
+  return { bind, hide };
+}
+
 function initialize() {
   if (!data) {
     content.append(element("p", "Run py -3 ascensions-site/export.py to generate the local data."));
     return;
   }
   get("version").textContent = `Core Systems ${data.version}`;
-  const pages = { ascensions: get("ascensions-link"), artifacts: get("artifacts-link") };
-  pages[artifactsPage ? "artifacts" : "ascensions"].setAttribute("aria-current", "page");
+  const pages = { ascensions: get("ascensions-link"), artifacts: get("artifacts-link"), skills: get("skills-link") };
+  pages[view].setAttribute("aria-current", "page");
+  const school = get("school");
+  const skillDetails = view === "skills" ? skillDetailsController() : null;
   get("search-form").addEventListener("submit", (event) => event.preventDefault());
   search.value = current.searchParams.get("query") ?? "";
 
   const records = [];
   const sections = new Map();
+  const skillSections = new Map();
   const shortcuts = [];
-  if (artifactsPage) {
-    get("layout").classList.add("artifacts-layout");
-    for (const item of data.artifacts) {
-      const record = createArtifact(item);
+  if (view !== "ascensions") {
+    const isSkills = view === "skills";
+    get("layout").classList.add(isSkills ? "skills-layout" : "list-layout");
+    const items = isSkills ? data.skills ?? [] : data.artifacts;
+    if (isSkills) {
+      get("skill-filters").hidden = false;
+      get("skill-credit").hidden = false;
+      const schoolOrder = ["Warfare", "Hydrosophist", "Geomancer", "Necromancer", "Scoundrel", "Huntsman",
+        "Pyrokinetic", "Summoning", "Aerotheurge", "Polymorph", "Source", "Other"];
+      const available = new Set(items.map((skill) => skill.school));
+      for (const name of new Set([...schoolOrder, ...available])) {
+        if (!available.has(name)) continue;
+        school.append(new Option(name, name));
+        const section = element("section", "", "skill-school");
+        const grid = element("div", "", "skill-grid");
+        section.append(element("h2", name), grid);
+        content.append(section);
+        skillSections.set(name, { section, grid });
+      }
+    }
+    for (const item of items) {
+      const record = isSkills ? createSkill(item, skillDetails.bind) : createArtifact(item);
       records.push(record);
-      content.append(record.panel);
+      const container = isSkills ? skillSections.get(item.school).grid : content;
+      container.append(record.panel);
     }
   } else {
     get("sidebar").hidden = false;
@@ -159,11 +307,13 @@ function initialize() {
   }
 
   function filter() {
+    skillDetails?.hide();
     const query = search.value.trim().toLowerCase();
     let count = 0;
-    for (const { panel, title, entries } of records) {
+    for (const { panel, title, entries, school: skillSchool } of records) {
       const titleMatch = title.includes(query);
-      const matches = titleMatch || entries.some(({ text }) => text.includes(query));
+      const matches = (!school.value || school.value === skillSchool) &&
+        (titleMatch || entries.some(({ text }) => text.includes(query)));
       panel.hidden = !matches;
       if (matches) count++;
       for (const { entry, text } of entries) {
@@ -171,8 +321,9 @@ function initialize() {
       }
     }
     for (const { section } of sections.values()) section.hidden = !section.querySelector(".cluster:not([hidden])");
+    for (const { section, grid } of skillSections.values()) section.hidden = !grid.querySelector(".skill-tile:not([hidden])");
     get("empty").hidden = count > 0;
-    const noun = artifactsPage ? "artifact" : "cluster";
+    const noun = { ascensions: "cluster", artifacts: "artifact", skills: "skill" }[view];
     get("results").textContent = `${count} ${noun}${count === 1 ? "" : "s"}`;
 
     const url = new URL(location.href);
@@ -181,13 +332,15 @@ function initialize() {
     // Browsers restrict rewriting the query string of file:// pages.
     if (location.protocol !== "file:" && url.href !== location.href) history.replaceState(null, "", url.href);
     url.hash = "";
-    url.searchParams.delete("view");
-    pages.ascensions.href = url.href;
-    url.searchParams.set("view", "artifacts");
-    pages.artifacts.href = url.href;
+    for (const [name, link] of Object.entries(pages)) {
+      if (name === "ascensions") url.searchParams.delete("view");
+      else url.searchParams.set("view", name);
+      link.href = url.href;
+    }
   }
 
   search.addEventListener("input", filter);
+  school.addEventListener("change", filter);
   get("cluster-query").addEventListener("input", (event) => {
     const query = event.target.value.trim().toLowerCase();
     for (const link of shortcuts) link.hidden = !link.textContent.toLowerCase().includes(query);

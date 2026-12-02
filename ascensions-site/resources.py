@@ -106,14 +106,67 @@ def lsf_items(path):
             yield item
 
 
-def atlas_icons(dds: Path, index: Path, keys):
-    """Yield PNGs for the named BC3/DXT5 tiles in the game's atlas."""
+def read_icon_dds(dds):
     source = dds.read_bytes()
+    if len(source) < 128 or source[:4] != b"DDS " or source[84:88] not in {b"DXT3", b"DXT5"}:
+        raise ValueError(f"Unsupported DDS icon texture: {dds}")
     height, width = unpack("<II", source[12:20])
-    if source[:4] != b"DDS " or source[84:88] != b"DXT5" or width % 4 or height % 4:
-        raise ValueError(f"Unsupported DDS atlas: {dds}")
+    if not width or not height or width % 4 or height % 4:
+        raise ValueError(f"Unsupported DDS icon dimensions: {dds}")
     if len(source) < 128 + width * height:
-        raise ValueError(f"Truncated DDS atlas: {dds}")
+        raise ValueError(f"Truncated DDS icon texture: {dds}")
+    return source, width, height
+
+
+def dds_tile_png(source, width, x0, y0, x1, y1):
+    explicit_alpha = source[84:88] == b"DXT3"
+    tile_width, tile_height = x1 - x0, y1 - y0
+    pixels = bytearray(tile_width * tile_height * 4)
+    for by in range(y0 // 4, (y1 + 3) // 4):
+        for bx in range(x0 // 4, (x1 + 3) // 4):
+            offset = 128 + (by * (width // 4) + bx) * 16
+            if explicit_alpha:
+                alpha = range(0, 256, 17)
+                alpha_bits = 4
+                alpha_indices = int.from_bytes(source[offset:offset + 8], "little")
+            else:
+                a, b = source[offset:offset + 2]
+                alpha = [a, b] + ([(a * (7 - i) + b * i) // 7 for i in range(1, 7)] if a > b
+                                  else [(a * (5 - i) + b * i) // 5 for i in range(1, 5)] + [0, 255])
+                alpha_bits = 3
+                alpha_indices = int.from_bytes(source[offset + 2:offset + 8], "little")
+            alpha_mask = (1 << alpha_bits) - 1
+            c0, c1, color_indices = unpack("<HHI", source[offset + 8:offset + 16])
+            colors = [((c >> 11) * 255 // 31, ((c >> 5) & 63) * 255 // 63, (c & 31) * 255 // 31)
+                      for c in (c0, c1)]
+            colors += [tuple((p * (3 - i) + q * i) // 3 for p, q in zip(*colors[:2])) for i in (1, 2)]
+            for py in range(4):
+                for px in range(4):
+                    x, y = bx * 4 + px, by * 4 + py
+                    if x0 <= x < x1 and y0 <= y < y1:
+                        i = py * 4 + px
+                        opacity = alpha[(alpha_indices >> (i * alpha_bits)) & alpha_mask]
+                        rgba = (*colors[(color_indices >> (i * 2)) & 3], opacity)
+                        pos = ((y - y0) * tile_width + x - x0) * 4
+                        pixels[pos:pos + 4] = bytes(rgba)
+
+    def chunk(kind, data):
+        return pack(">I", len(data)) + kind + data + pack(">I", crc32(kind + data))
+
+    stride = tile_width * 4
+    rows = b"".join(b"\0" + pixels[i:i + stride] for i in range(0, len(pixels), stride))
+    header = pack(">IIBBBBB", tile_width, tile_height, 8, 6, 0, 0, 0)
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", compress(rows)) + chunk(b"IEND", b"")
+
+
+def dds_icon(dds):
+    source, width, height = read_icon_dds(dds)
+    return dds_tile_png(source, width, 0, 0, width, height)
+
+
+def atlas_icons(dds: Path, index: Path, keys):
+    """Yield PNGs for the named tiles in the game's icon atlas."""
+    source, width, height = read_icon_dds(dds)
 
     for node in ElementTree.parse(index).findall(".//node[@id='IconUV']"):
         fields = {attr.attrib["id"]: attr.attrib["value"] for attr in node}
@@ -126,32 +179,4 @@ def atlas_icons(dds: Path, index: Path, keys):
         y1 = round(float(fields["V2"]) * height + 0.5)
         if not (0 <= x0 < x1 <= width and 0 <= y0 < y1 <= height):
             raise ValueError(f"Invalid tile bounds: {name}")
-        tile_width, tile_height = x1 - x0, y1 - y0
-        pixels = bytearray(tile_width * tile_height * 4)
-        for by in range(y0 // 4, (y1 + 3) // 4):
-            for bx in range(x0 // 4, (x1 + 3) // 4):
-                offset = 128 + (by * (width // 4) + bx) * 16
-                a, b = source[offset:offset + 2]
-                alpha = [a, b] + ([(a * (7 - i) + b * i) // 7 for i in range(1, 7)] if a > b
-                                  else [(a * (5 - i) + b * i) // 5 for i in range(1, 5)] + [0, 255])
-                alpha_indices = int.from_bytes(source[offset + 2:offset + 8], "little")
-                c0, c1, color_indices = unpack("<HHI", source[offset + 8:offset + 16])
-                colors = [((c >> 11) * 255 // 31, ((c >> 5) & 63) * 255 // 63, (c & 31) * 255 // 31)
-                          for c in (c0, c1)]
-                colors += [tuple((p * (3 - i) + q * i) // 3 for p, q in zip(*colors[:2])) for i in (1, 2)]
-                for py in range(4):
-                    for px in range(4):
-                        x, y = bx * 4 + px, by * 4 + py
-                        if x0 <= x < x1 and y0 <= y < y1:
-                            i = py * 4 + px
-                            rgba = (*colors[(color_indices >> (i * 2)) & 3], alpha[(alpha_indices >> (i * 3)) & 7])
-                            pos = ((y - y0) * tile_width + x - x0) * 4
-                            pixels[pos:pos + 4] = bytes(rgba)
-
-        def chunk(kind, data):
-            return pack(">I", len(data)) + kind + data + pack(">I", crc32(kind + data))
-
-        stride = tile_width * 4
-        rows = b"".join(b"\0" + pixels[i:i + stride] for i in range(0, len(pixels), stride))
-        header = pack(">IIBBBBB", tile_width, tile_height, 8, 6, 0, 0, 0)
-        yield name, b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", compress(rows)) + chunk(b"IEND", b"")
+        yield name, dds_tile_png(source, width, x0, y0, x1, y1)

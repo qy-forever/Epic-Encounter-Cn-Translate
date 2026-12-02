@@ -1,6 +1,6 @@
 # Epic Encounters 本地检索站
 
-直接双击 `dist/index.html` 即可离线浏览 Ascensions 和 Artifacts。输入关键词可搜索簇名、节点效果或神器说明。点击说明中的黄色关键词可以查看定义。
+直接双击 `dist/index.html` 即可离线浏览 Ascensions、Artifacts 和 Skills。Skills 按学派分组，可用名称、效果或技能 ID 搜索，也可以按学派筛选。悬浮、键盘聚焦或点按技能图标即可查看效果和消耗。点击说明中的黄色关键词可以查看定义。
 
 ## 从解包文件重新生成数据
 
@@ -12,6 +12,10 @@ py -3 .\ascensions-site\export.py
 
 脚本读取 `unpacked/Epic_Encounters_Core_63bb9b65-2964-4c10-be5b-55a63ec02fa0/` 中的 DOS2 DE 资源，生成 `dist/data.js` 和 `dist/icons/`。这两项是本地生成文件。静态站目录可以整体复制到其他位置后使用。
 
-当前数据取自本地 EE Core Systems。节点按上游的五个 Aspect 和三个 Tier 排序，用 Mod 奖励脚本排除未使用的节点说明。神器名称优先取本地 Focused Rune 的显示名，图标从本地 DDS 图集裁切。Derpy’s 和 Epip 的改动需要相应的 Mod 输入。
+节点和神器来自本地 EE Core Systems。节点按上游的五个 Aspect 和三个 Tier 排序，用 Mod 奖励脚本排除未使用的节点说明。神器名称优先取本地 Focused Rune 的显示名，图标从本地 DDS 图集裁切。
+
+技能读取 EE Core 和已解包的 EE Origins 的 `Stats/Generated/Data/Skill_*.txt`，再按本地化键读取名称和说明。同 ID 的技能合并为一条，Origins 的定义优先。列表只显示有名称和效果说明的技能，并过滤敌人专用技能及测试条目。方括号中的参数由游戏计算。Derpy’s 和 Epip 的改动需要相应的 Mod 输入。
+
+技能图标优先取 EE 本地图集，其次读取项目内 `skill-icons/` 中按图标键保存的 PNG。这些 PNG 是从 [Pinewood Skill Viewer 的公开图标目录](https://github.com/PinewoodPip/skillviewer/tree/main/src/images/skills) 导入的本地副本。导出和浏览均读取本地文件，网站从 `dist/icons/` 加载图片。虚线边框表示用学派图案或首字母补位。[排列参考](https://www.pinewood.team/skillviewer/)
 
 页面和提取逻辑改编自 [DoS2_EE_AscensionsSearcher](https://github.com/marrollar/DoS2_EE_AscensionsSearcher/tree/0c49cf542804e1b6e1d60cfa1b14d0167ca0892a)，资源读取参考 [Norbyte LSLib v1.20.4](https://github.com/Norbyte/lslib/tree/v1.20.4)。两者的 MIT 声明见 [LICENSE](LICENSE)。

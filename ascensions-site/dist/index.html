@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Epic Encounters Ascension &amp; Artifact Searcher</title>
+  <title>Epic Encounters Ascension, Artifact &amp; Skill Searcher</title>
   <link rel="stylesheet" href="site.css">
   <script src="data.js" defer></script>
   <script src="site.js" defer></script>
@@ -18,6 +18,7 @@
       <nav aria-label="Reference pages">
         <a id="ascensions-link" href="?">Ascensions</a>
         <a id="artifacts-link" href="?view=artifacts">Artifacts</a>
+        <a id="skills-link" href="?view=skills">Skills</a>
       </nav>
     </div>
     <form role="search" id="search-form">
@@ -25,6 +26,11 @@
       <input type="search" id="query" placeholder="Keyword search…" autocomplete="off">
       <output id="results" aria-live="polite"></output>
     </form>
+    <div id="skill-filters" hidden>
+      <label for="school">School</label>
+      <div class="school-select"><select id="school"><option value="">All schools</option></select></div>
+      <span>Hover or tap a skill for details. Dashed frames mark fallback icons.</span>
+    </div>
   </header>
   <div class="layout" id="layout">
     <aside id="sidebar" hidden>
@@ -37,6 +43,7 @@
     </aside>
     <main id="content">
       <p id="empty" hidden>No results.</p>
+      <aside id="skill-details" aria-labelledby="skill-detail-title" tabindex="-1" hidden></aside>
       <noscript>Enable JavaScript to browse the local reference.</noscript>
     </main>
   </div>
@@ -45,6 +52,6 @@
     <h2 id="keyword-name"></h2>
     <div id="keyword-description"></div>
   </dialog>
-  <footer>Adapted from <a href="https://github.com/marrollar/DoS2_EE_AscensionsSearcher">marrollar’s Ascension and Artifact Searcher</a>.</footer>
+  <footer>Adapted from <a href="https://github.com/marrollar/DoS2_EE_AscensionsSearcher">marrollar’s Ascension and Artifact Searcher</a><span id="skill-credit" hidden>. Skill icons and layout reference from <a href="https://www.pinewood.team/skillviewer/">Pinewood’s Skill Viewer</a></span>.</footer>
 </body>
 </html>
