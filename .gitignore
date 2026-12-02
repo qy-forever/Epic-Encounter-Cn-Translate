@@ -1,0 +1,4 @@
+# Ignore top-level folder contents. Keep mod sources and folder placeholders.
+/*/*
+!/modding/**
+!/*/.gitkeep
