@@ -71,4 +71,6 @@ $source = "unpacked/Derpy's EE2 tweaks V269"
 py -3 scripts/localization/build_derpy.py
 ```
 
-运行 `pack-mod.cmd` 并选择 `DerpyEEChineseLocalization`。译文维护在 [derpy.json](scripts/localization/derpy.json)，运行 `py -3 scripts/localization/build_derpy.py --catalog` 可在 `unpacked/.derpy-catalog.json` 查看对应的原文与资源键。游戏内可优先核对「闪电术」的源力注能、飞升节点提示、「堆叠状态、重创与蹂躏」日志和知识药剂对话。
+运行 `pack-mod.cmd` 并选择 `DerpyEEChineseLocalization`。译文维护在 [derpy.json](scripts/localization/derpy.json)，运行 `py -3 scripts/localization/build_derpy.py --catalog` 可在 `unpacked/.derpy-catalog.json` 查看对应的原文与资源键。游戏内可优先核对「闪电术」的秘源注能、飞升节点提示、「堆叠状态、重创与蹂躏」日志和知识药剂对话。
+
+V269 译文参考 `CN_Derpy's EE2 tweaks v256.pak` 的中文面板、技能说明和状态名称，术语沿用 EE 英中术语表，数值、条件与效果以 V269 英文资源为准。

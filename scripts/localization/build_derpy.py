@@ -18,7 +18,7 @@ from skills import ENTRY, FIELD
 
 NAME = "DerpyEEChineseLocalization"
 ADDON_ID = UUID("67b98a09-d45e-4f51-a676-ba51abe7a294")
-ADDON_VERSION = str(268435457)  # DOS2 1.0.0.1
+ADDON_VERSION = str(268435458)  # DOS2 1.0.0.2
 FOLDER = f"{NAME}_{ADDON_ID}"
 DESTINATION = ROOT / "modding" / NAME
 SOURCE = UNPACKED / "Derpy's EE2 tweaks V269"

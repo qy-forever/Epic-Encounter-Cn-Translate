@@ -1,6 +1,7 @@
 """Export EE Ascensions, Artifacts, Skills, and keyword descriptions without SQL."""
 
-from collections import defaultdict
+from collections import Counter, defaultdict
+from html import unescape
 import json
 from pathlib import Path
 import re
@@ -45,6 +46,11 @@ IMPLICIT = re.compile(r"(?:Gain:|获得：)</font>(?:<br>)*(.*?)(?:<br>)*"
 REACTION = re.compile(r'<br><font color=[\'"]cb9780[\'"]>&gt;</font>\s*'
                       r'<font color=[\'"]ebc808[\'"]\s*>(?:Reaction:|反应动作[：:])')
 SCHOOL_TEXTURES = {"Huntsman": "Marksman", "Necromancer": "Necromancy", "Pyrokinetic": "Pyromancer", "Summoning": "Summoner"}
+
+
+EFFECT_BREAK = re.compile(r"(<br\s*/?>)", re.I)
+EFFECT_MARKUP = re.compile(r"(<[^>]+>|&(?:#[xX]?[a-fA-F0-9]+|[A-Za-z]+);)")
+EFFECT_NUMBER = re.compile(r"[+-]?\d+(?:\.\d+)?")
 
 
 def clean(value):
@@ -180,6 +186,101 @@ def stats_strings(folder):
     return dict(row for path in sorted(folder.glob("*.lsb")) for row in lsb_localization(path))
 
 
+def effect_text(html):
+    return " ".join(unescape(derpy.TAG.sub("", html)).split())
+
+
+def match_effect_values(english, chinese, updated):
+    """Carry EE wording forward when the English effect only changes its numbers."""
+    before, after = effect_text(english), effect_text(updated)
+    if EFFECT_NUMBER.sub("#", before) != EFFECT_NUMBER.sub("#", after):
+        return None
+    old = EFFECT_NUMBER.findall(before)
+    new = EFFECT_NUMBER.findall(after)
+    if Counter(old) != Counter(EFFECT_NUMBER.findall(effect_text(chinese))):
+        return None
+    replacements = dict(zip(old, new))
+    if any(replacements[value] != replacement for value, replacement in zip(old, new)):
+        return None
+    parts = EFFECT_MARKUP.split(chinese)
+    for index in range(0, len(parts), 2):
+        parts[index] = EFFECT_NUMBER.sub(lambda match: replacements.get(match[0], match[0]), parts[index])
+    revised = "".join(parts)
+    if Counter(new) == Counter(EFFECT_NUMBER.findall(effect_text(revised))):
+        return revised
+    return None
+
+
+def align_effect(english, chinese, updated, translated):
+    if not all((english, chinese, updated, translated)):
+        return translated
+    if aligned := match_effect_values(english, chinese, updated):
+        return aligned
+
+    before, before_zh = EFFECT_BREAK.split(english), EFFECT_BREAK.split(chinese)
+    after, after_zh = EFFECT_BREAK.split(updated), EFFECT_BREAK.split(translated)
+    if len(before) != len(before_zh) or len(after) != len(after_zh):
+        return translated
+    clauses = defaultdict(set)
+    for source, translation in zip(before[::2], before_zh[::2]):
+        clauses[EFFECT_NUMBER.sub("#", effect_text(source))].add((source, translation))
+
+    def tags(text):
+        return re.findall(r"</?\w+", "".join(derpy.TAG.findall(text)))
+
+    for index in range(0, len(after), 2):
+        source = effect_text(after[index])
+        if len(source) < 20 or not source.endswith((".", "!", "?")):
+            continue
+        candidates = clauses.get(EFFECT_NUMBER.sub("#", source), ())
+        if len(candidates) == 1:
+            old, old_zh = next(iter(candidates))
+            if tags(old) == tags(old_zh) == tags(after[index]) == tags(after_zh[index]):
+                replacement = match_effect_values(old, old_zh, after[index])
+                if replacement:
+                    after_zh[index] = replacement
+    return "".join(after_zh)
+
+
+def align_dp_copy(ee, dp):
+    def pair_records(base, updated):
+        by_id = {record["id"]: record for record in base}
+        return ((by_id[record["id"]], record) for record in updated if record["id"] in by_id)
+
+    def align_fields(english, chinese, updated, translated, *fields):
+        for field in fields:
+            value, base = translated.get(field), chinese.get(field)
+            source, dp_source = english.get(field), updated.get(field)
+            if value and (value != base or source != dp_source):
+                translated[field] = align_effect(source, base, dp_source, value)
+
+    for group, fields in (("skills", ("description", "statsText")), ("artifacts", ("description",)),
+                          ("ascensions", ("rewards",))):
+        for original, updated in pair_records(ee[group], dp[group]):
+            align_fields(original, original["zh"], updated, updated["zh"], *fields)
+            if group != "ascensions":
+                continue
+            english_nodes = {node["id"]: node for node in original["nodes"]}
+            updated_nodes = {node["id"]: node for node in updated["nodes"]}
+            for base_zh, dp_zh in pair_records(original["zh"]["nodes"], updated["zh"]["nodes"]):
+                base_node, dp_node = english_nodes.get(base_zh["id"]), updated_nodes.get(dp_zh["id"])
+                if not base_node or not dp_node:
+                    continue
+                align_fields(base_node, base_zh, dp_node, dp_zh, "implicit")
+                base_choices = {choice["id"]: choice for choice in base_node["choices"]}
+                dp_choices = {choice["id"]: choice for choice in dp_node["choices"]}
+                for base_copy, dp_copy in pair_records(base_zh["choices"], dp_zh["choices"]):
+                    if base_copy["id"] in base_choices and dp_copy["id"] in dp_choices:
+                        align_fields(base_choices[base_copy["id"]], base_copy, dp_choices[dp_copy["id"]], dp_copy,
+                                     "description")
+    for key, translated in dp["keywordsZh"].items():
+        if key in ee["keywordsZh"]:
+            translated["description"] = align_effect(
+                ee["keywords"].get(key), ee["keywordsZh"][key]["description"],
+                dp["keywords"].get(key), translated["description"],
+            )
+
+
 def site_data(localization, used, public, translations, keyed, sources, skill_options=None, english=None):
     def translate_skill(key, value, handle):
         value, handle = keyed.get(key, (value, handle))
@@ -250,6 +351,8 @@ def export():
     payload = site_data(localization, used, public, translations, keyed, skill_sources)
     groups, items, skills, keywords = (payload[key] for key in ("ascensions", "artifacts", "skills", "keywords"))
     dp = dp_data(localization, used, public, translations, keyed, skill_sources) if derpy.SOURCE.is_dir() else None
+    if dp:
+        align_dp_copy(payload, dp)
     all_skills = [*skills, *dp["skills"]] if dp else skills
     textures = public / "Assets" / "Textures"
     artifact_keys = {item["icon"] for item in items}
