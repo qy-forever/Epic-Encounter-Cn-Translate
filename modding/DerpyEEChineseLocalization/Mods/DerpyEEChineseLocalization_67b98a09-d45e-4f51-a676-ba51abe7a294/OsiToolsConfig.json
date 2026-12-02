@@ -1,0 +1,5 @@
+{
+    "RequiredExtensionVersion": 47,
+    "ModTable": "DerpyEEChineseLocalization",
+    "FeatureFlags": ["Lua"]
+}

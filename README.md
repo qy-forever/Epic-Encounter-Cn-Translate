@@ -56,3 +56,19 @@ Git 忽略原始包、解包文件、打包成品以及网站生成的 `dist/dat
 定稿术语来自 [EE 译名校对表](EE%20译名校对表.md)。单条补译和旧译修正维护在 [additional.tsv](scripts/localization/additional.tsv)。构建时生成 [新增译文清单](EE%20汉化新增译文.md) 和 Add-on 资源。
 
 游戏内可用测试档抽查「源力注能」技能、飞升「天马」星座、「风暴之眼」神器、Origins 的「酸蚀孢子」、游戏日志和四种词条融合失败提示。退出测试档后关闭汉化，再用同一测试档核对原包文本。
+
+## Derpy's EE2 tweaks V269 简体中文 Add-on
+
+`DerpyEEChineseLocalization` 依赖 Derpy 原包和 `EEChineseLocalization`。将游戏语言设为简体中文，先启用 Core Systems、Origins 和 Epip，再启用 Derpy 原包、`EEChineseLocalization` 和本汉化。原包文件名为 V269，其 `meta.lsx` 内部版本为 1.0.0.270。
+
+重新生成时，沿用上面的 EE 解包与构建准备，再在项目目录运行以下 PowerShell 命令。便携 .NET 的设置与 EE 流程相同。
+
+```powershell
+$divine = '.\resource\ExportTool-v1.20.4\Packed\Tools\Divine.exe'
+$source = "unpacked/Derpy's EE2 tweaks V269"
+& $divine -g dos2de -a extract-package -s "resource/Derpy's EE2 tweaks V269.pak" -d $source
+& $divine -g dos2de -a convert-resources -s $source -d 'unpacked/.derpy-lsx' -i lsf -o lsx
+py -3 scripts/localization/build_derpy.py
+```
+
+运行 `pack-mod.cmd` 并选择 `DerpyEEChineseLocalization`。译文维护在 [derpy.json](scripts/localization/derpy.json)，运行 `py -3 scripts/localization/build_derpy.py --catalog` 可在 `unpacked/.derpy-catalog.json` 查看对应的原文与资源键。游戏内可优先核对「闪电术」的源力注能、飞升节点提示、「堆叠状态、重创与蹂躏」日志和知识药剂对话。
