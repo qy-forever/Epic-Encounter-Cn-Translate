@@ -3,7 +3,9 @@
 !/modding/**
 !/*/.gitkeep
 !/ascensions-site/**
+!/scripts/**
 /ascensions-site/__pycache__/
+/scripts/site/__pycache__/
 !/ascensions-site/skill-icons/
 /ascensions-site/dist/data.js
 /ascensions-site/dist/icons/

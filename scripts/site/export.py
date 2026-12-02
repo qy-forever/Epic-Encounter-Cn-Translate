@@ -10,7 +10,8 @@ from resources import atlas_icons, dds_icon, lsb_localization, lsf_items
 from skills import read_skills
 
 
-SITE = Path(__file__).resolve().parent
+PROJECT = Path(__file__).resolve().parents[2]
+SITE = PROJECT / "ascensions-site"
 CORE = "Epic_Encounters_Core_63bb9b65-2964-4c10-be5b-55a63ec02fa0"
 ORIGINS = "Epic_Encounters_d2d724e6-13c2-47c3-b356-19c3ff8bc622"
 CLUSTER_ORDER = {
@@ -135,7 +136,7 @@ def artifacts(public):
 
 
 def export():
-    unpacked = SITE.parent / "unpacked"
+    unpacked = PROJECT / "unpacked"
     core = unpacked / CORE
     mod = core / "Mods" / CORE
     public = core / "Public" / CORE

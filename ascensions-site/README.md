@@ -4,11 +4,7 @@
 
 ## 从解包文件重新生成数据
 
-在仓库根目录运行以下命令。脚本需要 Python 3.9 或更新版本，只用标准库。
-
-```powershell
-py -3 .\ascensions-site\export.py
-```
+在资源管理器双击 [scripts/build-site.cmd](../scripts/build-site.cmd)。脚本需要带有 `py` 启动器的 Windows Python 3.9 或更新版本，只用标准库。完成后打开或刷新 `dist/index.html`。需要检查提取逻辑时，双击 [scripts/test-site.cmd](../scripts/test-site.cmd)。
 
 脚本读取 `unpacked/Epic_Encounters_Core_63bb9b65-2964-4c10-be5b-55a63ec02fa0/` 中的 DOS2 DE 资源，生成 `dist/data.js` 和 `dist/icons/`。这两项是本地生成文件。静态站目录可以整体复制到其他位置后使用。
 

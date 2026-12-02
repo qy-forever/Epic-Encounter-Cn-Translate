@@ -237,7 +237,7 @@ function skillDetailsController() {
 
 function initialize() {
   if (!data) {
-    content.append(element("p", "Run py -3 ascensions-site/export.py to generate the local data."));
+    content.append(element("p", "Double-click scripts/build-site.cmd to generate the local data."));
     return;
   }
   get("version").textContent = `Core Systems ${data.version}`;
