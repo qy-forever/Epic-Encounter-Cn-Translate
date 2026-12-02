@@ -178,7 +178,7 @@
 | Adaptation | 适应 | `Adaptation`，技能、层数和状态共用 |
 | Benevolence | 仁慈 | `Benevolence`，由「怜悯」技能触发 |
 | Celestial | 天文 | `Celestial`，反应动作 |
-| Centurion | 百夫长 | `Centurion`，反应动作。飞升星簇 `The Centurion` 沿用同名 |
+| Centurion | 百夫长 | `Centurion`，反应动作。飞升星座 `The Centurion` 沿用同名 |
 | Defiance | 蔑视 | `Defiance`。旧状态标题「挑衅」统一为「蔑视」。技能 `Provoke` 保留「挑衅」 |
 | Disintegrate / Disintegrating | 瓦解 | `Disintegrate`，状态前缀同译 |
 | Elementalist | 元素主义者 | `Elementalist`，反应动作 |
@@ -195,11 +195,11 @@
 | Ward | 守望 | `Ward` |
 | Wither / Withered | 枯萎 | `Wither`，技能 `Horrid Wilting` 为「枯萎术」 |
 
-### 飞升星簇
+### 飞升星座
 
-收录 60 个可选星簇。出处为 `AMER_UI_Ascension.lsb`，键由 `AMER_UI_Ascension_`、星簇 ID 和 `_Title` 拼成。中文标题沿用旧版斜杠前的名称。
+收录 60 个可选星座。出处为 `AMER_UI_Ascension.lsb`，键由 `AMER_UI_Ascension_`、星座 ID 和 `_Title` 拼成。中文标题沿用旧版斜杠前的名称。
 
-| 分支 · 阶层 | 英文 | 主译 | 星簇 ID | 备注 |
+| 分支 · 阶层 | 英文 | 主译 | 星座 ID | 备注 |
 | --- | --- | --- | --- | --- |
 | 力 · 1 | The Hatchet | 斧头 | `Force_TheHatchet` |  |
 | 力 · 1 | The Hornet | 大黄蜂 | `Force_TheHornet` |  |
