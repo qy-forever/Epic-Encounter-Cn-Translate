@@ -18,6 +18,7 @@ from skills import ENTRY, FIELD
 
 NAME = "DerpyEEChineseLocalization"
 ADDON_ID = UUID("67b98a09-d45e-4f51-a676-ba51abe7a294")
+ADDON_VERSION = str(268435457)  # DOS2 1.0.0.1
 FOLDER = f"{NAME}_{ADDON_ID}"
 DESTINATION = ROOT / "modding" / NAME
 SOURCE = UNPACKED / "Derpy's EE2 tweaks V269"
@@ -52,9 +53,10 @@ def metadata():
             node.append(deepcopy(source.find(f"attribute[@id='{field}']")))
     for field, value in {
         "Description": "Derpy's EE2 tweaks V269 简体中文翻译。",
-        "Folder": FOLDER, "Name": NAME, "UUID": str(ADDON_ID),
+        "Folder": FOLDER, "Name": NAME, "UUID": str(ADDON_ID), "Version": ADDON_VERSION,
     }.items():
         info.find(f"attribute[@id='{field}']").set("value", value)
+    info.find("children/node[@id='PublishVersion']/attribute[@id='Version']").set("value", ADDON_VERSION)
     return root
 
 
@@ -73,6 +75,11 @@ def ref_tables():
                             stock[key] = text
                         elif stock.get(key) != text:
                             yield f"{path.stem.removeprefix('Skill_')}_{field}.lsb", key, text
+
+
+def skill_properties():
+    text = (SOURCE_MOD / LOCATION / "SourceVamp.lua").read_text(encoding="utf-8-sig")
+    return re.findall(r'Ext\.StatAddCustomDescription\(' + LUA_VALUE + r', "SkillProperties", ' + LUA_VALUE, text)
 
 
 def read_lua(add):
@@ -115,9 +122,8 @@ def read_lua(add):
         ("PotionTooltips.lua", "Item"),
         ("SourceVamp.lua", "Skill"),
     ):
-        text = source(script)
-        values = (re.findall(r', "SkillProperties", ' + LUA_VALUE, text) if kind == "Skill"
-                  else [value for _, value in re.findall(LUA_TEXT, text)])
+        values = ([value for _, value in skill_properties()] if kind == "Skill"
+                  else [value for _, value in re.findall(LUA_TEXT, source(script))])
         tooltips[kind] = {value: add(f"Tooltip/{script}", value) for value in values}
     assert all(tooltips.values())
     return {"skills": dict(patch), "ascensions": ascensions, "tooltips": tooltips}
@@ -129,6 +135,10 @@ def lua_literal(value):
     if isinstance(value, list):
         return "{" + ", ".join(map(lua_literal, value)) + "}"
     return "{\n" + "".join(f"[{lua_literal(k)}] = {lua_literal(v)},\n" for k, v in value.items()) + "}"
+
+
+def translation_id(english):
+    return sha256(english.encode()).hexdigest()[:20]
 
 
 def quantities(text):
@@ -148,7 +158,7 @@ def build(catalog_only=False):
     chinese = {}
 
     def add(key, english, handle=None):
-        text_id = sha256(english.encode()).hexdigest()[:20]
+        text_id = translation_id(english)
         handle = handle or "h" + str(uuid5(ADDON_ID, f"{key}/{text_id}")).replace("-", "g")
         if not re.search("[a-z]", TAG.sub("", english), re.I):
             return handle

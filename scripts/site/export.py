@@ -4,10 +4,14 @@ from collections import defaultdict
 import json
 from pathlib import Path
 import re
+import sys
 from xml.etree import ElementTree
 
 from resources import atlas_icons, dds_icon, lsb_localization, lsf_items
 from skills import read_skills
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "localization"))
+import build_derpy as derpy
 
 
 PROJECT = Path(__file__).resolve().parents[2]
@@ -37,7 +41,7 @@ NODE = re.compile(r"Node_(\d+)(?:\.(\d+))?")
 BULLET = '<font color="cb9780">&gt;</font>'
 IMPLICIT = re.compile(r"(?:Gain:|获得：)</font>(?:<br>)*(.*?)(?:<br>)*"
                       r"(?:<font color=['\"]a8a8a8['\"]>(?:Additionally, you may choose from:|"
-                      r"(?:并且，)?你可以选择：)</font>|$)", re.S)
+                      r"(?:并且，)?你可以选择：|此外，还可从以下效果中选择：)</font>|$)", re.S)
 REACTION = re.compile(r'<br><font color=[\'"]cb9780[\'"]>&gt;</font>\s*'
                       r'<font color=[\'"]ebc808[\'"]\s*>(?:Reaction:|反应动作[：:])')
 SCHOOL_TEXTURES = {"Huntsman": "Marksman", "Necromancer": "Necromancy", "Pyrokinetic": "Pyromancer", "Summoning": "Summoner"}
@@ -49,7 +53,8 @@ def clean(value):
     return re.sub(
         r"(?:<br>)*<font color=['\"]a8a8a8['\"]>(?:You may choose from:|"
         r"Click on this node again to allocate it, granting:|Click on a node to view its properties\.|"
-        r"再次点击该节点进行分配，获得：|点击节点查看其属性。)</font>(?:<br>)*",
+        r"再次点击该节点进行分配，获得：|再次点击此节点即可分配，获得：|"
+        r"可从以下效果中选择：|点击节点查看其属性。)</font>(?:<br>)*",
         "", value, flags=re.IGNORECASE,
     ).strip()
 
@@ -124,7 +129,8 @@ def keyword_descriptions(localization, translations):
     return descriptions, chinese
 
 
-def artifacts(public, translations):
+def artifacts(public, translations, english=None):
+    english = english or {}
     names, chinese_names, icons = {}, {}, {}
     for path in sorted((public / "RootTemplates").glob("*.lsf")):
         if path.name == "_merged.lsf":
@@ -135,7 +141,7 @@ def artifacts(public, translations):
             if stats.endswith("_Rune") and "DisplayName" in item:
                 value, handle = item["DisplayName"]
                 item_id = stats.removesuffix("_Rune").upper()
-                names[item_id] = value.strip().removeprefix("Focused ").removeprefix("Focus of ")
+                names[item_id] = english.get(handle, value).strip().removeprefix("Focused ").removeprefix("Focus of ")
                 chinese_names[item_id] = translations.get(handle, "").removeprefix("聚合：")
             elif icon.startswith("AMER_UNI_"):
                 icons[stats.upper()] = (stats, icon)
@@ -158,11 +164,69 @@ def artifacts(public, translations):
         item_id = match[1]
         stats, icon = icons[item_id]
         name = names.get(item_id) or re.sub(r"(?<=[a-z])(?=[A-Z])", " ", stats)
+        value = english.get(handle, value)
         description = effect(value)
         records.append({"id": item_id, "name": name, "icon": icon, "description": description, "handle": handle,
                         "zh": {"name": chinese_names.get(item_id) or name,
                                "description": effect(translations.get(handle) or value)}})
     return sorted(records, key=lambda item: item["name"].casefold())
+
+
+def strings(path):
+    return {entry.attrib["contentuid"]: entry.text for entry in ElementTree.parse(path).getroot() if entry.text}
+
+
+def stats_strings(folder):
+    return dict(row for path in sorted(folder.glob("*.lsb")) for row in lsb_localization(path))
+
+
+def site_data(localization, used, public, translations, keyed, sources, skill_options=None, english=None):
+    def translate_skill(key, value, handle):
+        value, handle = keyed.get(key, (value, handle))
+        return translations.get(handle) or value
+
+    groups = ascensions(localization, used)
+    chinese_loc = {key: (translations.get(handle) or value, handle)
+                   for key, (value, handle) in localization.items()}
+    for group, translated in zip(groups, ascensions(chinese_loc, used, chinese=True)):
+        group["zh"] = {key: translated[key] for key in ("name", "description", "rewards", "nodes")}
+    keywords, chinese_keywords = keyword_descriptions(localization, translations)
+    return {"ascensions": groups, "artifacts": artifacts(public, translations, english),
+            "skills": read_skills(sources, clean, translate_skill, **(skill_options or {})),
+            "keywords": keywords, "keywordsZh": chinese_keywords}
+
+
+def dp_data(localization, used, public, translations, keyed, sources):
+    english = strings(derpy.SOURCE_MOD / "Localization/English/english.xml")
+    addon = derpy.DESTINATION
+    chinese = strings(addon / derpy.MODULE / "Localization/Chinese/chinese.xml")
+    dp_keyed = stats_strings(addon / "Public" / derpy.FOLDER / "Localization/Stats")
+    dp_stats = {key: (text, "") for _, key, text in derpy.ref_tables()}
+    dp_stats.update(stats_strings(derpy.SOURCE_PUBLIC / "Localization/Stats"))
+    # Older keyed translations must not shadow a text key replaced by DP.
+    keyed = {key: pair for key, pair in keyed.items() if key not in dp_stats}
+    translated = json.loads(derpy.TRANSLATIONS.read_text(encoding="utf-8"))
+
+    def translate_lua(_, text):
+        return translated.get(derpy.translation_id(text), text)
+
+    patches = derpy.read_lua(translate_lua)["skills"]
+    for skill_id, text in derpy.skill_properties():
+        patches.setdefault(skill_id, {})["SkillProperties"] = [text, translate_lua(None, text)]
+    dp_nodes = defaultdict(set, {cluster: nodes.copy() for cluster, nodes in used.items()})
+    for path in (derpy.SOURCE_MOD / "Story/RawFiles/Goals").glob("*Ascension*.txt"):
+        for cluster, nodes in live_node_ids(path).items():
+            dp_nodes[cluster].update(nodes)
+    dp_localization = {key: (english.get(handle, value), handle)
+                       for key, (value, handle) in localization.items()}
+    data = site_data(dp_localization, dp_nodes, public, {**translations, **chinese}, {**keyed, **dp_keyed},
+                     [*sources, ("DP", derpy.SOURCE_PUBLIC)],
+                     {"keyed_overrides": dp_stats, "handle_overrides": english, "text_overrides": patches}, english)
+    for skill in data["skills"]:
+        if skill["id"] in patches:
+            skill["source"] = "DP"
+    data["dpVersion"] = derpy.SOURCE.name.rsplit(" ", 1)[-1]
+    return data
 
 
 def export():
@@ -176,31 +240,26 @@ def export():
     localization = dict(lsb_localization(mod / "Localization" / "AMER_UI_Ascension.lsb"))
     used = live_node_ids(mod / "Story" / "RawFiles" / "Goals" / "AMER_GLO_UI_Ascension_NodeRewards_Definitions.txt")
     chinese_xml = ADDON / "Mods" / ADDON_FOLDER / "Localization" / "Chinese" / "chinese.xml"
-    translations = {entry.attrib["contentuid"]: entry.text for entry in ElementTree.parse(chinese_xml).getroot()}
+    translations = strings(chinese_xml)
     chinese_stats = ADDON / "Public" / ADDON_FOLDER / "Localization" / "Stats"
-    keyed = dict(row for path in sorted(chinese_stats.glob("*.lsb")) for row in lsb_localization(path))
-
-    def translate_skill(key, value, handle):
-        value, handle = keyed.get(key, (value, handle))
-        return translations.get(handle) or value
-
-    groups = ascensions(localization, used)
-    chinese_loc = {key: (translations.get(handle) or value, handle)
-                   for key, (value, handle) in localization.items()}
-    for group, translated in zip(groups, ascensions(chinese_loc, used, chinese=True)):
-        group["zh"] = {key: translated[key] for key in ("name", "description", "rewards", "nodes")}
-    items = artifacts(public, translations)
-    keywords, chinese_keywords = keyword_descriptions(localization, translations)
+    keyed = stats_strings(chinese_stats)
     skill_sources = [("EE Core", public)]
     origins_public = unpacked / ORIGINS / "Public" / ORIGINS
     if origins_public.is_dir():
         skill_sources.append(("EE Origins", origins_public))
-    skills = read_skills(skill_sources, clean, translate_skill)
+    payload = site_data(localization, used, public, translations, keyed, skill_sources)
+    groups, items, skills, keywords = (payload[key] for key in ("ascensions", "artifacts", "skills", "keywords"))
+    dp = dp_data(localization, used, public, translations, keyed, skill_sources) if derpy.SOURCE.is_dir() else None
+    all_skills = [*skills, *dp["skills"]] if dp else skills
     textures = public / "Assets" / "Textures"
     artifact_keys = {item["icon"] for item in items}
-    skill_keys = {skill["icon"] for skill in skills if skill["icon"]}
+    skill_keys = {skill["icon"] for skill in all_skills if skill["icon"]}
     icons = dict(atlas_icons(textures / "Icons" / "AMER_Icons_Master.dds",
                              public / "GUI" / "AMER_Icons_Master.lsx", artifact_keys | skill_keys))
+    if dp:
+        for name in ("newAtlas", "talentsAndAbilities"):
+            icons.update(atlas_icons(derpy.SOURCE_PUBLIC / "Assets/Textures/Icons" / f"{name}.dds",
+                                     derpy.SOURCE_PUBLIC / "GUI" / f"{name}.lsx", skill_keys))
     if not items or not keywords or artifact_keys - icons.keys():
         raise ValueError(f"Incomplete EE export. Missing icons: {sorted(artifact_keys - icons.keys())}")
     if not skills or not any(skill["description"] for skill in skills):
@@ -216,7 +275,7 @@ def export():
                 raise ValueError(f"Invalid PNG skill icon: {file}")
             icons[key] = png
     school_icons = {}
-    for skill in skills:
+    for skill in all_skills:
         if skill["icon"] in icons:
             continue
         # shortcut: unmatched skills use local school artwork until their icon is available.
@@ -234,11 +293,12 @@ def export():
     icon_dir = dist / "icons"
     icon_dir.mkdir(parents=True, exist_ok=True)
     for name, png in icons.items():
-        if not re.fullmatch(r"[A-Za-z0-9_]+", name):
+        if not re.fullmatch(r"[A-Za-z0-9_ ]+", name):
             raise ValueError(f"Invalid icon filename: {name}")
         (icon_dir / f"{name}.png").write_bytes(png)
-    payload = {"version": version, "ascensions": groups, "artifacts": items, "skills": skills,
-               "schoolIcons": school_icons, "keywords": keywords, "keywordsZh": chinese_keywords}
+    payload.update(version=version, schoolIcons=school_icons)
+    if dp:
+        payload["dp"] = dp
     pending = dist / "data.js.tmp"
     pending.write_text("window.EE_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
                        encoding="utf-8")
@@ -247,6 +307,8 @@ def export():
     choice_count = sum(len(node["choices"]) for cluster in groups for node in cluster["nodes"])
     print(f"EE Core {version}: {len(groups)} clusters, {node_count} nodes, {choice_count} choices, "
           f"{len(items)} artifacts, {len(skills)} skills, {len(keywords)} keywords, {len(icons)} icons")
+    if dp:
+        print(f"DP {dp['dpVersion']}: {len(dp['skills'])} skills")
 
 
 if __name__ == "__main__":

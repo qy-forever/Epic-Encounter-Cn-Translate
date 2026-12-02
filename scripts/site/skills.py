@@ -35,7 +35,7 @@ def read_stats(public):
             if not re.search(r'^type "SkillData"[ \t]*$', body, flags=re.MULTILINE):
                 continue
             fields = dict(FIELD.findall(body))
-            if parent := PARENT.search(body):
+            if (parent := PARENT.search(body)) and parent[1] != skill_id:
                 fields["parent"] = parent[1]
             yield skill_id, fields
 
@@ -62,7 +62,7 @@ def fill_placeholders(text, fields, parameters, *, chinese=False):
     return PLACEHOLDER.sub(replace, text)
 
 
-def read_skills(sources, clean, translate=None):
+def read_skills(sources, clean, translate=None, *, keyed_overrides=None, handle_overrides=None, text_overrides=None):
     stats, localization, source_by_skill = {}, {}, {}
     for source, public in sources:
         for skill_id, fields in read_stats(public):
@@ -77,6 +77,9 @@ def read_skills(sources, clean, translate=None):
                 path = localization_dir / f"{kind}_{field}.lsb"
                 if path.is_file():
                     localization.update(lsb_localization(path))
+    localization.update(keyed_overrides or {})
+    handle_overrides = handle_overrides or {}
+    text_overrides = text_overrides or {}
 
     inherited = {}
 
@@ -90,20 +93,24 @@ def read_skills(sources, clean, translate=None):
             inherited[skill_id] = {**resolve(fields.get("parent"), (*parents, skill_id)), **fields}
         return inherited[skill_id]
 
-    def tooltip(fields, translate=None):
+    def tooltip(fields, patch, translate=None):
         def localized(field):
+            if field in patch:
+                return patch[field][bool(translate)]
             key = fields.get(field)
             value, handle = localization.get(key, ("", ""))
-            value = value or fields.get(field + "Ref", "")
+            value = handle_overrides.get(handle, value) or fields.get(field + "Ref", "")
             return translate(key, value, handle) if translate else value
 
         parameters = fields.get("StatsDescriptionParams", "")
         description = fill_placeholders(localized("Description"), fields, fields.get("DescriptionParams", parameters),
                                         chinese=bool(translate))
+        stats = clean(fill_placeholders(localized("StatsDescription"), fields, parameters, chinese=bool(translate)))
+        properties = clean(localized("SkillProperties")) if "SkillProperties" in patch else ""
         return {
             "name": clean(localized("DisplayName")).strip("|").strip(),
             "description": clean(description).strip("|").strip(),
-            "statsText": clean(fill_placeholders(localized("StatsDescription"), fields, parameters, chinese=bool(translate))),
+            "statsText": "<br>".join(filter(None, (stats, properties))),
         }
 
     skills = []
@@ -112,7 +119,8 @@ def read_skills(sources, clean, translate=None):
         stat_name = skill_id.partition("_")[2]
         if fields.get("IsEnemySkill") == "Yes" or stat_name.startswith(("Enemy", "AMER_TEST_", "TEST")):
             continue
-        text = tooltip(fields)
+        patch = text_overrides.get(skill_id, {})
+        text = tooltip(fields, patch)
         if not text["name"] or not unescape(re.sub(r"</?[A-Za-z][^>]*>", "", text["description"] + text["statsText"])).strip():
             continue
         ability = fields.get("Ability", "None")
@@ -125,6 +133,6 @@ def read_skills(sources, clean, translate=None):
             "cooldown": fields.get("Cooldown", ""), "memory": fields.get("Memory Cost", ""),
         }
         if translate:
-            skill["zh"] = tooltip(fields, translate)
+            skill["zh"] = tooltip(fields, patch, translate)
         skills.append(skill)
     return sorted(skills, key=lambda skill: (skill["name"].casefold(), skill["id"]))

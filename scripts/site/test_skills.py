@@ -80,6 +80,7 @@ data "DisplayNameRef" "Debug"
 ''',
             "EE Origins": '''new entry "Projectile_Child"
 type "SkillData"
+using "Projectile_Child"
 data "ActionPoints" "3"
 ''',
         }
@@ -97,3 +98,26 @@ data "ActionPoints" "3"
         self.assertEqual(child["icon"], "Skill_Fire_Test")
         self.assertEqual(child["ap"], "3")
         self.assertEqual(child["description"], "Deals [damage] in a 4 m radius.")
+
+    def test_dp_text_and_stats_override_the_same_skill(self):
+        fields = {"SkillType": "Projectile", "Ability": "Air", "DisplayName": "NAME",
+                  "DisplayNameRef": "Lightning", "DescriptionRef": "Base description.",
+                  "StatsDescriptionParams": "Damage;ExplodeRadius", "ExplodeRadius": "4", "ActionPoints": "3"}
+        sources = [("EE Core", Path("core")), ("DP", Path("dp"))]
+        with patch("skills.read_stats", side_effect=[
+            [("Projectile_Lightning", fields)], [("Projectile_Lightning", {"ActionPoints": "2", "ExplodeRadius": "6"})],
+        ]), patch.object(Path, "is_file", return_value=False):
+            skill, = read_skills(
+                sources, str.strip, lambda _, value, handle: "雷击" if handle == "name-handle" else value,
+                keyed_overrides={"NAME": ("Lightning", "name-handle")},
+                handle_overrides={"name-handle": "Lightning Bolt"},
+                text_overrides={"Projectile_Lightning": {"Description": ["Deals [1] within [2].", "对[2]内造成[1]。"],
+                                                         "SkillProperties": ["Set Charged.", "施加带电。"]}},
+            )
+
+        self.assertEqual(skill["name"], "Lightning Bolt")
+        self.assertEqual(skill["description"], "Deals [damage] within 6 m.")
+        self.assertEqual(skill["zh"]["name"], "雷击")
+        self.assertEqual(skill["zh"]["description"], "对6 m内造成[伤害值]。")
+        self.assertEqual(skill["zh"]["statsText"], "施加带电。")
+        self.assertEqual(skill["ap"], "2")

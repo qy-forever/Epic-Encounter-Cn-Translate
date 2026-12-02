@@ -32,10 +32,10 @@
           <attribute id="NumPlayers" value="4" type="1" />
           <attribute id="Type" value="Add-on" type="22" />
           <attribute id="UUID" value="67b98a09-d45e-4f51-a676-ba51abe7a294" type="22" />
-          <attribute id="Version" value="268435456" type="4" />
+          <attribute id="Version" value="268435457" type="4" />
           <children>
             <node id="PublishVersion">
-              <attribute id="Version" value="268435456" type="4" />
+              <attribute id="Version" value="268435457" type="4" />
             </node>
             <node id="Scripts" />
             <node id="TargetModes">
