@@ -1,53 +1,62 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <save>
-  <header version="2" />
-  <version major="3" minor="6" revision="6" build="0" />
-  <region id="Config">
-    <node id="root">
-      <children>
-        <node id="Dependencies">
-          <children>
-            <node id="ModuleShortDesc">
-              <attribute id="Folder" value="Derpy's EE2 tweaks" type="30" />
-              <attribute id="MD5" value="" type="23" />
-              <attribute id="Name" value="Derpy's EE2 tweaks" type="22" />
-              <attribute id="UUID" value="0701303b-719f-40e6-b554-3f6515b08268" type="22" />
-              <attribute id="Version" value="268435726" type="4" />
-            </node>
-            <node id="ModuleShortDesc">
-              <attribute id="Folder" value="EEChineseLocalization_4cc1fe18-1dbf-485f-a6df-0812ebb0bf71" type="30" />
-              <attribute id="MD5" value="" type="23" />
-              <attribute id="Name" value="EEChineseLocalization" type="22" />
-              <attribute id="UUID" value="4cc1fe18-1dbf-485f-a6df-0812ebb0bf71" type="22" />
-              <attribute id="Version" value="268435456" type="4" />
-            </node>
-          </children>
-        </node>
-        <node id="ModuleInfo">
-          <attribute id="Author" value="" type="30" />
-          <attribute id="Description" value="Derpy's EE2 tweaks V269 简体中文翻译。" type="30" />
-          <attribute id="Folder" value="DerpyEEChineseLocalization_67b98a09-d45e-4f51-a676-ba51abe7a294" type="30" />
-          <attribute id="MD5" value="" type="23" />
-          <attribute id="Name" value="DerpyEEChineseLocalization" type="22" />
-          <attribute id="NumPlayers" value="4" type="1" />
-          <attribute id="Type" value="Add-on" type="22" />
-          <attribute id="UUID" value="67b98a09-d45e-4f51-a676-ba51abe7a294" type="22" />
-          <attribute id="Version" value="268435458" type="4" />
-          <children>
-            <node id="PublishVersion">
-              <attribute id="Version" value="268435458" type="4" />
-            </node>
-            <node id="Scripts" />
-            <node id="TargetModes">
-              <children>
-                <node id="Target">
-                  <attribute id="Object" value="Story" type="22" />
+    <header version="2" />
+    <version major="3" minor="6" revision="6" build="0" />
+    <region id="Config">
+        <node id="root">
+            <children>
+                <node id="Dependencies">
+                    <children>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" value="Derpy's EE2 tweaks" type="30" />
+                            <attribute id="MD5" value="" type="23" />
+                            <attribute id="Name" value="Derpy's EE2 tweaks" type="22" />
+                            <attribute id="UUID" value="0701303b-719f-40e6-b554-3f6515b08268" type="22" />
+                            <attribute id="Version" value="268435726" type="4" />
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" value="EEChineseLocalization_4cc1fe18-1dbf-485f-a6df-0812ebb0bf71" type="30" />
+                            <attribute id="MD5" value="" type="23" />
+                            <attribute id="Name" value="EEChineseLocalization" type="22" />
+                            <attribute id="UUID" value="4cc1fe18-1dbf-485f-a6df-0812ebb0bf71" type="22" />
+                            <attribute id="Version" value="268435456" type="4" />
+                        </node>
+                    </children>
                 </node>
-              </children>
-            </node>
-          </children>
+                <node id="ModuleInfo">
+                    <attribute id="Author" value="" type="30" />
+                    <attribute id="CharacterCreationLevelName" value="" type="22" />
+                    <attribute id="Description" value="Derpy's EE2 tweaks V269 简体中文翻译。" type="30" />
+                    <attribute id="DescriptionName" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+                    <attribute id="DisplayName" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+                    <attribute id="Folder" value="DerpyEEChineseLocalization_67b98a09-d45e-4f51-a676-ba51abe7a294" type="30" />
+                    <attribute id="GMTemplate" value="" type="22" />
+                    <attribute id="LobbyLevelName" value="" type="22" />
+                    <attribute id="MD5" value="" type="23" />
+                    <attribute id="MenuLevelName" value="" type="22" />
+                    <attribute id="Name" value="DerpyEEChineseLocalization" type="22" />
+                    <attribute id="NumPlayers" value="4" type="1" />
+                    <attribute id="PhotoBooth" value="" type="22" />
+                    <attribute id="StartupLevelName" value="" type="22" />
+                    <attribute id="Tags" value="" type="30" />
+                    <attribute id="Type" value="Add-on" type="22" />
+                    <attribute id="UUID" value="67b98a09-d45e-4f51-a676-ba51abe7a294" type="22" />
+                    <attribute id="Version" value="268435458" type="4" />
+                    <children>
+                        <node id="PublishVersion">
+                            <attribute id="Version" value="909321303" type="4" />
+                        </node>
+                        <node id="Scripts" />
+                        <node id="TargetModes">
+                            <children>
+                                <node id="Target">
+                                    <attribute id="Object" value="Story" type="22" />
+                                </node>
+                            </children>
+                        </node>
+                    </children>
+                </node>
+            </children>
         </node>
-      </children>
-    </node>
-  </region>
+    </region>
 </save>

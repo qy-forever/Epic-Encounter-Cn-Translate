@@ -34,6 +34,12 @@ def xml_bytes(root):
     return XML.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n"
 
 
+def metadata_bytes(root):
+    XML.indent(root, space="    ")
+    payload = XML.tostring(root, encoding="utf-8", xml_declaration=False)
+    return b'<?xml version="1.0" encoding="UTF-8" ?>\r\n' + payload.replace(b"\n", b"\r\n") + b"\r\n"
+
+
 def plain(text):
     return TAG.sub("", text).strip(" |\t\r\n")
 
@@ -403,7 +409,7 @@ def build():
     for handle, value in sorted(output.items()):
         XML.SubElement(loc, "content", contentuid=handle).text = value
     files[mod_dir / "Localization/Chinese/chinese.xml"] = xml_bytes(loc)
-    files[mod_dir / "meta.lsx"] = xml_bytes(metadata())
+    files[mod_dir / "meta.lsx"] = metadata_bytes(metadata())
     files.update((path, keyed_lsb(rows)) for path, rows in keyed.items())
 
     assert len(output) >= 7000

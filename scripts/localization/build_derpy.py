@@ -12,7 +12,7 @@ from xml.etree import ElementTree as XML
 
 from build import CHINESE, CORE, FOLDER as EE_FOLDER, HANDLE, MOD as EE_MOD, ORIGINS, PARAM, ROOT, TAG, UNPACKED
 from build import NUMBER as MEASUREMENT
-from build import keyed_lsb, lsb_localization, xml_bytes
+from build import keyed_lsb, lsb_localization, metadata_bytes, xml_bytes
 from skills import ENTRY, FIELD
 
 
@@ -56,7 +56,6 @@ def metadata():
         "Folder": FOLDER, "Name": NAME, "UUID": str(ADDON_ID), "Version": ADDON_VERSION,
     }.items():
         info.find(f"attribute[@id='{field}']").set("value", value)
-    info.find("children/node[@id='PublishVersion']/attribute[@id='Version']").set("value", ADDON_VERSION)
     return root
 
 
@@ -152,7 +151,7 @@ def quantities(text):
 def build(catalog_only=False):
     if not DECODED.is_dir():
         raise FileNotFoundError(f"Convert the original LSF files to LSX at {DECODED} before building")
-    files = {MODULE / "meta.lsx": xml_bytes(metadata())}
+    files = {MODULE / "meta.lsx": metadata_bytes(metadata())}
     catalog = {}
     translations = {} if catalog_only else json.loads(TRANSLATIONS.read_text(encoding="utf-8"))
     chinese = {}
