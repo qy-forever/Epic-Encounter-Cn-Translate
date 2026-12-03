@@ -330,7 +330,7 @@ def dp_data(localization, used, public, translations, keyed, sources):
     return data
 
 
-def export():
+def export(dist=SITE / "dist"):
     unpacked = PROJECT / "unpacked"
     core = unpacked / CORE
     mod = core / "Mods" / CORE
@@ -392,7 +392,6 @@ def export():
     assert groups[0]["id"] == "TheHatchet" and "Abeyance" in keywords
     assert len({item["id"] for item in items}) == len(items)
 
-    dist = SITE / "dist"
     icon_dir = dist / "icons"
     icon_dir.mkdir(parents=True, exist_ok=True)
     for name, png in icons.items():
