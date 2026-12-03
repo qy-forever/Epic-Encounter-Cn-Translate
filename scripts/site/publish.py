@@ -4,7 +4,7 @@ import re
 import subprocess
 from tempfile import TemporaryDirectory
 
-from export import ORIGINS, PROJECT, SITE, derpy, export
+from export import ORIGINS, PROJECT, SITE, derpy, epip, export
 
 
 def git(directory, *args, capture=False):
@@ -15,7 +15,7 @@ def git(directory, *args, capture=False):
 
 def publish():
     origins = PROJECT / "unpacked" / ORIGINS / "Public" / ORIGINS
-    for source in (origins, derpy.SOURCE):
+    for source in (origins, epip.SOURCE, derpy.SOURCE):
         if not source.is_dir():
             raise FileNotFoundError(f"Unpack this source before publishing: {source}")
 

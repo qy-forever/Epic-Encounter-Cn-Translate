@@ -1,8 +1,8 @@
 # Epic Encounters 本地检索站
 
-直接双击 `dist/index.html` 即可离线浏览飞升、神器和技能。页面默认显示简体中文，右上角可切换到 English。导出 DP 数据后，右上角的「DP 关闭 / DP 开启」可切换普通 EE 与启用 Derpy’s EE2 tweaks V269 的数据。技能按学派分组，可用名称、效果或技能 ID 搜索，也可以按学派筛选。悬浮、键盘聚焦或点按技能图标即可查看效果和消耗。点击说明中的黄色关键词可以查看定义。
+直接双击 `dist/index.html` 即可离线浏览飞升、神器和技能。页面默认显示简体中文，右上角可切换到 English。模组组合可选「仅 EE」「EE + Epip」和「EE + Epip + Derpy」。技能按学派分组，可用名称、效果或技能 ID 搜索，也可以按学派筛选。悬浮、键盘聚焦或点按技能图标即可查看效果和消耗。点击说明中的黄色关键词可以查看定义。
 
-DP 开启时，可勾选「对照原 EE」。飞升节点、神器效果、技能说明和关键词定义按英文效果判断差异。有差异时，箭头左侧显示原 EE，右侧显示 DP。相同的效果只显示一次。能对应的中文段落沿用 EE 的语序和措辞，数值按 DP V269 显示。对照设置会随栏目和语言切换保留。
+选择「EE + Epip + Derpy」时，可勾选「对照原 EE」。飞升节点、神器效果、技能说明和关键词定义按英文效果判断差异。有差异时，箭头左侧显示仅 EE，右侧显示 EE + Epip + Derpy。相同的效果只显示一次。能对应的中文段落沿用 EE 的语序和措辞。对照设置会随栏目和语言切换保留。
 
 ## 从解包文件重新生成数据
 
@@ -14,7 +14,7 @@ DP 开启时，可勾选「对照原 EE」。飞升节点、神器效果、技�
 
 技能读取 EE Core 和已解包的 EE Origins 的 `Stats/Generated/Data/Skill_*.txt`，再按本地化键读取名称和说明。同 ID 的技能合并为一条，Origins 的定义优先。列表只显示有名称和效果说明的技能，并过滤敌人专用技能及测试条目。方括号中的参数由游戏计算。
 
-存在 `unpacked/Derpy's EE2 tweaks V269/` 时，生成脚本同时读取该原包和 [DerpyEEChineseLocalization](../modding/DerpyEEChineseLocalization/) 的数据。DP 模式应用飞升、关键词与神器的文字覆盖，合并 DP 的技能定义、Lua 技能说明和图标。首次解包 DP 的命令见 [项目说明](../README.md)。
+准备 EpipGameplay 原包和 [EpipGameplayChineseLocalization](../modding/EpipGameplayChineseLocalization/) 后，生成脚本会加入 Epip 的飞升、神器和技能资料。准备 Derpy V269 原包和 [DerpyEEChineseLocalization](../modding/DerpyEEChineseLocalization/) 后，第三档会在 Epip 的数据上继续应用 Derpy 的覆盖和新增技能。解包命令见 [项目说明](../README.md)。
 
 技能图标优先取 EE 本地图集，其次读取项目内 `skill-icons/` 中按图标键保存的 PNG。这些 PNG 是从 [Pinewood Skill Viewer 的公开图标目录](https://github.com/PinewoodPip/skillviewer/tree/main/src/images/skills) 导入的本地副本。导出和浏览均读取本地文件，网站从 `dist/icons/` 加载图片。虚线边框表示用学派图案或首字母补位。[排列参考](https://www.pinewood.team/skillviewer/)
 

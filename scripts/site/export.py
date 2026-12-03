@@ -13,6 +13,7 @@ from skills import read_skills
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "localization"))
 import build_derpy as derpy
+import build_epip as epip
 
 
 PROJECT = Path(__file__).resolve().parents[2]
@@ -135,6 +136,12 @@ def keyword_descriptions(localization, translations):
     return descriptions, chinese
 
 
+def artifact_effect(value):
+    description = re.sub(r"^(?:Artifact Power:|神器威能：)\s*<font>", "", clean(value)).removesuffix("</font>")
+    description = description.replace("<br>- ", BULLET + " ", 1)
+    return description.replace("<br>- ", "<br>" + BULLET + " ")
+
+
 def artifacts(public, translations, english=None):
     english = english or {}
     names, chinese_names, icons = {}, {}, {}
@@ -156,11 +163,6 @@ def artifacts(public, translations, english=None):
     progression = dict(lsb_localization(public / "Localization" / "ItemProgression.lsb"))
     chinese_names["DECK"] = translations.get(progression.get("Anomaly", ("", ""))[1], "")
 
-    def effect(value):
-        description = re.sub(r"^(?:Artifact Power:|神器威能：)\s*<font>", "", clean(value)).removesuffix("</font>")
-        description = description.replace("<br>- ", BULLET + " ", 1)
-        return description.replace("<br>- ", "<br>" + BULLET + " ")
-
     records = []
     statuses = public / "Localization" / "Stats" / "Status_CONSUME_DisplayName.lsb"
     for key, (value, handle) in lsb_localization(statuses):
@@ -171,10 +173,10 @@ def artifacts(public, translations, english=None):
         stats, icon = icons[item_id]
         name = names.get(item_id) or re.sub(r"(?<=[a-z])(?=[A-Z])", " ", stats)
         value = english.get(handle, value)
-        description = effect(value)
+        description = artifact_effect(value)
         records.append({"id": item_id, "name": name, "icon": icon, "description": description, "handle": handle,
                         "zh": {"name": chinese_names.get(item_id) or name,
-                               "description": effect(translations.get(handle) or value)}})
+                               "description": artifact_effect(translations.get(handle) or value)}})
     return sorted(records, key=lambda item: item["name"].casefold())
 
 
@@ -281,7 +283,13 @@ def align_dp_copy(ee, dp):
             )
 
 
-def site_data(localization, used, public, translations, keyed, sources, skill_options=None, english=None):
+def site_data(localization, used, public, translations, keyed, sources, skill_options=None):
+    skill_options = skill_options or {}
+    english = skill_options.get("handle_overrides", {})
+    if english:
+        localization = {key: (english.get(handle, value), handle)
+                        for key, (value, handle) in localization.items()}
+
     def translate_skill(key, value, handle):
         value, handle = keyed.get(key, (value, handle))
         return translations.get(handle) or value
@@ -293,19 +301,25 @@ def site_data(localization, used, public, translations, keyed, sources, skill_op
         group["zh"] = {key: translated[key] for key in ("name", "description", "rewards", "nodes")}
     keywords, chinese_keywords = keyword_descriptions(localization, translations)
     return {"ascensions": groups, "artifacts": artifacts(public, translations, english),
-            "skills": read_skills(sources, clean, translate_skill, **(skill_options or {})),
+            "skills": read_skills(sources, clean, translate_skill, **skill_options),
             "keywords": keywords, "keywordsZh": chinese_keywords}
 
 
-def dp_data(localization, used, public, translations, keyed, sources):
-    english = strings(derpy.SOURCE_MOD / "Localization/English/english.xml")
+def dp_data(localization, used, public, translations, keyed, sources, skill_options):
+    dp_english = strings(derpy.SOURCE_MOD / "Localization/English/english.xml")
     addon = derpy.DESTINATION
     chinese = strings(addon / derpy.MODULE / "Localization/Chinese/chinese.xml")
     dp_keyed = stats_strings(addon / "Public" / derpy.FOLDER / "Localization/Stats")
     dp_stats = {key: (text, "") for _, key, text in derpy.ref_tables()}
     dp_stats.update(stats_strings(derpy.SOURCE_PUBLIC / "Localization/Stats"))
-    # Older keyed translations must not shadow a text key replaced by DP.
-    keyed = {key: pair for key, pair in keyed.items() if key not in dp_stats}
+    inherited_stats = skill_options["keyed_overrides"]
+    inherited_handles = {}
+    for _, source in sources:
+        inherited_handles.update(stats_strings(source / "Localization/Stats"))
+    # A Derpy handle override takes precedence over an Epip stats Ref for that key.
+    replaced_keys = dp_stats.keys() | {key for key, (_, handle) in inherited_handles.items() if handle in dp_english}
+    keyed = {key: pair for key, pair in keyed.items() if key not in replaced_keys}
+    inherited_stats = {key: pair for key, pair in inherited_stats.items() if key not in replaced_keys}
     translated = json.loads(derpy.TRANSLATIONS.read_text(encoding="utf-8"))
 
     def translate_lua(_, text):
@@ -318,11 +332,11 @@ def dp_data(localization, used, public, translations, keyed, sources):
     for path in (derpy.SOURCE_MOD / "Story/RawFiles/Goals").glob("*Ascension*.txt"):
         for cluster, nodes in live_node_ids(path).items():
             dp_nodes[cluster].update(nodes)
-    dp_localization = {key: (english.get(handle, value), handle)
-                       for key, (value, handle) in localization.items()}
-    data = site_data(dp_localization, dp_nodes, public, {**translations, **chinese}, {**keyed, **dp_keyed},
+    data = site_data(localization, dp_nodes, public, {**translations, **chinese}, {**keyed, **dp_keyed},
                      [*sources, ("DP", derpy.SOURCE_PUBLIC)],
-                     {"keyed_overrides": dp_stats, "handle_overrides": english, "text_overrides": patches}, english)
+                     {"keyed_overrides": {**inherited_stats, **dp_stats},
+                      "handle_overrides": {**skill_options["handle_overrides"], **dp_english},
+                      "text_overrides": patches})
     for skill in data["skills"]:
         if skill["id"] in patches:
             skill["source"] = "DP"
@@ -330,14 +344,46 @@ def dp_data(localization, used, public, translations, keyed, sources):
     return data
 
 
+def module_version(meta):
+    module = ElementTree.parse(meta)
+    value = int(module.find(".//node[@id='ModuleInfo']/attribute[@id='Version']").attrib["value"])
+    return ".".join(str((value >> shift) & mask) for shift, mask in ((28, 15), (24, 15), (16, 255), (0, 65535)))
+
+
+def epip_profiles(localization, used, public, translations, keyed, sources):
+    chinese = strings(epip.DESTINATION / epip.MODULE / "Localization/Chinese/chinese.xml")
+    translated_stats = stats_strings(epip.DESTINATION / epip.LOCALIZATION / "Stats")
+    stats = {key: (text, "") for path, key, text in epip.source_texts() if path and path.parent.name == "Stats"}
+    skill_options = {"keyed_overrides": stats,
+                     "handle_overrides": strings(epip.SOURCE_MOD / "Localization/English/english.xml")}
+    sources = [*sources, ("Epip", epip.SOURCE_PUBLIC)]
+    translations = {**translations, **chinese}
+    keyed = {**keyed, **translated_stats}
+    gameplay = site_data(localization, used, public, translations, keyed, sources, skill_options)
+    gameplay["epipVersion"] = module_version(epip.SOURCE_MOD / "meta.lsx")
+    derpy_profile = (dp_data(localization, used, public, translations, keyed, sources, skill_options)
+                     if derpy.SOURCE.is_dir() else None)
+
+    artifact_name = "Idola Deus"
+    artifact_key = "PIP_ARTIFACTPOWER_IDOLADEUS_DisplayName"
+    names = dict(lsb_localization(epip.DESTINATION / epip.LOCALIZATION / "ItemProgression.lsb"))
+    artifact = {
+        "id": "IDOLADEUS", "name": artifact_name, "icon": "",
+        "description": artifact_effect(stats[artifact_key][0]),
+        "zh": {"name": names[artifact_name][0], "description": artifact_effect(translated_stats[artifact_key][0])},
+    }
+    for profile in filter(None, (gameplay, derpy_profile)):
+        profile["artifacts"].append(artifact)
+        profile["artifacts"].sort(key=lambda item: item["name"].casefold())
+    return gameplay, derpy_profile
+
+
 def export(dist=SITE / "dist"):
     unpacked = PROJECT / "unpacked"
     core = unpacked / CORE
     mod = core / "Mods" / CORE
     public = core / "Public" / CORE
-    module = ElementTree.parse(mod / "meta.lsx")
-    version = int(module.find(".//node[@id='ModuleInfo']/attribute[@id='Version']").attrib["value"])
-    version = ".".join(str((version >> shift) & mask) for shift, mask in ((28, 15), (24, 15), (16, 255), (0, 65535)))
+    version = module_version(mod / "meta.lsx")
     localization = dict(lsb_localization(mod / "Localization" / "AMER_UI_Ascension.lsb"))
     used = live_node_ids(mod / "Story" / "RawFiles" / "Goals" / "AMER_GLO_UI_Ascension_NodeRewards_Definitions.txt")
     chinese_xml = ADDON / "Mods" / ADDON_FOLDER / "Localization" / "Chinese" / "chinese.xml"
@@ -350,10 +396,11 @@ def export(dist=SITE / "dist"):
         skill_sources.append(("EE Origins", origins_public))
     payload = site_data(localization, used, public, translations, keyed, skill_sources)
     groups, items, skills, keywords = (payload[key] for key in ("ascensions", "artifacts", "skills", "keywords"))
-    dp = dp_data(localization, used, public, translations, keyed, skill_sources) if derpy.SOURCE.is_dir() else None
+    gameplay, dp = (epip_profiles(localization, used, public, translations, keyed, skill_sources)
+                    if epip.SOURCE.is_dir() else (None, None))
     if dp:
         align_dp_copy(payload, dp)
-    all_skills = [*skills, *dp["skills"]] if dp else skills
+    all_skills = [skill for profile in filter(None, (payload, gameplay, dp)) for skill in profile["skills"]]
     textures = public / "Assets" / "Textures"
     artifact_keys = {item["icon"] for item in items}
     skill_keys = {skill["icon"] for skill in all_skills if skill["icon"]}
@@ -399,6 +446,8 @@ def export(dist=SITE / "dist"):
             raise ValueError(f"Invalid icon filename: {name}")
         (icon_dir / f"{name}.png").write_bytes(png)
     payload.update(version=version, schoolIcons=school_icons)
+    if gameplay:
+        payload["epip"] = gameplay
     if dp:
         payload["dp"] = dp
     pending = dist / "data.js.tmp"
@@ -409,8 +458,10 @@ def export(dist=SITE / "dist"):
     choice_count = sum(len(node["choices"]) for cluster in groups for node in cluster["nodes"])
     print(f"EE Core {version}: {len(groups)} clusters, {node_count} nodes, {choice_count} choices, "
           f"{len(items)} artifacts, {len(skills)} skills, {len(keywords)} keywords, {len(icons)} icons")
+    if gameplay:
+        print(f"EE + Epip {gameplay['epipVersion']}: {len(gameplay['skills'])} skills")
     if dp:
-        print(f"DP {dp['dpVersion']}: {len(dp['skills'])} skills")
+        print(f"EE + Epip + DP {dp['dpVersion']}: {len(dp['skills'])} skills")
 
 
 if __name__ == "__main__":

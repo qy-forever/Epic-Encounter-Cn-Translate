@@ -117,7 +117,7 @@ def read_skills(sources, clean, translate=None, *, keyed_overrides=None, handle_
     for skill_id in stats:
         fields = resolve(skill_id)
         stat_name = skill_id.partition("_")[2]
-        if fields.get("IsEnemySkill") == "Yes" or stat_name.startswith(("Enemy", "AMER_TEST_", "TEST")):
+        if fields.get("IsEnemySkill") == "Yes" or stat_name.startswith(("Enemy", "AMER_TEST_", "TEST", "PIP_Dummy_")):
             continue
         patch = text_overrides.get(skill_id, {})
         text = tooltip(fields, patch)

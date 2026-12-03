@@ -77,6 +77,11 @@ new entry "Projectile_AMER_TEST_Debug"
 type "SkillData"
 using "Projectile_Base"
 data "DisplayNameRef" "Debug"
+
+new entry "Projectile_PIP_Dummy_DamageTooltip"
+type "SkillData"
+using "Projectile_Base"
+data "DisplayNameRef" "Damage tooltip helper"
 ''',
             "EE Origins": '''new entry "Projectile_Child"
 type "SkillData"

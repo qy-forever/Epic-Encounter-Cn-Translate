@@ -1,12 +1,12 @@
 # Epic Encounters 简体中文汉化与资料站
 
-本仓库维护《神界：原罪 2 终极版》的 Epic Encounters（EE）、Derpy’s EE2 tweaks V269（DP）和 EpipGameplay 简体中文 Add-on，以及可离线使用的中英双语资料站。站点可查询飞升、神器和技能。开启 DP 后，可用「对照原 EE」查看效果差异。[在线资料站](https://zhangwh754.github.io/Epic-Encounter-Cn-Translate/) · [站点功能与数据来源](ascensions-site/README.md)
+本仓库维护《神界：原罪 2 终极版》的 Epic Encounters（EE）、Derpy’s EE2 tweaks V269（DP）和 EpipGameplay 简体中文 Add-on，以及可离线使用的中英双语资料站。站点可按模组组合查询飞升、神器和技能，并对照仅 EE 和 EE + Epip + Derpy 的效果。[在线资料站](https://zhangwh754.github.io/Epic-Encounter-Cn-Translate/) · [站点功能与数据来源](ascensions-site/README.md)
 
 ## 更新站点
 
 ### 本地生成与预览
 
-1. 首次准备或替换 EE 原包时，将英文 Core Systems 和 Origins 的 `.pak` 放进 `resource/EE Origins Beta/`，运行 [unpack-ee.cmd](scripts/unpack-ee.cmd)。如果已有解包目录，按回车复用，输入 `y` 重新解包并备份旧文件。要保留 DP 模式，也要 [解包 Derpy V269](#derpy-汉化)。
+1. 首次准备或替换 EE 原包时，将英文 Core Systems 和 Origins 的 `.pak` 放进 `resource/EE Origins Beta/`，运行 [unpack-ee.cmd](scripts/unpack-ee.cmd)。如果已有解包目录，按回车复用，输入 `y` 重新解包并备份旧文件。生成扩展组合时，解包 [EpipGameplay](#epipgameplay-汉化) 和 [Derpy V269](#derpy-汉化)。
 2. 改了术语或译文时，先运行对应的 [汉化生成命令](#维护汉化)。仓库已有生成后的汉化资源，直接使用这些资源即可构建站点。
 3. 双击 [build-site.cmd](scripts/build-site.cmd)，或在仓库根目录运行 `py -3 scripts/site/export.py`。生成成功后，打开 [ascensions-site/dist/index.html](ascensions-site/dist/index.html)，检查中英文、图标以及 DP 对照。修改数据提取逻辑后可运行 [test-site.cmd](scripts/test-site.cmd)。
 
@@ -14,7 +14,7 @@
 
 `master` 保存源码，`gh-pages` 根目录保存发布文件。需要配置发布来源时，选择 `Deploy from a branch`，分支选 `gh-pages`，目录选 `/ (root)`。[Pages 设置](https://github.com/zhangwh754/Epic-Encounter-Cn-Translate/settings/pages)
 
-首次发布前，准备解包后的 Core Systems、Origins 和 Derpy V269，并确保 Git 有向 `origin` 推送的权限。改过译文时，先重新生成对应的汉化资源。
+首次发布前，准备解包后的 Core Systems、Origins、EpipGameplay 和 Derpy V269，并确保 Git 有向 `origin` 推送的权限。改过译文时，先重新生成对应的汉化资源。
 
 双击 [publish-site.cmd](scripts/publish-site.cmd)，或在仓库根目录运行下面的命令。脚本在临时工作区生成站点，更新 CSS、脚本和数据的缓存版本号，把改动提交并推送到 `gh-pages`。
 
