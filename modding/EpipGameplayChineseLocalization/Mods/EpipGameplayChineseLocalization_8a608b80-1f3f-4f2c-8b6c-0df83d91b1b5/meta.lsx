@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<save>
+    <header version="2" />
+    <version major="3" minor="6" revision="6" build="0" />
+    <region id="Config">
+        <node id="root">
+            <children>
+                <node id="Dependencies">
+                    <children>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" value="EpipGameplay_6fd5667e-fb05-43ad-b3a9-764b63b21497" type="30" />
+                            <attribute id="MD5" value="" type="23" />
+                            <attribute id="Name" value="EpipGameplay" type="22" />
+                            <attribute id="UUID" value="6fd5667e-fb05-43ad-b3a9-764b63b21497" type="22" />
+                            <attribute id="Version" value="268435457" type="4" />
+                        </node>
+                        <node id="ModuleShortDesc">
+                            <attribute id="Folder" value="EEChineseLocalization_4cc1fe18-1dbf-485f-a6df-0812ebb0bf71" type="30" />
+                            <attribute id="MD5" value="" type="23" />
+                            <attribute id="Name" value="EEChineseLocalization" type="22" />
+                            <attribute id="UUID" value="4cc1fe18-1dbf-485f-a6df-0812ebb0bf71" type="22" />
+                            <attribute id="Version" value="268435456" type="4" />
+                        </node>
+                    </children>
+                </node>
+                <node id="ModuleInfo">
+                    <attribute id="Author" value="" type="30" />
+                    <attribute id="CharacterCreationLevelName" value="" type="22" />
+                    <attribute id="Description" value="EpipGameplay 简体中文翻译。" type="30" />
+                    <attribute id="DescriptionName" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+                    <attribute id="DisplayName" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
+                    <attribute id="Folder" value="EpipGameplayChineseLocalization_8a608b80-1f3f-4f2c-8b6c-0df83d91b1b5" type="30" />
+                    <attribute id="GMTemplate" value="" type="22" />
+                    <attribute id="LobbyLevelName" value="" type="22" />
+                    <attribute id="MD5" value="" type="23" />
+                    <attribute id="MenuLevelName" value="" type="22" />
+                    <attribute id="Name" value="EpipGameplayChineseLocalization" type="22" />
+                    <attribute id="NumPlayers" value="4" type="1" />
+                    <attribute id="PhotoBooth" value="" type="22" />
+                    <attribute id="StartupLevelName" value="" type="22" />
+                    <attribute id="Tags" value="" type="30" />
+                    <attribute id="Type" value="Add-on" type="22" />
+                    <attribute id="UUID" value="8a608b80-1f3f-4f2c-8b6c-0df83d91b1b5" type="22" />
+                    <attribute id="Version" value="268435456" type="4" />
+                    <children>
+                        <node id="PublishVersion">
+                            <attribute id="Version" value="909321303" type="4" />
+                        </node>
+                        <node id="Scripts" />
+                        <node id="TargetModes">
+                            <children>
+                                <node id="Target">
+                                    <attribute id="Object" value="Story" type="22" />
+                                </node>
+                            </children>
+                        </node>
+                    </children>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

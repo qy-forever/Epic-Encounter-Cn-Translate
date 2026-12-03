@@ -1,6 +1,6 @@
 # Epic Encounters 简体中文汉化与资料站
 
-本仓库维护《神界：原罪 2 终极版》的 Epic Encounters（EE）和 Derpy’s EE2 tweaks V269（DP）简体中文 Add-on，以及可离线使用的中英双语资料站。站点可查询飞升、神器和技能。开启 DP 后，可用「对照原 EE」查看效果差异。[在线资料站](https://zhangwh754.github.io/Epic-Encounter-Cn-Translate/) · [站点功能与数据来源](ascensions-site/README.md)
+本仓库维护《神界：原罪 2 终极版》的 Epic Encounters（EE）、Derpy’s EE2 tweaks V269（DP）和 EpipGameplay 简体中文 Add-on，以及可离线使用的中英双语资料站。站点可查询飞升、神器和技能。开启 DP 后，可用「对照原 EE」查看效果差异。[在线资料站](https://zhangwh754.github.io/Epic-Encounter-Cn-Translate/) · [站点功能与数据来源](ascensions-site/README.md)
 
 ## 更新站点
 
@@ -33,7 +33,7 @@ py -3 -B scripts/site/publish.py
 | 路径 | 内容 |
 | --- | --- |
 | `scripts/localization/` | 汉化输入和生成脚本。 |
-| `modding/` | 两个汉化 Add-on 的生成资源，以及示例插件 `EEHelloWorld`。 |
+| `modding/` | 汉化 Add-on 的生成资源，以及示例插件 `EEHelloWorld`。 |
 | `resource/`、`unpacked/`、`result/` | 本地原包和工具、解包资源、打包成品。 |
 | `ascensions-site/dist/`、`ascensions-site/skill-icons/` | 可预览和发布的站点，以及用于导出的备用技能图标。 |
 
@@ -66,6 +66,19 @@ $source = "unpacked/Derpy's EE2 tweaks V269"
 & $divine -g dos2de -a convert-resources -s $source -d 'unpacked/.derpy-lsx' -i lsf -o lsx
 py -3 scripts/localization/build_derpy.py
 ```
+
+### EpipGameplay 汉化
+
+`EpipGameplayChineseLocalization` 对应 EpipGameplay 1.0.0.1，依赖 EpipGameplay 原包和 `EEChineseLocalization`。译文维护在 [epip.json](scripts/localization/epip.json)，参考 EE 术语表和 `EpipEncounters_gameplay汉化（测试）.pak` 的中文译名、教程与提示。技能数值和触发条件按当前原包核对。
+
+```powershell
+$divine = '.\resource\ExportTool-v1.20.4\Packed\Tools\Divine.exe'
+$gameplay = 'EpipGameplay_6fd5667e-fb05-43ad-b3a9-764b63b21497'
+& $divine -g dos2de -a extract-package -s "resource/$gameplay.pak" -d "unpacked/$gameplay"
+py -3 -B scripts/localization/build_epip.py
+```
+
+运行 `py -3 -B scripts/localization/build_epip.py --catalog` 可在 `unpacked/.epip-catalog.json` 查看原文和资源键。打包时选择 `EpipGameplayChineseLocalization`。在简体中文游戏中按 Core Systems → Origins → EpipGameplay → `EEChineseLocalization` → `EpipGameplayChineseLocalization` 启用。
 
 ### 打包、安装与游戏内验证
 
