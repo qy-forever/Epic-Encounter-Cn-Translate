@@ -259,6 +259,8 @@ def align_dp_copy(ee, dp):
     for group, fields in (("skills", ("description", "statsText")), ("artifacts", ("description",)),
                           ("ascensions", ("rewards",))):
         for original, updated in pair_records(ee[group], dp[group]):
+            if group == "skills" and updated.get("source") == "DP":
+                continue
             align_fields(original, original["zh"], updated, updated["zh"], *fields)
             if group != "ascensions":
                 continue

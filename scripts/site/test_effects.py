@@ -1,9 +1,18 @@
 import unittest
 
-from export import align_effect
+from export import align_dp_copy, align_effect
 
 
 class EffectCopyTest(unittest.TestCase):
+    def test_preserves_derpy_skill_copy_when_english_differs_only_by_value(self):
+        original = {"id": "Skill_Test", "description": "Recover 2 AP.", "zh": {"description": "恢复2 AP。"}}
+        updated = {"id": "Skill_Test", "source": "DP", "description": "Recover 3 AP.",
+                   "zh": {"description": "回复3点行动点数。"}}
+        base = {"skills": [original], "artifacts": [], "ascensions": [], "keywordsZh": {}}
+        dp = {**base, "skills": [updated]}
+        align_dp_copy(base, dp)
+        self.assertEqual(updated["zh"]["description"], "回复3点行动点数。")
+
     def test_retains_ee_word_order_with_dp_values(self):
         self.assertEqual(
             align_effect("Gain +3% damage near enemies within 4m.",
