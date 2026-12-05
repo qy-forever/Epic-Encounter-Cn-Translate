@@ -22,27 +22,27 @@
 
 | 英文 | 当前主译 | 其他旧译 | 我的定稿 |
 | --- | --- | --- | --- |
-| Source Infusion | 秘源注能 | 源力注能 | 源力注能|
-| Defiance | 蔑视 | 挑衅 | 蔑视|
+| Source Infusion | 秘源注能 | 源力注能 | 秘源注能 |
+| Defiance | 蔑视 | 挑衅 | 不屈 |
 | Mercy | 怜悯 | 仁慈 | 怜悯 |
-| Pegasus | 珀加索斯 | 珀伽索斯 | 珀珈索斯 |
+| Pegasus | 珀加索斯 | 珀伽索斯 | 天马 |
 | Warfare | 战场学派 | 战场技艺、战争技艺 |战场学派 |
-| Tiered Status | 层级状态 | 堆叠状态、分层堆叠 | 堆叠状态 |
+| Tiered Status | 层级状态 | 堆叠状态、分层堆叠 | 层级状态 |
 | Magic Armor | 魔法护甲 | 魔法护罩 |魔法护甲 |
 | Magic Shell | 冰霜护甲 | 魔法护罩 |冰霜护甲 |
 | Lifesteal | 吸血 | 生命偷取 |生命偷取 |
-| All Resistances | 全抗性 | 所有抗性 |所有抗性 |
+| All Resistances | 全抗性 | 所有抗性 | 全抗性 |
 | Blessed Smoke | 祝福烟雾 | 祝福之烟 |祝福之烟 |
 | Frostbitten | 冻伤 | 冰川覆盖 |冻伤 |
 | Glaciate | 冰川覆盖 | 冻结 |冰川覆盖 |
 | Slowed | 减速 | 缓慢 |减速 |
 | Subjugated | 制伏 | 制服 |制伏 |
-| Acid Infusion | 酸腐注能 | 酸性注入 | 酸性注入|
+| Acid Infusion | 酸腐注能 | 酸性注入 | 酸蚀注能 |
 | Blood Sucker | 噬血再生 | 嗜血再生 |噬血再生 |
 | Haruspicy | 占卜 | 秘源占卜 |秘源占卜 |
 | Vaporize | 蒸发 | 汽化（蒸发） |蒸发 |
 | AP Recovery | 行动点数恢复 | AP恢复 |AP恢复 |
-| Basic Attack | 普通攻击 | 普攻 |普攻 |
+| Basic Attack | 普通攻击 | 普攻 | 普通攻击 |
 | Round | 轮 | 回合 | 轮|
 | Turn | 轮 | 回合 | 回合|
 
@@ -53,13 +53,13 @@
 | 英文 | 神器 ID | 当前主译 | 其他旧译 | 我的定稿 |
 | --- | --- | --- | --- | --- |
 | Adamant | `Artifact_Adamant` | 坚石 | 硬石 |坚石 |
-| Apothecary's Guile | `Artifact_ApothecarysGuile` | 药剂师指南 | 药剂师的指南 | 药剂师的指南|
+| Apothecary's Guile | `Artifact_ApothecarysGuile` | 药剂师指南 | 药剂师的指南 | 药剂师的诡计 |
 | Desperation | `Artifact_Desperation` | 绝望 | 绝境 |绝望 |
 | Eye of the Storm | `Artifact_EyeOfTheStorm` | 暴风之眼 | 风暴之眼 |风暴之眼 |
-| Gram, Sword of Grief | `Artifact_GramSwordOfGrief` | 格拉姆，哀叹之剑 | 格拉姆-哀叹之剑、格拉姆, 哀叹之剑 |格拉姆-哀叹之剑 |
-| Momentum | `Artifact_Momentum` | 势头 | 激励 |激励 |
+| Gram, Sword of Grief | `Artifact_GramSwordOfGrief` | 格拉姆，哀叹之剑 | 格拉姆-哀叹之剑、格拉姆, 哀叹之剑 | 格拉姆，哀叹之剑 |
+| Momentum | `Artifact_Momentum` | 势头 | 激励 | 势能 |
 | Onslaught | `Artifact_Onslaught` | 疾风迅击 | 疾风迅疾 |疾风迅击 |
-| Pyre | `Artifact_Pyre` | 火葬柴堆 | 火莽柴堆 |火葬柴堆 |
+| Pyre | `Artifact_Pyre` | 火葬柴堆 | 火莽柴堆 | 葬火 |
 
 ## 缺少旧版对应键的 Core 字符串
 
@@ -69,11 +69,11 @@
 
 | 本地化键 | 英文 | 我的定稿 |
 | --- | --- | --- |
-| `AMER_Initiative_Prepared_8` | Prepared +8 | Prepared +8 |
-| `AMER_Initiative_Prepared_9` | Prepared +9 | Prepared +9 |
-| `AMER_Initiative_Prepared_10` | Prepared +10 | Prepared +10 |
-| `AMER_Initiative_Prepared_11` | Prepared +11 | Prepared +11 |
-| `AMER_Initiative_Prepared_12` | Prepared +12 | Prepared +12 |
+| `AMER_Initiative_Prepared_8` | Prepared +8 | 预备状态+8 |
+| `AMER_Initiative_Prepared_9` | Prepared +9 | 预备状态+9 |
+| `AMER_Initiative_Prepared_10` | Prepared +10 | 预备状态+10 |
+| `AMER_Initiative_Prepared_11` | Prepared +11 | 预备状态+11 |
+| `AMER_Initiative_Prepared_12` | Prepared +12 | 预备状态+12 |
 
 ### 伟大锻造炉（AMER_UI_Greatforge.lsb）
 
