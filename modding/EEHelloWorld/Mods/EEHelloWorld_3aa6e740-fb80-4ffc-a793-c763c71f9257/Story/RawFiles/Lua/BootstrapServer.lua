@@ -1,1 +1,0 @@
-Ext.Print("[EEHelloWorld] Loaded")

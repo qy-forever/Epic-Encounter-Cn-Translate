@@ -1,5 +1,0 @@
-{
-    "RequiredExtensionVersion": 45,
-    "ModTable": "EEHelloWorld",
-    "FeatureFlags": ["Lua"]
-}
