@@ -15,17 +15,14 @@ local function getTranslated(handle, fallback)
     return fallback or ""
 end
 
-local function isChineseActive()
-    return getTranslated(LANG_HANDLE, "") ~= ""
-end
-
 local function registerKeyedL10N()
-    if not isChineseActive() or not strings.keys then return false end
-    if not (Ext and Ext.L10N) then return false end
+    if not strings.keys or not (Ext and Ext.L10N) then return false end
+    local registered = false
     for key, info in pairs(strings.keys) do
         local handle, srcHandle = info[1], info[2]
         local text = getTranslated(handle, "")
         if text ~= "" then
+            registered = true
             if Ext.L10N.CreateTranslatedStringHandle then
                 pcall(Ext.L10N.CreateTranslatedStringHandle, handle, text)
             end
@@ -46,7 +43,7 @@ local function registerKeyedL10N()
             end
         end
     end
-    return true
+    return registered
 end
 
 local function syncStatuses()
@@ -72,4 +69,7 @@ local function syncStatuses()
 end
 
 Ext.RegisterListener("StatsLoaded", syncStatuses)
-Ext.RegisterListener("SessionLoaded", syncStatuses)
+Ext.RegisterListener("SessionLoaded", function()
+    if getTranslated(LANG_HANDLE, "") == "" then return end
+    syncStatuses()
+end)

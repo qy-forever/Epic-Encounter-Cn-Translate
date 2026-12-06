@@ -15,21 +15,18 @@ local function getTranslated(handle, fallback)
     return fallback or ""
 end
 
-local function isChineseActive()
-    return getTranslated(LANG_HANDLE, "") ~= ""
-end
-
 local function hasChinese(text)
     return type(text) == "string" and string.find(text, "[\228-\233][\128-\191][\128-\191]") ~= nil
 end
 
 local function registerKeyedL10N()
-    if not isChineseActive() or not strings.keys then return false end
-    if not (Ext and Ext.L10N) then return false end
+    if not strings.keys or not (Ext and Ext.L10N) then return false end
+    local registered = false
     for key, info in pairs(strings.keys) do
         local handle, srcHandle = info[1], info[2]
         local text = getTranslated(handle, "")
         if text ~= "" then
+            registered = true
             if Ext.L10N.CreateTranslatedStringHandle then
                 pcall(Ext.L10N.CreateTranslatedStringHandle, handle, text)
             end
@@ -50,7 +47,7 @@ local function registerKeyedL10N()
             end
         end
     end
-    return true
+    return registered
 end
 
 local function syncStatuses()
@@ -106,7 +103,7 @@ Ext.RegisterListener("StatsLoaded", syncStatuses)
 
 local tooltipRegistered = false
 Ext.RegisterListener("SessionLoaded", function()
-    if not isChineseActive() then return end
+    if getTranslated(LANG_HANDLE, "") == "" then return end
     syncStatuses()
     if tooltipRegistered then return end
     local epip = Mods and Mods.EpipEncounters

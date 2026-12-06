@@ -1,4 +1,4 @@
-﻿local strings = Ext.Require("Translations.lua")
+local strings = Ext.Require("Translations.lua")
 local LANG_HANDLE = "h67b98a09gd45eg4f51ga676gba51abe7a294"
 
 local function getTranslated(handle, fallback)
@@ -15,21 +15,18 @@ local function getTranslated(handle, fallback)
     return fallback or ""
 end
 
-local function isChineseActive()
-    return getTranslated(LANG_HANDLE, "") ~= ""
-end
-
 local function hasChinese(text)
     return type(text) == "string" and string.find(text, "[\228-\233][\128-\191][\128-\191]") ~= nil
 end
 
 local function registerKeyedL10N()
-    if not isChineseActive() or not strings.keys then return false end
-    if not (Ext and Ext.L10N) then return false end
+    if not strings.keys or not (Ext and Ext.L10N) then return false end
+    local registered = false
     for key, info in pairs(strings.keys) do
         local handle, srcHandle = info[1], info[2]
         local text = getTranslated(handle, "")
         if text ~= "" then
+            registered = true
             if Ext.L10N.CreateTranslatedStringHandle then
                 pcall(Ext.L10N.CreateTranslatedStringHandle, handle, text)
             end
@@ -50,7 +47,7 @@ local function registerKeyedL10N()
             end
         end
     end
-    return true
+    return registered
 end
 
 local function syncStatuses()
@@ -72,35 +69,6 @@ local function syncStatuses()
                 pcall(syncStat, statusId, false)
             end
         end
-    end
-end
-
-local function apply(object, fields)
-    if not object then return end
-    for field, value in pairs(fields) do
-        local english, handle = value[1], value[2]
-        if object[field] == english then
-            local text = getTranslated(handle, english)
-            if text ~= english and text ~= "" then
-                object[field] = text
-            end
-        end
-    end
-end
-
-local function patchSkills()
-    syncStatuses()
-    if not isChineseActive() then return end
-    for skill, fields in pairs(strings.skills) do
-        apply(Ext.GetStat(skill), fields)
-    end
-end
-
-local function applyTooltip(element, field, lookup)
-    local value = element[field]
-    local handle = lookup[value]
-    if handle then
-        element[field] = getTranslated(handle, value)
     end
 end
 
@@ -131,12 +99,40 @@ local function patchStatusTooltip(_, status, data)
     end
 end
 
+local function apply(object, fields)
+    if not object then return end
+    for field, value in pairs(fields) do
+        local english, handle = value[1], value[2]
+        if object[field] == english then
+            local text = getTranslated(handle, english)
+            if text ~= english and text ~= "" then
+                object[field] = text
+            end
+        end
+    end
+end
+
+local function patchSkills()
+    syncStatuses()
+    for skill, fields in pairs(strings.skills) do
+        apply(Ext.GetStat(skill), fields)
+    end
+end
+
+local function applyTooltip(element, field, lookup)
+    local value = element[field]
+    local handle = lookup[value]
+    if handle then
+        element[field] = getTranslated(handle, value)
+    end
+end
+
 -- Derpy installs its own text callbacks before the dependent add-on loads.
 Ext.RegisterListener("StatsLoaded", patchSkills)
 
 local tooltipsRegistered = false
 Ext.RegisterListener("SessionLoaded", function()
-    if not isChineseActive() then return end
+    if getTranslated(LANG_HANDLE, "") == "" then return end
     patchSkills()
 
     local epip = Mods and Mods.EpipEncounters
