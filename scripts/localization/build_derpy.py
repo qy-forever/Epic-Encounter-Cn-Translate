@@ -195,18 +195,27 @@ def build(catalog_only=False):
                 source_handles.add(handle)
 
     keyed = defaultdict(dict)
+    src_handles = {}
+    key_handles = {}
     seen = set()
     loc_stats = Path("Public", FOLDER, "Localization", "Stats")
     for path in sorted((SOURCE_PUBLIC / "Localization/Stats").glob("*.lsb")):
-        for key, (english, handle) in lsb_localization(path):
-            known = handle if HANDLE.fullmatch(handle) else None
+        for key, (english, raw_handle) in lsb_localization(path):
+            known = raw_handle if HANDLE.fullmatch(raw_handle) else None
             handle = add(key, english, known)
+            key_handles[key] = handle
             if not known:
                 keyed[loc_stats / path.name][key] = (english, handle)
+                if raw_handle and raw_handle != "ls::TranslatedStringRepository::s_HandleUnknown":
+                    src_handles[key] = raw_handle
+                    if not catalog_only and handle in chinese and raw_handle not in chinese:
+                        chinese[raw_handle] = chinese[handle]
             seen.add(key)
     for filename, key, english in ref_tables():
         if key not in seen:
-            keyed[loc_stats / filename][key] = (english, add(key, english))
+            h = add(key, english)
+            keyed[loc_stats / filename][key] = (english, h)
+            key_handles[key] = h
             seen.add(key)
 
     messages = MODULE / "Localization/Derpy_Messages.lsb"
@@ -258,6 +267,29 @@ def build(catalog_only=False):
         localized = {key: (chinese.get(handle, text), handle) for key, (text, handle) in rows.items()}
         files[path] = keyed_lsb(localized)
         keyed[path] = localized
+
+    # Export runtime L10N key mappings & Status IDs so SE v60 overrides engine-cached StatusPrototypes
+    lua_keys = {}
+    for rows in keyed.values():
+        for key, (_, handle) in rows.items():
+            if handle in chinese:
+                lua_keys[key] = [handle, src_handles.get(key, "")]
+    lua_statuses = {}
+    for st_path in sorted((SOURCE_PUBLIC / "Stats/Generated/Data").glob("Status_*.txt")):
+        st_parts = ENTRY.split(st_path.read_text(encoding="utf-8-sig"))
+        for st_id, body in zip(st_parts[1::2], st_parts[2::2]):
+            st_fields = dict(FIELD.findall(body))
+            dn = st_fields.get("DisplayName", "").strip()
+            ds = st_fields.get("Description", "").strip()
+            # HippoRegen defines DescriptionRef without a Description key in Derpy's Status_CONSUME.txt
+            if st_id == "HippoRegen" and not ds and "HippoRegen_Description" in key_handles:
+                ds = "HippoRegen_Description"
+            dn_h = key_handles.get(dn, "")
+            ds_h = key_handles.get(ds, "")
+            if dn_h or ds_h:
+                lua_statuses[st_id] = [dn, dn_h, ds, ds_h]
+    lua["keys"] = dict(sorted(lua_keys.items()))
+    lua["statuses"] = dict(sorted(lua_statuses.items()))
 
     loc = XML.Element("contentList")
     for handle, value in sorted(chinese.items()):

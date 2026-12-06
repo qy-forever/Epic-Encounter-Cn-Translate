@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <contentList>
+  <content contentuid="h02649270g4997g4d0agb8b8g3f6803ebfff4">毒素虹吸</content>
   <content contentuid="h049141afgae10g459eg85f4g04b7d2208838">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;秘源注能1：如果你拥有至少3层 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;元素使&lt;/font&gt; ，下一次发动 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;元素使&lt;/font&gt; 反应动作时，按雷电、火焰、大地、冰霜的元素类型分别触发「天降霹雳」「火球术」「尖刺地狱」「凛冬爆炸」的效果，并恢复1点秘源。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;每层 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;元素使&lt;/font&gt;使你的敏捷和能力+5%。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;爆裂攻击&lt;/font&gt; 的额外伤害，每两点 &lt;font color="beb3ff" size="20" face="Averia Serif"&gt;熵&lt;/font&gt;、 &lt;font color="e67f7f" size="20" face="Averia Serif"&gt;力&lt;/font&gt;或 &lt;font color="c1a757" size="20" face="Averia Serif"&gt;命&lt;/font&gt;增加5%，最高100%。&lt;/p&gt;</content>
   <content contentuid="h06ad9d71gd226g5bb0ga0f4gaef13666fa11">可通过上述星座的触发条件激活生命虚空。</content>
   <content contentuid="h09a8f10dg974fg528dgbc56gc47c3e663d70">&lt;font size='19'&gt;引动体内的秘源，消耗2回合的秘源再生，获得额外一点秘源。若秘源再生的剩余时间不足，或秘源已达上限，则改为将秘源再生延长1回合。&lt;/font&gt;  </content>
@@ -9,6 +10,7 @@
   <content contentuid="h0fabd909g83ddg5e44g89d5g7fb5c6715d90">治疗</content>
   <content contentuid="h1024deaagf874g5ce7g84b1g1d49d8276b92">塑骨摧毁者召唤者</content>
   <content contentuid="h104cfb40gb988g53ebg82e3g3a333bd5fba4">天界使：雌鹿</content>
+  <content contentuid="h1073c827g4539g4989ga3d8g67094703a1a7">脱逃专家</content>
   <content contentuid="h10ddb547g94d7g5a02gb00fg4f9fe13adf33">顶点</content>
   <content contentuid="h11231793g8c41g4e06gb92dg7b5f52f8cda2">&lt;font color="a8a8a8"&gt;层级状态的介绍见日志。&lt;/font&gt;&lt;br&gt;&lt;font color="6CCBFF" size="18"&gt;主要可通过油性覆甲、改头换面和加速清除。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color="da2121"&gt;移动速度降低70%（减幅上限为-75%）。&lt;br&gt;&lt;br&gt;物理抗性-50。&lt;br&gt;&lt;br&gt;行动点数消耗+1。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h131772a8g2a15g579fga0c6g0244eea91999">元素使变体：奥术师</content>
@@ -18,6 +20,7 @@
   <content contentuid="h16a4321eg96dcg5294g8523g616a6d937088">虚无</content>
   <content contentuid="h17965eb3gc519g59d1g8b78g0d2b972984bb">&lt;font size='19'&gt;对角色施加祝福，获得+[2]%命中率、+[3]%闪避几率和+[1]%元素抗性。瞄准一个地表或云雾，将它们转化成祝福状态。如果你瞄准一个站在地表或云雾里的角色，那个地表和云雾会变成祝福状态。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;恢复3AP。&lt;br&gt;&lt;font color='46b195'&gt;2：&lt;/font&gt;对13m范围内的所有队友施加。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h18173a6dgcedfg582fg8e48g8167c4c97320">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮一次，发动天界使反应动作时激活「纯净」。若纯净仍在冷却，则改为缩短其剩余冷却时间一回合&lt;/font&gt;</content>
+  <content contentuid="h188f1274g60f1g4756gb00fgec80e6c753ad">原养化</content>
   <content contentuid="h193c2c19g96f4g5cecgb693gace4b1d6f6a3">幽冥</content>
   <content contentuid="h1cd914b9g6914g4363g857eg667fbda73b0f">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 秘源注能1，消耗相当于生命值上限20%的生命值：用普通攻击命中受 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;枯萎&lt;/font&gt;影响的敌人时，同时触发「饿鬼缠身」的效果，并恢复1点秘源。&lt;/p&gt;</content>
   <content contentuid="h1cfd5151g645eg5602g94f3ge06a551bf0d4">可通过上述星座的触发条件发动天界使反应动作。</content>
@@ -31,6 +34,7 @@
   <content contentuid="h231d8146g0eaag515ag8fc0gac3e384efee5">&lt;font size='19'&gt;召唤忠诚的灵狼。它可以嚎叫或撕咬敌人。&lt;/font&gt;</content>
   <content contentuid="h28bb2212g8ad3g5d72g8fb5g4b05ff8f7c92">&lt;font color='c80030'&gt;渴望：+11 AP&lt;/font&gt;</content>
   <content contentuid="h29dcc421gd40fg5940g9a89g1b49d6b86eb2">可通过上述星座的触发条件激活爆裂攻击。</content>
+  <content contentuid="h2e24a986g536fg4621g9b11g9b174a7a02ad">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你被施加脆弱状态时，对4m内的所有敌人施加2层重创，随后施加最高III级的脆弱，持续2回合。&lt;br&gt;- 当你陷入中毒状态时，对自己施加脆弱I，持续1回合。&lt;/font&gt;</content>
   <content contentuid="h2e26ca5dg267ag5292g834cg311e11f82d31">神祇偶像</content>
   <content contentuid="h2ea5357cgd403g5a03gba0bgf3369fae6520">爆裂攻击变体：征服者</content>
   <content contentuid="h2f811ae1gdf46g5a66gbcedgfa9ed17398df">秘源再生已延长</content>
@@ -41,6 +45,7 @@
   <content contentuid="h39493baegf2f1g431fgba91g14e469a03720">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 秘源注能1：发动 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作时，触发「超新星」的效果，并恢复1点秘源。&lt;/p&gt;</content>
   <content contentuid="h3989f16eg1832g4750g93b4g1d4b276ba1f0">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮一次，当一名可见敌人陷入枯萎时，消耗1点行动点数发动反应动作，在其脚下召唤一具尸体&lt;/font&gt;</content>
   <content contentuid="h39aae0a6g3e16g5218ga1f7gb985973581dd">每回合恢复[1]点生命值。</content>
+  <content contentuid="h39d9963fg97fcg406bga9c1g4657814e93fc">&lt;font size='19'&gt;震裂大地，对[3]度[2]长的锥形范围内的敌人造成[1]，并清除非诅咒地表和云雾。&lt;br&gt;&lt;br&gt;&lt;font color='b823cb'&gt;脆弱III&lt;/font&gt;消耗7层重创：&lt;br&gt;目标更容易被施加重创或蹂躏，并会因治疗受到伤害。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;施放时命中率+5%（每点战场学派额外+1%），伤害+20%（每点战场学派额外+4%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5点战场学派）：&lt;/font&gt;施放时伤害+40%（每点战场学派额外+8%）。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9点战场学派）：&lt;/font&gt;&lt;font color='c80030'&gt;额外消耗3 AP：&lt;/font&gt;对10m内的所有可见敌人施放。&lt;br&gt;&lt;font color='858580' size='18' face="Averia Serif"&gt;&lt;br&gt;层级状态最高可叠加至3级并降低抗性；详见日志中的完整说明。&lt;/font&gt;&lt;/font&gt;</content>
   <content contentuid="h3a7d53dcg90f2g5fc4gbaccg4e93d58a3900">该角色获得上述星座赋予的威仪变体效果。</content>
   <content contentuid="h3ab4c351g743fg5d08g8835g5f509c414933">爆裂攻击变体：斧头</content>
   <content contentuid="h3b1d4b50gea48g5759ga58dg4babebb91ecc">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 一名可见盟友施放经过秘源注能的烈火、水占、大气或地卜学派法术时，消耗1点行动点数发动反应动作。若其脚下的地表尚未获得祝福，则尝试祝福该地表。&lt;br&gt;- 回合开始时，若你站在受祝福的水面、火焰、浸油地表或带电地表上，为武器附加相应的伤害类型，持续2回合，并刷新此前以此方式获得的所有附伤效果。若未站在上述地表上，则失去以此方式获得的所有武器附伤效果。&lt;/font&gt;</content>
@@ -52,35 +57,48 @@
   <content contentuid="h40b46bf9g3321g5c52g8363g61b0c475b166">元素使：奥术师</content>
   <content contentuid="h4101043fgbe7fg42c8gacc5gd575586463ca">&lt;font size='19'&gt;引动体内的秘源，消耗2回合的秘源再生，获得额外一点秘源。若秘源再生的剩余时间不足，或秘源已达上限，则改为将秘源再生延长1回合。&lt;/font&gt;  </content>
   <content contentuid="h43caa9c8g32fcg59a5gb63ag54937f1faf57">&lt;font size='19'&gt;震裂大地，对[3]度[2]长的锥形范围内的敌人造成[1]，并清除非诅咒地表和云雾。&lt;br&gt;&lt;br&gt;&lt;font color='b823cb'&gt;脆弱III&lt;/font&gt;消耗7层重创：&lt;br&gt;目标更容易被施加重创或蹂躏，并会因治疗受到伤害。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;施放时命中率+5%（每点战场学派额外+1%），伤害+20%（每点战场学派额外+4%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5点战场学派）：&lt;/font&gt;施放时伤害+40%（每点战场学派额外+8%）。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9点战场学派）：&lt;/font&gt;&lt;font color='c80030'&gt;额外消耗3 AP：&lt;/font&gt;对10m内的所有可见敌人施放。&lt;br&gt;&lt;font color='858580' size='18' face="Averia Serif"&gt;&lt;br&gt;层级状态最高可叠加至3级并降低抗性；详见日志中的完整说明。&lt;/font&gt;&lt;/font&gt;</content>
+  <content contentuid="h43dcdd45g4775g4dfdg901eg7336d4fcb759">跳至[1]范围内的目标点。无法移动时仍可使用此能力。</content>
+  <content contentuid="h444c686cg7d02g45c6ga6ebg0d83d518f910">嘲讽你周围[1]范围内的敌人，使它们更可能用攻击或技能以你为目标。</content>
   <content contentuid="h44827491gc74eg5333g81ddg73b0470c2aa3">&lt;font color="ebc808" size="20"&gt;闪电战模式&lt;/font&gt;</content>
   <content contentuid="h46632f83g0896g5964g9e10g618af5fd9aad">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 开启后，秘源再生从第1回合开始提供秘源点数。&lt;/p&gt;</content>
   <content contentuid="h48a63ec7gfc47g5528gaf48gb44fdfab213f">百夫长：钥匙</content>
   <content contentuid="h4a80eaecg23ccg469ag8578gbac9346f2050">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;解锁基础激活条件： &lt;font color="ebc808" size="20" face="Averia Serif"&gt;繁荣&lt;/font&gt;。&lt;br&gt;&lt;font color='cb9780'&gt;  »&lt;/font&gt; 秘源注能1：施展风暴斩杀时，无视当前生命值激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;繁荣&lt;/font&gt; ，持续2回合，并恢复1点秘源。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;生命值降至30%（每点 &lt;font color="c1a757" size="20" face="Averia Serif"&gt;命&lt;/font&gt;使阈值额外提高1.5%）或更低时，激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt;。&lt;br&gt;&lt;font color='cb9780'&gt;  »&lt;/font&gt; 每回合一次，失去 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;繁荣&lt;/font&gt; 时激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt;。&lt;br&gt;&lt;font color='cb9780'&gt;  »&lt;/font&gt; 闪避率+4%。&lt;/p&gt;</content>
   <content contentuid="h4b4abd27g59a9g5dd2ga026g6ebebba7db4b">&lt;font color='c80030'&gt;渴望：+2 AP&lt;/font&gt;</content>
   <content contentuid="h4bfddae0g591bg5cf4gaf89g018bf1fd55ff">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 已投入的敏捷+20%。&lt;br&gt;- 进行普通攻击时，对自己施加醉酒，持续1回合。&lt;br&gt;- 醉酒期间，敏捷超出十点的部分，每点使闪避率+1%，命中率-0.5%&lt;/font&gt;</content>
+  <content contentuid="h4ea7263fgcedeg40d6gbd68g71a77fc8a759">&lt;font size='19'&gt;移除你的失调、缄默、脆弱、减速、易碎、带电、瘟疫、苦痛枷锁和窒息状态，同时移除所有重创和蹂躏层数。&lt;/font&gt;</content>
   <content contentuid="h4ef3f130g6673g5d06gab9dg67a27dcecac5">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当一名可见的非召唤物角色在战斗中阵亡时，消耗1 AP发动反应动作，在其尸体处召唤一个图腾。&lt;/font&gt;</content>
   <content contentuid="h4ff38643g8bbdg5863g86f3g164ed1cddbaf">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你对一个敌人施加恐惧III、脆弱III或虚弱III，激活生命虚空&lt;/font&gt;</content>
   <content contentuid="h51025453g8bb4g5062g96cegcd685bf17a28">祝福</content>
   <content contentuid="h533c3a75g6d77g547dg86c7g4fca85e9d0d3">反应射击·秘源注能3</content>
   <content contentuid="h53cb94a1gdb29g4669g85f7ge068009d146c">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每次行动中限一次，对流血的敌人造成暴击时，储存1点行动点数，在你的下一回合开始时获得。获得的行动点数不会超出上限&lt;/font&gt;</content>
   <content contentuid="h545979f1g6c22g5d9bga216ga25ec2640a86">温迪戈</content>
+  <content contentuid="h54624fb6g9fdbg4062ga626ga4b903052544">召唤伊凡的灵狼</content>
   <content contentuid="h5521bad1g121eg47c7g8207gdd229d1d3bec">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 秘源注能1：下一次 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;掠夺者&lt;/font&gt; 反应动作触发「刀扇」的效果，并恢复1点秘源。&lt;/p&gt;</content>
   <content contentuid="h572ef8ebg145cg4da3g9d6ag6e8e503ad968">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 秘源注能1：下一次激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt; 时，对10m内的可见敌人触发「自燃」的效果，并恢复1点秘源。&lt;/p&gt;</content>
   <content contentuid="h57aec269g6c2dg4be0gb2dbg160001b55861">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; &lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作可在可见敌人以普通攻击或法术命中其他盟友时发动。该敌人须在武器范围内且最远不超过5m。每轮可对超出5m的目标发动一次。&lt;/p&gt;</content>
+  <content contentuid="h58754885ga8e1g4d8ega3d6g0c49c61c0ea3">&lt;font size='19'&gt;对角色施加祝福，获得+[2]%命中率、+[3]%闪避几率和+[1]%元素抗性。瞄准一个地表或云雾，将它们转化成祝福状态。如果你瞄准一个站在地表或云雾里的角色，那个地表和云雾会变成祝福状态。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;恢复3AP。&lt;br&gt;&lt;font color='46b195'&gt;2：&lt;/font&gt;对13m范围内的所有队友施加。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h58c15480g3c7cg5a95gac01g585bec851c63">狼嚎</content>
   <content contentuid="h5a779b51g28dag53e8g8896gf011864781a6">百夫长：卫兵</content>
+  <content contentuid="h5af23916ge209g4cc9g94edgdd2f66141525">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当一名可见的非召唤物角色在战斗中阵亡时，消耗1 AP发动反应动作，在其尸体处召唤一个图腾。&lt;/font&gt;</content>
   <content contentuid="h5fb32304g5bf1g43f2g9506g3dac41432560">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 「仁慈」影响角色时，为其恢复相当于生命值、物理护甲和魔法护甲各自上限10%的数值（每点已具象的惯和命额外+1%）。每轮对每名角色限触发一次&lt;/font&gt;</content>
   <content contentuid="h5fcd8aedg9551g4198ga0bdg90446ede755f">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 对敌人施加恐惧III、脆弱III或虚弱III时，激活「生命虚空」。每轮每种层级状态限触发一次&lt;/font&gt;</content>
   <content contentuid="h603953adgf3adg5e58gbfcbg34a65d300b2b">掠夺者变体：老虎</content>
   <content contentuid="h61f6b47egdf4dg580cgba29g7e81a5029705">&lt;font color='c80030'&gt;渴望：+12 AP&lt;/font&gt;</content>
   <content contentuid="h6212dd0fg9e1dg5dabg99ccg0087c8d82b7b">梦魇</content>
+  <content contentuid="h645a579agf6e9g480cg97e2gb27a87bc813c">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 已投入的敏捷+20%。&lt;br&gt;- 进行普通攻击时，对自己施加醉酒，持续1回合。&lt;br&gt;- 醉酒期间，敏捷超出十点的部分，每点使闪避率+1%，命中率-0.5%&lt;/font&gt;</content>
   <content contentuid="h665da293gd72dg5bb6ga906g4e71f39eea73">发动百夫长反应动作时，附带上述星座的变体效果。</content>
   <content contentuid="h68b959d6g4ae8g4808ga37cg7e66df6e9da1">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;回合结束时，若 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;匮乏&lt;/font&gt; 已激活，对13m内最近的可见敌人触发「诅咒黑雾」的效果。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;装备匕首时激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;匮乏&lt;/font&gt; ，进入潜行及隐身状态，持续到下一回合开始。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;秘源注能1：下一次 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;掠夺者&lt;/font&gt; 反应动作触发「刀扇」的效果，并恢复1点秘源。&lt;/p&gt;</content>
   <content contentuid="h6925b790gbf60g5de7g9cfbg31e71f901313">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 处于烧焦状态时，获得+15%能力与智慧（每点幸运额外+4%，每点烈火学派额外+2%）。&lt;/font&gt;</content>
+  <content contentuid="h6a1ddfbeg362cg4bf3g8175gb61c565999be">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 一个可见角色死亡时，消耗1点行动点数发动反应动作，对其5m内的敌人施加最高III级的恐惧，持续2回合。若死亡角色是召唤物，则最多施加恐惧II。随后，与你交战的敌人每有一级恐惧，你的能力+5%，持续1回合&lt;/font&gt;</content>
   <content contentuid="h6a4d6da0g29cfg44ecg8913g5a0a76cf1bbd">拥有[1]时，战斗开始时免费进入潜行和隐身，持续到你的第一个回合开始。 &lt;br&gt;后续各轮，在自己的回合结束时免费进入潜行。每次回合开始时，潜行都会解除。 &lt;br&gt;此外，你的特殊箭矢视为普通攻击，射出后有[2]%的概率回收。&lt;br&gt;&lt;font color="a8a8a8" face="Averia Serif"&gt;普通攻击可通过敏捷属性恢复行动点数，也可享受其他较少见效果的加成。</content>
+  <content contentuid="h6a77b23bga6dbg40c0g8766g15aaa3a0d8e7">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮获得+1次免费掠夺者反应动作。&lt;br&gt;- 在掠夺者反应动作中击中处于易碎状态的目标时，施加最高III级的失调，持续2回合，随后引爆易碎状态。&lt;/font&gt;</content>
+  <content contentuid="h6a7d8858g013cg4afcga1c3g0ac94e827ee0">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 施放技能为友方治疗时，记忆超出10点的部分每点使你有5%概率对其激活「爆裂攻击」。每轮对每名盟友限触发一次&lt;/font&gt;</content>
   <content contentuid="h6c5b65e7gf219g50ebg9d64g7afd4b5b0195">猩红收割</content>
+  <content contentuid="h6ddfa670g217fg4211g8af5g66f578d182ac">祝福</content>
   <content contentuid="h6e985697gfb72g5341g8ba8g2e8e41ac0231">可通过上述星座的触发条件发动百夫长反应动作。</content>
+  <content contentuid="h70d9a5a8g2dcbg436dgb3ecgc5c6d4c8afa8">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 所受物理伤害的20%会立即恢复，并改为以火焰伤害承受；若护甲已耗尽，则无法以此方式恢复护甲。&lt;/font&gt;</content>
   <content contentuid="h722e2bd2g0b5eg50b9g9a44gf621a2f7a226">生命虚空：苍蝇</content>
+  <content contentuid="h7277c503g2ae8g4b9aga013gc2a6342b0344">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当攻击未命中你时，对攻击者施加易碎和最高III级的脆弱，持续2回合&lt;br&gt;- 每轮可额外免费发动1次百夫长反应动作。&lt;/font&gt;</content>
   <content contentuid="h72a5ff63geb41g59fcg886cg079ece9ac306">元素使：天马</content>
   <content contentuid="h732c030fg989cg5b52gb9b3g0d258a778104">&lt;font color="ebc808" size="26" face="Averia Serif"&gt;史诗遭遇&lt;/font&gt;&lt;br&gt;&lt;p align="left"&gt;你已解锁反应动作的秘源注能。在结束回合前使用「秘源注能」，下一次符合条件的反应动作便会获得注能。&lt;/p&gt;</content>
   <content contentuid="h732f6cebge853g5190g9a1dg40bb64874e7a">生命虚空：死亡</content>
@@ -103,6 +121,7 @@
   <content contentuid="h80102550gd733g5713g850eg16c842ad7dd9">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮一次，发动爆裂攻击时，根据以下属性中最高的一项同时施放对应技能：敏捷对应「刀扇」，记忆对应「冰川覆盖」，力量对应「旋风斩」，智慧对应「引燃」。若多项属性并列最高，则一并触发。&lt;/font&gt;</content>
   <content contentuid="h81cd1e3dg5f91g59b8gb9fag2cf58db025d2">&lt;font color='c80030'&gt;渴望：+3 AP&lt;/font&gt;</content>
   <content contentuid="h81de92b8g486cg587dg8a0cg4c314c46e9c7">审判</content>
+  <content contentuid="h83eb579bg4c01g4283gadaage963258c9ab9">打破枷锁</content>
   <content contentuid="h87a47710g0c03g4fc7gb222g99e536268da9">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作可在可见敌人以普通攻击或法术命中其他盟友时发动。该敌人须在武器范围内且最远不超过5m，每轮可有一次不受距离限制。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;同一轮内合计发动第三次 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;天界使&lt;/font&gt; 或 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作时，激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;结界&lt;/font&gt; ，并延长秘源再生1回合。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作可在敌人使你的 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;结界&lt;/font&gt; 激活时发动。&lt;/p&gt;</content>
   <content contentuid="h88d1fb7egfbcfg5c5dga52cgb372bd6cc7c1">爆裂攻击：征服者</content>
   <content contentuid="h899ecf06gb264g5a42gbe98g2492946364fb">&lt;font size='19'&gt;射出一支脆箭，命中时碎成数十枚碎片，造成[1]，由目标半径内的所有角色分摊。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;目标区域内每有一个目标，施放时伤害+13%（每级神射学派额外+2%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5级神射学派）：&lt;/font&gt;在13m内、且位于目标点影响半径之外的敌人中，随机选取2名，重复基础效果。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9级神射学派）：&lt;/font&gt;13m内地卜学派至少为1级的友方尝试在目标点周围2m内施放两次「尖刺地狱」，作为免费的仪式反应动作。&lt;br&gt; &lt;/font&gt;</content>
@@ -112,6 +131,7 @@
   <content contentuid="h8bed49e2g2717g544cgad95g53df92659d1c">&lt;font size='19'&gt;在你的下一回合开始前，向最先进入目标[1]半径范围的三名敌人射击。以此技能发动的反应攻击造成的伤害等同于普通武器攻击。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1： &lt;/font&gt;接下来的2回合内，发动掠夺者或百夫长反应动作时，伤害+15%（每点神射学派额外+4%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要神射学派5级）： &lt;/font&gt;接下来的2回合内，掠夺者与百夫长反应动作的行动点数消耗为0。&lt;br&gt;&lt;font color='46b195'&gt;3（需要神射学派9级）： &lt;/font&gt;对13m内的所有盟友施加此技能的二级秘源注能效果。&lt;br&gt; &lt;/font&gt;  </content>
   <content contentuid="h8ec1aa82gcf93g4237g93f4gcab7eada26cf">&lt;font size='19'&gt;进入警戒状态，在接下来的2轮中向最先进入目标[1]半径范围的三名敌人射击。以此技能发动的反应攻击造成的伤害等同于普通武器攻击。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1： &lt;/font&gt;接下来的2回合内，发动掠夺者或百夫长反应动作时，伤害+15%（每点神射学派额外+4%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要神射学派5级）： &lt;/font&gt;接下来的2回合内，掠夺者与百夫长反应动作的行动点数消耗为0。&lt;br&gt;&lt;font color='46b195'&gt;3（需要神射学派9级）： &lt;/font&gt;对13m内的所有盟友施加此技能的二级秘源注能效果。恢复1点秘源。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h8ef66162g03c8g56deg9346g643490bb68ce">德罗格的幸运</content>
+  <content contentuid="h8f170ed1g7f52g4251ga512gac182f965c05">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 发动普通攻击时，有15%概率（力量超过10点后每点额外+1%）在25度、10m长的锥形范围内额外造成60%武器伤害。&lt;/font&gt;</content>
   <content contentuid="h8f8f6d83gb815g5b27gb3d0g2ec6848dc190">女巫之锤</content>
   <content contentuid="h90712638g8004g5a54gb7d2g1bd924019301">结界：狮鹫</content>
   <content contentuid="h925ca1c3g58f4g4306ga2bfg09638649988b">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;每轮一次，当 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;生命虚空&lt;/font&gt; 命中至少3个目标时，秘源再生延长1回合。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;秘源注能1，消耗相当于生命值上限20%的生命值：用普通攻击命中受 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;枯萎&lt;/font&gt;影响的敌人时，同时触发「饿鬼缠身」的效果，并恢复1点秘源。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;「召唤魔妖」改为召唤魔妖斗士。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;若你尚未获得此增益，召唤物上限+1。&lt;/p&gt;</content>
@@ -120,8 +140,10 @@
   <content contentuid="h95397b7bg86e2g52fegbfcdg9ffa2bee66c8">掠夺者：蝎狮</content>
   <content contentuid="h98163163g695ag4813gb105g3ade9ea09050">每轮一次，当你击杀目标时，[1]使你额外获得[2]点行动点数。此外，盟友击杀敌人时，你恢复2点行动点数。</content>
   <content contentuid="h986df0bfg2feag5bd2g9f93g48968fc780e8">掠夺者：隼</content>
+  <content contentuid="h9c615742gc01dg4f49g900fg278cddb3456f">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当一个你可见的目标施展死灵学派法术，对他们施放天降霹雳（反应动作），花费1AP&lt;/font&gt;</content>
   <content contentuid="h9c99031fga0beg5533gbf73g20e9ef5d5b8a">|防护之环|</content>
   <content contentuid="h9db356afg11d6g50a8ga0a3ga079a61492ab">&lt;font color='c80030'&gt;渴望：+6 AP&lt;/font&gt;</content>
+  <content contentuid="h9ff6c5fbg2e17g44b7g999bg1d653d9324cd">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 所受物理伤害的30%会立即恢复，并改为以雷电伤害承受；若护甲已耗尽，则无法以此方式恢复护甲。&lt;/font&gt;</content>
   <content contentuid="ha155e5adgf4b1g545egb097g1aeba276971a">掠夺者变体：隼</content>
   <content contentuid="ha1f69dc4g3a58g54e0ga034g0dcc90044874">威仪：蜥蜴</content>
   <content contentuid="ha323378egb5f6g451cg858dged752a3540ca">[1]使你每轮可对移出近战武器范围的敌人发动一次借机攻击。此外，每轮获得2次通用免费反应次数，可使反应动作的行动点数消耗降为0。</content>
@@ -130,6 +152,7 @@
   <content contentuid="ha6c9890dg67bfg5871gbb89g0d4c3b2acbc2">可通过上述星座的触发条件发动掠夺者反应动作。</content>
   <content contentuid="ha7e27b82g8d41g521dg94c4gb67010614462">分裂箭</content>
   <content contentuid="ha8322bb0geea9g507ag802eg4799b41201b4">可通过上述星座的触发条件激活枯萎。</content>
+  <content contentuid="ha9b2a1bbg84b6g43cagb31ag22ec8f81db21">&lt;font size='19'&gt;为你的武器附加[3]。同时吞噬周围[2]半径内的浸毒地表和毒云，最多获得[1]，数值取决于吞噬的地表面积。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1： &lt;/font&gt;免疫中毒，毒素抗性+15%（每点地卜学派额外+2%），攻击你的角色会中毒。持续3回合。&lt;br&gt;&lt;font color='46b195'&gt;2（需要地卜学派5级）： &lt;/font&gt;施放前，在自己周围生成8m的实心浸毒地表。&lt;br&gt;&lt;font color='46b195'&gt;3（需要地卜学派9级）： &lt;/font&gt;恢复2点行动点数和1点秘源。&lt;br&gt;&lt;/font&gt;  </content>
   <content contentuid="ha9b49832g8a0cg5de9g8ee5gf241a65253fb">&lt;font color='c80030'&gt;渴望：+1 AP&lt;/font&gt;</content>
   <content contentuid="haa7fd645g00f8g5a2bg9fd3g2143f9dac740">流光丝绸</content>
   <content contentuid="haacb04ffg80b9g545dgb76cge0c99a469070">爆裂攻击：弓箭手</content>
@@ -139,17 +162,21 @@
   <content contentuid="hb024133cg33c3g5fa4g8c17gc4656eeca03b">召唤伊凡的灵狼</content>
   <content contentuid="hb4f15a4eg10e6g4a4bga0fbge33cd755775b">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮对每名盟友限一次，「仁慈」影响该盟友时，为其恢复相当于生命值、物理护甲和魔法护甲各自上限10%的数值（每点已具象的惯和命额外+1%）&lt;/font&gt;</content>
   <content contentuid="hbbea2fbag70c6g568fga264gf80204569e75">神祇偶像为你的武器附加了元素之力。</content>
+  <content contentuid="hbcd499f8g7ae8g4571g8208gc38588a65f8d">每回合恢复[1]点生命值。</content>
   <content contentuid="hbce82d35g5b13g4e7dg9748gb35caffddd35">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每次行动中限一次，对流血的敌人造成暴击时，储存1点行动点数，在你的下一回合开始时获得。此效果可叠加，获得的行动点数不会超出上限。&lt;/font&gt;</content>
   <content contentuid="hbe583acag910ag4e72gadfaga52af72c08fa">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;天界使&lt;/font&gt; 反应动作可对可见盟友发动，条件是友方效果从其身上移除重创或蹂躏。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作可在可见敌人以普通攻击或法术命中其他盟友时发动。该敌人须在武器范围内且最远不超过5m，每轮可有一次不受距离限制。&lt;br&gt;&lt;font color='cb9780'&gt;  »&lt;/font&gt; 力量+1。&lt;/p&gt;</content>
   <content contentuid="hbee05e25g1782g5434g82afgf501557e943a">嘲讽你周围[1]范围内的敌人，使它们更可能用攻击或技能以你为目标。</content>
+  <content contentuid="hbfba7cf2g3fa3g4e92g9fc1g309fc979b074">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 处于烧焦状态时，获得+15%能力与智慧（每点幸运额外+4%，每点烈火学派额外+2%）。&lt;/font&gt;</content>
   <content contentuid="hc066fc55g729dg5c4fgbcdcgbd083cd1edaf">反应射击·秘源注能2</content>
   <content contentuid="hc1262a7fgee4cg5fbeg9824gce0f0a3b1df0">蝾螈</content>
+  <content contentuid="hc19c1143g58c9g4e60g9412gd8b52aaee09c">&lt;font size='19'&gt;召唤忠诚的灵狼。它可以嚎叫或撕咬敌人。&lt;/font&gt;</content>
   <content contentuid="hc43eeff1gd337g4246gbbf5g85c97d1f99eb">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;受 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt;影响期间， &lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作的伤害每点 &lt;font color="e67f7f" size="20" face="Averia Serif"&gt;力&lt;/font&gt;、 &lt;font color="73b3f2" size="20" face="Averia Serif"&gt;惯&lt;/font&gt;和 &lt;font color="c1a757" size="20" face="Averia Serif"&gt;命&lt;/font&gt;提高6%。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;秘源注能1：发动 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作时，触发「超新星」的效果，并恢复1点秘源。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt;时，获得「致盲之光」，持续2回合。 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt; 的冷却时间减少1回合。&lt;/p&gt;</content>
   <content contentuid="hc8d0a843g9084g5e57gb4a6gbd11f68392bc">激活结界时，附带上述星座的变体效果。</content>
   <content contentuid="hc9f16478ga8b2g559egac9bgddc34b924e81">可以召唤塑骨摧毁者。</content>
   <content contentuid="hccb61398gfabcg56cbgb356g957af692c7dd">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮获得+1次免费掠夺者反应动作。&lt;br&gt;- 在掠夺者反应动作中击中处于易碎状态的目标时，施加最高III级的失调，持续2回合，随后引爆易碎状态。&lt;/font&gt;</content>
   <content contentuid="hcd592c28g9ef6g560dg943fg9d77699d9425">&lt;font color="ebc808" size="30"&gt;闪电战模式&lt;/font&gt;</content>
   <content contentuid="hcfd828a4g60e9g5050g87a4gb173c4367dea">请先将2块记忆碎片从袋子取出，放入主物品栏，再使用它们。</content>
+  <content contentuid="hd05c8f64g7b21g4d57ga644g25a5d40714f9">反应射击</content>
   <content contentuid="hd10d5593g9db6g571cga3c0g082de34b473c">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 发动普通攻击时，有15%概率（力量超过10点后每点额外+1%）在25度、10m长的锥形范围内额外造成60%武器伤害。&lt;/font&gt;</content>
   <content contentuid="hd110c467g4a44g580dgb2d1g6172f379cdff">掠夺者：老虎</content>
   <content contentuid="hd1510503g476eg52b3g801fg94f343529139">神祇偶像</content>
@@ -159,6 +186,8 @@
   <content contentuid="hd645c435ge64cg5c9fg9c52g20054ffc0e04">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你用普通攻击击中敌人时，有30%的概率对其施放「火球术」。&lt;/font&gt;</content>
   <content contentuid="hd658b12eg33c4g52cbgb57dg8c6278d77329">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你对敌人施加加速时，同时对其施加持续X回合的「动力」（X等同于加速的持续时间）；当一名可见敌人获得加速状态时，消耗1 AP发动反应动作施加同等效果。受影响的目标移动时，「动力」会造成类似断筋的雷电伤害。&lt;/font&gt;</content>
   <content contentuid="hd6e00811gf0c2g5ce2gb38cg87a44f81ea53">元素使变体：蝎子</content>
+  <content contentuid="hd7d937e0g891ag4ee4g8220g7faf8706e880">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮一次，发动天界使反应动作时激活「纯净」。若纯净仍在冷却，则改为缩短其剩余冷却时间一回合&lt;/font&gt;</content>
+  <content contentuid="hd8d43184g20acg443ega8a4g7c7f74368503">狼嚎</content>
   <content contentuid="hd8f8f3a8g6f8cg45dbgae43g58e5df87d02f">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 秘源注能1：发动 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;秘术师&lt;/font&gt; 反应动作时，触发「石化面容」的效果，并恢复1点秘源。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 伤害+7%。&lt;/p&gt;</content>
   <content contentuid="hd9e462e4g059cg5261g9fb4gb0e343fb5610">元素使：隼</content>
   <content contentuid="hdb4c2127ge5e5g5c8cgbad7ga76a8660b82f">原养化</content>
@@ -166,16 +195,22 @@
   <content contentuid="hdd513a4agb9ddg59a3g8ef9geba46b58228e">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 所受物理伤害的20%会立即恢复，并改为以火焰伤害承受；若护甲已耗尽，则无法以此方式恢复护甲。&lt;/font&gt;</content>
   <content contentuid="hde20e3e6g463eg43b4g957cge4ba49f810b4">&lt;font size='19'&gt;向目标角色射出一支奥术箭，可连锁至[2]半径内最多[3]名敌人，对每个目标造成[1]。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1： &lt;/font&gt;施放时命中率+5%（每点神射学派额外+1%），伤害+20%（每点神射学派额外+4%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要神射学派5级）： &lt;/font&gt;重复1次，随机以目标5m内的一名敌人为目标。&lt;br&gt;&lt;font color='46b195'&gt;3（需要神射学派9级）： &lt;/font&gt;额外重复2次，随机以目标5m内的敌人为目标。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="hdf981719g1ac3g578ega648g6697c31605b1">可通过上述星座的触发条件激活结界。</content>
+  <content contentuid="he008e8ddg94e6g420ag9309g034a1a913439">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 对带电的敌人发动普通攻击时，该次攻击获得+100%命中率，且场上每有一名带电的敌人，便有12%概率施放「闪电术」。&lt;/font&gt;</content>
+  <content contentuid="he04f1552g9ab6g4d22gb9f4gd61a230dc188">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你用普通攻击击中敌人时，有30%的概率对其施放「火球术」。&lt;/font&gt;</content>
   <content contentuid="he1ae6e56gba1fg5c4bg948eg5b745ccf8416">爆裂攻击：斧头</content>
   <content contentuid="he249a999g995ag5e19g9c2ag1fcd2494080f">该角色拥有「史诗敌人」设置赋予的飞升专长。&lt;br&gt;&lt;br&gt;[1]</content>
   <content contentuid="he4118be5gbaf4g44b9gab39gabc91fa1c85c">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;秘源注能1：发动 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作时，对命中的敌人施加断筋，持续1回合，并恢复1点秘源。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;发动 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt; 反应动作时，激活 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;爆裂攻击&lt;/font&gt; ，并在此次反应动作期间获得+20%伤害（每点已投入的力量额外+3%）。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;你的 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;结界&lt;/font&gt; 会赋予 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;烈性护甲&lt;/font&gt;：承受的护甲伤害有15%会以物理伤害形式施加给2m内的其他角色。&lt;/p&gt;</content>
+  <content contentuid="he43d3daagad84g4dc9g968bgd5e1127f47bc">战争践踏</content>
   <content contentuid="he8b2dfe7g7deeg5815g85e4g97df95681366">元素使变体：隼</content>
   <content contentuid="he8f62e9bgc941g53f8g9bbagc2c97e163049">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 一个可见角色死亡时，消耗1点行动点数发动反应动作，对其5m内的敌人施加最高III级的恐惧，持续2回合。若死亡角色是召唤物，则最多施加恐惧II。随后，与你交战的敌人每有一级恐惧，你的能力+5%，持续1回合&lt;/font&gt;</content>
   <content contentuid="he93b9c1bg00b4g5639g8590g0b1e9754f7d3">发动天界使反应动作时，附带上述星座的变体效果。</content>
   <content contentuid="he94327f7g293dg488eg9d25gcb4f7ae7be24">[1]解锁「繁荣」的基础激活条件。繁荣激活期间，暴击率+[2]%，命中率+[3]%。 &lt;br&gt;&lt;font color="a8a8a8" face="Averia Serif"&gt;可通过飞升强化「繁荣」。&lt;/font&gt;</content>
   <content contentuid="he9f27b8cg085cg5698ga30bg340f1a13c333">&lt;font color='c80030'&gt;渴望：+8 AP&lt;/font&gt;</content>
   <content contentuid="heaf6896dg9b9cg534ag9addgcbd73e358700">造物</content>
+  <content contentuid="hec0802f3g20e9g4f8bg9126ge8b5575a2859">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你对敌人施加加速时，同时对其施加持续X回合的「动力」（X等同于加速的持续时间）；当一名可见敌人获得加速状态时，消耗1 AP发动反应动作施加同等效果。受影响的目标移动时，「动力」会造成类似断筋的雷电伤害。&lt;/font&gt;</content>
+  <content contentuid="hec97f050gfe53g40bfga7f2gb196000637ac">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每轮一次，发动爆裂攻击时，根据以下属性中最高的一项同时施放对应技能：敏捷对应「刀扇」，记忆对应「冰川覆盖」，力量对应「旋风斩」，智慧对应「引燃」。若多项属性并列最高，则一并触发。&lt;/font&gt;</content>
   <content contentuid="hee9ae5degdbc7g5581ga8f1g49435c267426">秘源再生额外提供一点秘源。</content>
+  <content contentuid="hf49a9302g2aacg4962ga17bg603cd7c3875a">治疗</content>
   <content contentuid="hf64e3750g7df4g5fb8g96c9g8bcbb434fe38">元素使：雌鹿</content>
   <content contentuid="hf6e2368fgd1bbg556fg97degedbc3c7559c9">&lt;font color='c80030'&gt;渴望：已储存行动点数&lt;/font&gt;</content>
   <content contentuid="hf76ba326g4c08g5eafgb630g28ea0b1fb8ad">销魂</content>

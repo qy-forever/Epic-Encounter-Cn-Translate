@@ -1,0 +1,7 @@
+{
+    "RequiredExtensionVersion": 47,
+    "ModTable": "EpipGameplayChineseLocalization",
+    "FeatureFlags": [
+        "Lua"
+    ]
+}

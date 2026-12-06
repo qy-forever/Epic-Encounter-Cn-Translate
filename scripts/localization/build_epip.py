@@ -9,9 +9,9 @@ import sys
 from uuid import UUID, uuid5
 from xml.etree import ElementTree as XML
 
-from build import CHINESE, FOLDER as EE_FOLDER, MOD as EE_MOD, PARAM, ROOT, TAG, UNPACKED
+from build import CHINESE, CORE, FOLDER as EE_FOLDER, HANDLE, MOD as EE_MOD, PARAM, ROOT, TAG, UNPACKED
 from build import keyed_lsb, lsb_localization, metadata_bytes, xml_bytes
-from build_derpy import quantities, translation_id
+from build_derpy import lua_literal, quantities, translation_id
 from skills import ENTRY, FIELD
 
 
@@ -135,12 +135,52 @@ def build(catalog_only=False):
             raise ValueError(f"Conflicting translation: {key}")
         if path is not None:
             tables[path][key] = (text, handle)
-    localized["h" + str(ADDON_ID).replace("-", "g")] = "简体中文"
+    # Collect upstream Core LSB handles for overridden keys (e.g. artifact power statuses & HEALING)
+    core_handles = {}
+    core_dir = UNPACKED / CORE
+    if core_dir.is_dir():
+        for lp in sorted(core_dir.rglob("*.lsb")):
+            if "Localization" not in lp.parts:
+                continue
+            for ck, (_, ch) in lsb_localization(lp):
+                if ch and HANDLE.fullmatch(ch):
+                    core_handles[ck] = ch
+
+    key_handles = {}
+    lua_keys = {}
+    for entries in tables.values():
+        for k, (text, handle) in entries.items():
+            key_handles[k] = handle
+            src_h = core_handles.get(k, "")
+            if src_h and src_h != handle and src_h not in localized:
+                localized[src_h] = text
+            lua_keys[k] = [handle, src_h]
+
+    lua_statuses = {}
+    for st_path in sorted(SOURCE_STATS.glob("Status_*.txt")):
+        st_parts = ENTRY.split(st_path.read_text(encoding="utf-8-sig"))
+        for st_id, body in zip(st_parts[1::2], st_parts[2::2]):
+            st_fields = dict(FIELD.findall(body))
+            dn = st_fields.get("DisplayName", "").strip()
+            ds = st_fields.get("Description", "").strip()
+            dn_h = key_handles.get(dn, "")
+            ds_h = key_handles.get(ds, "")
+            if dn_h or ds_h:
+                lua_statuses[st_id] = [dn, dn_h, ds, ds_h]
+
+    lang_handle = "h" + str(ADDON_ID).replace("-", "g")
+    localized[lang_handle] = "简体中文"
     xml = XML.Element("contentList")
     for handle, text in sorted(localized.items()):
         XML.SubElement(xml, "content", contentuid=handle).text = text
-    files = {MODULE / "meta.lsx": metadata_bytes(metadata()),
-             MODULE / "Localization/Chinese/chinese.xml": xml_bytes(xml)}
+    lua_data = {"keys": dict(sorted(lua_keys.items())), "statuses": dict(sorted(lua_statuses.items()))}
+    osi_cfg = json.dumps({"RequiredExtensionVersion": 47, "ModTable": NAME, "FeatureFlags": ["Lua"]}, indent=4) + "\n"
+    files = {
+        MODULE / "meta.lsx": metadata_bytes(metadata()),
+        MODULE / "OsiToolsConfig.json": osi_cfg.encode("utf-8"),
+        MODULE / "Localization/Chinese/chinese.xml": xml_bytes(xml),
+        MODULE / "Story/RawFiles/Lua/Translations.lua": ("return " + lua_literal(lua_data) + "\n").encode("utf-8"),
+    }
     for path, entries in tables.items():
         files[path] = keyed_lsb(entries)
     for path, data in files.items():

@@ -1,5 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
 <contentList>
+  <content contentuid="0cf3393d7ae9424dbdc9fb80229dc0ed">&lt;font color="c80000"&gt;破坏免疫&lt;/font&gt;</content>
+  <content contentuid="0d6cc0344588491ea77e79fc348cc914b">韧性</content>
+  <content contentuid="0f8a9170afa146d8b4b027eee7de9747">门口那个白衣净源导师肯定就是这帮人的指挥官，不然卫兵不会这么害怕。我或许有机会擒贼先擒王。要一口气对付他们恐怕胜算不大，可继续等下去也未必有转机。也许能先在堡里找些装备，再回来动手。可不能走得太远，不然她准会溜回老窝。</content>
+  <content contentuid="115a4ffadd1e4c1b8ad08b34c0b2c0d8">追忆祖先</content>
+  <content contentuid="1530f617f3d5435eb0ae571aa3292f64">在该角色的回合之外对其施加带电时，会以状态施加者的属性对13m内最近的敌人触发「闪电术」，随后移除该状态。</content>
+  <content contentuid="15f62f19004b46cb9e64e39b72e82803">超新星</content>
+  <content contentuid="1643430e30cf4ef1a1881fce633d367a">山岳</content>
+  <content contentuid="1d312b5bc28048ae8f6b5f9213a610a2">刺客本能</content>
+  <content contentuid="1dcf94de8a3144f39f0089264d540160">山岳</content>
+  <content contentuid="21886ba211a34a518a9eb54519673b19">降温</content>
+  <content contentuid="23af012bf3b04566ae6baef9dccad139">导体II</content>
+  <content contentuid="24ec3fcd4e104b46b14752bec5445926">超新星</content>
+  <content contentuid="272d908b776e4f5889ccb9cfec50e68a">角色免疫缄默III，仍可被施加缄默I和缄默II。</content>
+  <content contentuid="2865c423a6ff494cb94779a8da80509e">&lt;font color="ebc808" size="25"&gt;抚慰寒波·秘源注能&lt;/font&gt;</content>
+  <content contentuid="2c236f94cc21488a85cae0c4da10cf1f">酸性毒素</content>
+  <content contentuid="2ea0a0c87de64728a91c3645d85056c4">刺客本能</content>
+  <content contentuid="31fd1a08de4f4987945b467909ad769d">被愤怒和痛苦淹没！&lt;br&gt;角色无法行动，不受任何伤害，每回合恢复相当于生命值上限50%的生命值。</content>
+  <content contentuid="334bb16d979d49d58c74e1e7d0139742">石化</content>
+  <content contentuid="379be85857534f25b850399a4ec2e7c4">:&lt;font size="17"&gt; 未注入的发条炸弹在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="3d5b9d28e1324840a0289ed07d9a02ea">该角色造成的毒素伤害转为物理伤害，并提高10%。此外，该角色尝试施加中毒时，改为施加酸蚀，持续2回合。</content>
+  <content contentuid="3de4aac9b95a44b9836d225d204cde9f">:&lt;font size="17"&gt; 未注入的挑衅在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="468a13fe83154f9292bb5ce4f4afdcf8">在该角色的回合开始时，将对其执行一次掠夺者反应动作。</content>
+  <content contentuid="46fefe93baf64f74b3512244f39e5613">造成360点毒素伤害。</content>
+  <content contentuid="4b2a2a75efc443eb97e4cbf3782d942e">牛角</content>
+  <content contentuid="4b50cdeb6b8c46e78c3bb2b635b54372">角色造成的伤害提高。</content>
+  <content contentuid="4e9575433bb5419b8378e522aa66f9fc">角色每移动0.5m就会受到伤害，且每次流血时都会产生油面。</content>
+  <content contentuid="5546fa59067a4201b7a002a413ef267d">霜灼</content>
+  <content contentuid="56b8b899c8c94be5ada6081c161d685e">强化</content>
+  <content contentuid="58539d83f5524182a61d7484fee6bd03">山岳</content>
+  <content contentuid="5a4b684d41644dbd8b5eea69f9b719db">被祝福</content>
+  <content contentuid="5be6957efc1e425baf1ac28ec03eeade">目标受到的层级状态降低抗性的效果更强。&lt;br&gt;&lt;font color="6CCBFF" size="18"&gt;可用「冰霜覆骨」清除。&lt;br&gt; &lt;/font&gt;</content>
+  <content contentuid="5d271e837e5e487ea3e1f06a64de85c1">酸性毒素</content>
+  <content contentuid="5ec4b3c318ec4eefb2b96dc8ec7efe43">免疫强制交换</content>
+  <content contentuid="606209c46cdb434e903af4f7b803f3ba">:&lt;font size="17"&gt; 未注入的抚慰寒波在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="65d62fe4c9bf4c26bd157ebc0bce33f5">你的下一个伤害技能会消耗此状态，在施放时获得+50%伤害（每级单手额外+4%）。</content>
+  <content contentuid="6c6181c69af543b4826663dd641e008b">一层冰将角色原地冻结，为其抵挡所有伤害。</content>
+  <content contentuid="6cb6919f317f4dcba26cacc057ca670d">可施放「强化脱逃专家」。</content>
+  <content contentuid="6dc7036b89af4d00b4d0f7ee780fdb14">我要熄灭你那耀眼的光芒！</content>
+  <content contentuid="6f44caebc97a4e2fa9970ce02a0ca3a0">狂乱之歌</content>
+  <content contentuid="70954f23832b4153b811750911c33775">暂时无法进一步移除状态。</content>
+  <content contentuid="7154a343557a471fbe0a8c0bcd1b9a7a">狂暴</content>
+  <content contentuid="71f37118693f4708b84abaaae2430088">揭开面纱</content>
+  <content contentuid="72d858bbee214c63a4ad046912db1882">:&lt;font size="17"&gt; 未注入的金属修复在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="7304b51dd8ce45689cf53a584a3653e9">&lt;font color="ebc808" size="25"&gt;活化护甲·秘源注能&lt;/font&gt;</content>
+  <content contentuid="7945b2ff8bd44a9780b3719d963696d4">强化</content>
+  <content contentuid="7be04d54b5764623b947837b7e0ba4f9">&lt;font color="ebc808" size="25"&gt;进化·秘源注能&lt;/font&gt;</content>
+  <content contentuid="7e404e4b5a204923ad848f5c7d1e4901">在该角色的回合之外对其施加带电时，会以状态施加者的属性对13m内最近的敌人触发「闪电术」，随后该状态降为「导体I」。</content>
+  <content contentuid="826ad2ca28f44e6bb5df19df1824cc3d">:&lt;font size="17"&gt; 未注入的偏斜屏障在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="82a775bd8cf54d74b3dfa5d722afad66">冻伤</content>
+  <content contentuid="8446fb0f89074507960c0b9cdaa473d1">&lt;font color="ebc808" size="20"&gt;改善敌人&lt;/font&gt;</content>
+  <content contentuid="86ebbf07584f431b85c4ab7cfcbc1fc9">瘟疫护盾</content>
+  <content contentuid="8729d4e223594d818eb21da7be5d6705">角色的属性提高。</content>
+  <content contentuid="893548a7b4f7462fba0dba224dc401a7">山岳</content>
+  <content contentuid="8b4c4fbbb61540f9a37c8e41ca167f75">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 敌人从游戏开始时就拥有秘源再生。&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 敌人从第1回合起获得秘源点数。&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 敌人能提前使用秘源注能：2级解锁1级注能，4级解锁2级注能，6级解锁3级注能。&lt;/p&gt;</content>
+  <content contentuid="8be92993844b4a198201fa4933b324a5">乘胜追击</content>
+  <content contentuid="90b79794dafa48e587a0ecb786d12628">超导</content>
+  <content contentuid="9128d003cf454af8b5acd91b582638a3">欢乐堡海滩晒伤</content>
   <content contentuid="ResStr_1cefbb65">惩罚者</content>
   <content contentuid="ResStr_30a681eb">潮汐防御者</content>
   <content contentuid="ResStr_3e3731c">迷你发条炸弹</content>
@@ -22,7 +79,54 @@
   <content contentuid="ResStr_f4d7bf3e">疼痛</content>
   <content contentuid="ResStr_f66dd365">塑骨摧毁者</content>
   <content contentuid="ResStr_f9819375">炽热防御者</content>
+  <content contentuid="a07f7fc51c9743af8f451b46949322fd">角色的属性降低。</content>
+  <content contentuid="a16e3216e0c44745b6ceb0958bdb245b">&lt;font color="ebc808" size="30"&gt;改善敌人&lt;/font&gt;</content>
+  <content contentuid="a1aae60ff5174b30b28a27ea04cd41ec">欢乐堡海滩晒伤</content>
+  <content contentuid="a27d698b277848aab51e283e53f67e72">嘲讽使你的全抗性提高10%，移动速度降低20%，最多叠加5次。状态即将到期时重置。</content>
+  <content contentuid="a3a1b1c5882542a4823a88129bfbe74a">修复中</content>
+  <content contentuid="a3f521f7b2284e5b8b284351337fdde9">:&lt;font size="17"&gt; 未注入的破坏在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="a5717b9db4254d75892acfc57fef98c9">&lt;font color="ebc808" size="25"&gt;金蝉脱壳·秘源注能&lt;/font&gt;</content>
+  <content contentuid="a67241b1d4be4490b2acfd7de3689187">&lt;font color="ebc808" size="25"&gt;发条炸弹·秘源注能&lt;/font&gt;</content>
+  <content contentuid="ab3669f6e8334d79bb54768f423dd371">&lt;font color="ebc808" size="25"&gt;偏斜屏障·秘源注能&lt;/font&gt;</content>
+  <content contentuid="ae86c0413331408e9e7b1712501acaf7">每回合恢复护甲。</content>
+  <content contentuid="b1517b1dbbc94bd1af3838320f8adac7">施加易碎时造成[1]。</content>
+  <content contentuid="b2aad0ae67ac4fd894dd6b08a0267cf2">&lt;font color="c80000"&gt;缄默免疫&lt;/font&gt;</content>
+  <content contentuid="b2bf7643810f40e596bc84abea2856e8">幻景</content>
+  <content contentuid="b6d23a7ef67e4d81afc81899f0b442ad">:&lt;font size="17"&gt; 未注入的降雨在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="b70a2bdede284903ba58c6b28085b7af">山岳</content>
+  <content contentuid="b96f3413638147cc9eb97f5217cb1e2d">导体I</content>
+  <content contentuid="bbad3931e53b4798bc7ca3f97be6f763">受到毒素伤害时，额外恢复相当于该伤害65%的护甲。</content>
+  <content contentuid="c148a75dc8e9460ea851faedd3f40d7a">造成56点毒素伤害。</content>
+  <content contentuid="c5e29a9546c54106b575d0744ede79a5">山岳</content>
   <content contentuid="c738bd808d8541fca41444cfe245566d">强化塑骨跳跃者</content>
+  <content contentuid="c857266086934370ab097f53cb336c56">角色将要流血时会生成冰面。</content>
+  <content contentuid="c9880d2adf214ab48ebdd14164518dc3">&lt;font color="ebc808" size="25"&gt;破坏·秘源注能&lt;/font&gt;</content>
+  <content contentuid="cd7bf529a7d644c0a852df2cb6693a43">&lt;font color="ebc808" size="25"&gt;降雨·秘源注能&lt;/font&gt;</content>
+  <content contentuid="ce56e04e52da4dfbaf9c63f33814ff7c">冰体守护·秘源注能3</content>
+  <content contentuid="cf32ffc631ca4933a4e05846282b8670">:&lt;font size="17"&gt; 未注入的进化在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="d20896fc73014553bfb1ff41273e8da0">造成208点毒素伤害。</content>
+  <content contentuid="d298e49e66f94f82a550922f3d3b8829">角色闪避下一次魔法法术（2秒窗口），随后该状态被移除。移除时，幻景将恢复相当于生命值和护甲上限40%的已损失数值，并重置闪避疲劳。</content>
+  <content contentuid="d63024fa0e7b4efe9b20fa88b1f645b4">秘源再生额外提供一点秘源。</content>
+  <content contentuid="d8254b87702f40f9ae19cc7e3474fc6d">特里佩尔存活时，每轮开始都会获得永久增益，并从地牢中召来援军。&lt;br&gt;&lt;br&gt;第2轮：秘源注能1级的「祝福」，以及一名净源导师剑士。&lt;br&gt;第3轮：「呼吸泡泡」，以及一名净源导师游侠。&lt;br&gt;第4轮：「命悬一线」和「死亡本能」，以及一名净源导师刺客。&lt;br&gt;&lt;br&gt;净源导师刺客是首领，战利品比特里佩尔更丰厚。</content>
+  <content contentuid="da16a565e1d34a7da21a7c857bd33f8c">:&lt;font size="17"&gt; 未注入的金蝉脱壳在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="dfe39c8669dd48eb9c715efbc8183bcc">锁定</content>
+  <content contentuid="e20e692790b74575852ee1b24baf6de0">欢乐堡海滩晒伤</content>
+  <content contentuid="e3c78a72e38a476ba9faeb1ec35d50e0">每回合恢复15%已损失的生命值和护甲。</content>
+  <content contentuid="e6e12e79e71c4e0296fd0cb1482cb200">施放刺杀学派技能时，额外向首个命中的目标投出匕首，施加流血2回合，并连锁命中5m半径内的另一名敌人。该效果消耗你1点行动点。&lt;br&gt;投出3把匕首后，「刺客本能」结束，你进入潜行并隐身至回合结束。</content>
+  <content contentuid="e99bc8ae0101454d90d8a846e7ac4b46">角色对破坏状态以及其榴弹和箭弹爆炸免疫，但目眩仍然可以施加。</content>
+  <content contentuid="ea81700cd8db40c7bfb0311cab0b84d1">&lt;font color="ebc808" size="25"&gt;枯萎术·秘源注能&lt;/font&gt;</content>
+  <content contentuid="eacfa36d2fa24b029fa946127d3eb8ec">:&lt;font size="17"&gt; 未注入的活化护甲在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="f05e0c50f622420d99aa15618caffd77">允许你冲向并刺穿敌人。</content>
+  <content contentuid="f34fe0601ddd4d5daba5550b422be1d4">在你的回合内持用近战武器时：&lt;br&gt;- 施放战场学派技能时，暴击率+50%。&lt;br&gt;- 施放战场学派技能时，暴击伤害乘算提高30%。&lt;br&gt;- 施放战场学派技能时，无法触发生命偷取。&lt;br&gt;- 每次施放战场学派技能的首次暴击，会扣除你生命值上限20%（每级额外+1%）的生命值。&lt;br&gt;- 普通攻击恢复生命值上限25%的生命值。</content>
+  <content contentuid="f43854304ad64da0b1bab1ff84a6faf8">每轮一次，当该角色获得带电状态时，消耗此状态并对13m内的所有敌人触发「超导」效果。此外，在该角色回合结束时，对13m内的所有带电敌人触发「超导」效果。</content>
+  <content contentuid="f49c0eecf539491287a5ca68dd45599d">&lt;font color="ebc808" size="25"&gt;挑衅·秘源注能&lt;/font&gt;</content>
+  <content contentuid="f517f0dc3068473f9ba99f90c3ba89a6">&lt;font color="ebc808" size="25"&gt;金属修复·秘源注能&lt;/font&gt;</content>
+  <content contentuid="f525dcbf9b5a420caabe811ac467a25d">造成504点毒素伤害。</content>
+  <content contentuid="f83c77757d7f4fada9a930b64e5ce60e">强化脱逃专家</content>
+  <content contentuid="fa818398b455474f8b76b3075adf915d">造成120点毒素伤害。</content>
+  <content contentuid="faafe5c5bda14ef39b6afe1a217b361c">:&lt;font size="17"&gt; 未注入的枯萎术在秘源注能1中释放&lt;/font&gt;</content>
+  <content contentuid="fc4604b25aee450aa1550bf2db45845b">强化脱逃专家</content>
+  <content contentuid="ff8ab48c1b424771abe3379dbc6b2799">转化为油</content>
   <content contentuid="h001414d0g4f3bg5e1dga374g60c686637c3f">欢乐堡海滩晒伤</content>
   <content contentuid="h004137dbgfa89g4725gaa31g6a591f83f0b7">对3m内的所有角色造成相当于自身所受物理护甲伤害60%的伤害。</content>
   <content contentuid="h005cca36g225fg5106gbb63g04dfa54d3a15">*念头如潮水般涌入脑海，搅起翻腾的漩涡。你深吸一口气，一切随即平息。这些念头已经成为你自己的，仿佛从来如此。*</content>
@@ -374,7 +478,7 @@
   <content contentuid="h4ca5fbf0gccc8g4c24gbec8gbafbf429cd92">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每回合限一次，当手持双手近战武器或副手空置时，恢复 50% 刚受到的伤害（2秒窗口期）。&lt;/font&gt;</content>
   <content contentuid="h4cf4a19bge0ffg5d9egb159g521436ecf579">&lt;font size='19'&gt;为你自己与[2]范围内的盟友施加金属修复。金属修复会在施加瞬间及受影响角色的回合开始时恢复[1]。&lt;br&gt;清除钙化、带电、酸蚀与流血。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;施放时立即恢复25%（每点地卜学派额外+2.5%）物理护甲。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5地卜学派）：&lt;/font&gt;每回合恢复15%已损失物理护甲（每点地卜学派额外+3%）。影响半径扩大至10m。每回合额外移除1层重创。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9地卜学派）：&lt;/font&gt;持续时间+1回合。施放时恢复25%（每点地卜学派额外+2.5%）物理护甲。恢复2 AP与1SP。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h4ea7263fgcedeg40d6gbd68g71a77fc8a759">&lt;font size='19'&gt;解除自身的痛苦枷锁以及所有T3状态，并清除所有重创和蹂躏层数。&lt;/font&gt;</content>
-  <content contentuid="h4eae5390g3bd8g572ag958cgc4fd2bc9550e">每轮一次，当该角色获得带电状态时，会消耗该状态，对13m内的所有敌人模拟超导效应。此外，在该角色回合结束时，会对13m内的所有带电敌人模拟超导效应。</content>
+  <content contentuid="h4eae5390g3bd8g572ag958cgc4fd2bc9550e">每轮一次，当该角色获得带电状态时，消耗此状态并对13m内的所有敌人触发「超导」效果。此外，在该角色回合结束时，对13m内的所有带电敌人触发「超导」效果。</content>
   <content contentuid="h4ebc4676gbef8g5f0cg8268g009b10c2e5c9">刺客本能</content>
   <content contentuid="h4f0e2e83g363ag4483g8785gdc9b37ecdd36">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 施展大气、地卜、水占、死灵、烈火、召唤或变形学派的技能时，可触发敏捷的AP恢复效果。&lt;/p&gt;</content>
   <content contentuid="h4f1be44eg6327g4e22gbb89gd694093a29c4">影子王子</content>
@@ -398,7 +502,7 @@
   <content contentuid="h51c316fcgb31dg5420gbfdag7c1d46a45088">造成360点毒素伤害。</content>
   <content contentuid="h51c8a386g18cdg428bg814ag13cd045a5c50">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;掠夺者&lt;/font&gt; 反应动作的暴击率+20%，每轮可恢复一次2点行动点数。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;生命虚空&lt;/font&gt; 会施加 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;枯萎&lt;/font&gt; ，持续1回合。 &lt;font color="ebc808" size="20" face="Averia Serif"&gt;生命虚空&lt;/font&gt; 的半径增加1m。 &lt;/p&gt;</content>
   <content contentuid="h51fd9251ge95ag594cgb307g8a0ae5ca7da0">*啜饮药剂，摒除杂念，让新的知识畅流心间（解锁所有技能）。*</content>
-  <content contentuid="h526b7379ge180g5cafg852bg30c995d15f3e">我会灭你的光！</content>
+  <content contentuid="h526b7379ge180g5cafg852bg30c995d15f3e">我要熄灭你那耀眼的光芒！</content>
   <content contentuid="h5274181fgdd5cg5413g9900g1e46a7996abf">&lt;font color="ebc808" size="25"&gt;破坏·秘源注能&lt;/font&gt;</content>
   <content contentuid="h52877dc0g027fg439agb99eg516cac9c5a23">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;可从以下效果中选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;+魔法护甲：极佳（随等级成长）。&lt;br&gt;&lt;font color='cb9780'&gt;  »&lt;/font&gt; 重创和蹂躏阈值提高+1.3%。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;+物理护甲：极佳（随等级成长）。&lt;br&gt;&lt;font color='cb9780'&gt;  »&lt;/font&gt; 重创和蹂躏阈值提高+1.3%。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+9%最大生命值。&lt;br&gt;&lt;font color='cb9780'&gt;  »&lt;/font&gt; 重创和蹂躏阈值提高+1.3%。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;威仪&lt;/font&gt;使每点领袖光环提供+2%闪避率。&lt;/p&gt;</content>
   <content contentuid="h528d5bb5gc90ag558cga6cdg999f9215721d">每次施法限触发一次，对敌人施加烧焦时，造成相当于其引爆伤害50%的火焰伤害。你施加的烧焦也会在目标回合开始时造成伤害。自身处于烧焦时，每轮的下一次普通攻击或武器技能会解除自身烧焦，在命中处对3m半径内的敌人造成50%火焰伤害（每级+5%，最高150%，普通攻击和武器技能各自计算触发冷却）。火焰地表（熔岩除外）不再对你造成伤害。若敌人的火焰抗性至少为100%，则改为造成物理伤害。</content>
@@ -412,7 +516,7 @@
   <content contentuid="h53cd30afg525fg4f95g9651g7701c01e85fc">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; &lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt;光环提供+2.5%重创与蹂躏阈值以及+10%元素抗性。&lt;/p&gt;</content>
   <content contentuid="h53f1f4d5gf664g4cb3gac8dgb4fbd2651d51">- 你的钙化状态在施加时也会造成伤害。&lt;br&gt;- 中毒、流血、酸蚀、窒息和腐蚀造成的基础伤害增加50%。&lt;br&gt;- 酸性毒素持续时间延长1回合（不影响注能）。&lt;br&gt;&lt;br&gt;若非亡灵：&lt;br&gt;- 中毒状态对你造成的伤害将转化为生命值和护甲恢复。&lt;br&gt;- 你的治疗状态也会对你施加中毒，持续2回合（前提是你身上尚无此状态）。&lt;br&gt;- 毒素地表不再对你造成伤害。</content>
   <content contentuid="h54106850g1bc3g5d0ega32fgf1ec3a66a9e1">&lt;font size='19'&gt;迅速钙化目标角色，造成[1]。&lt;br&gt;&lt;br&gt;&lt;font color='c80030'&gt;减速III&lt;/font&gt;消耗7蹂躏:&lt;br&gt;目标的移动速度和AP恢复降低。&lt;/font&gt;&lt;font color='858580' size='18' face='Averia Serif'&gt;&lt;br&gt;&lt;br&gt;层级状态最高可施加至3级，并降低抗性。详情见日志。&lt;/font&gt;</content>
-  <content contentuid="h5453c1f0g5a05g5f8ega4dcg17c85cf3b45a">冰体守护 SI3</content>
+  <content contentuid="h5453c1f0g5a05g5f8ega4dcg17c85cf3b45a">冰体守护·秘源注能3</content>
   <content contentuid="h545492adg21acg41cbg9b98g3588d38ffa9d">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 习得「召唤塑骨跳跃者」：消耗2点行动点；召唤一只自主行动的小型骸骨构造体为你作战3回合，它死亡时会爆炸，对3m半径内的敌人造成穿刺伤害。骸骨跳跃者的伤害与图腾类似，但它们是近战单位、可以移动且能背刺。骸骨跳跃者不占用召唤上限。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 当你的一只骸骨跳跃者死亡时，对3m内距离它最近的敌人发动&lt;font color="ebc808" size="20" face="Averia Serif"&gt;掠夺者&lt;/font&gt;反应动作。&lt;/p&gt;</content>
   <content contentuid="h5463e0bcg2142g5c50gb98eg58b03abc3053">自身回合结束时，对距离任一尸体不超过8m的可见敌人中离你最近的一名发动「掠夺者」反应动作。</content>
   <content contentuid="h54666b70g5b2bg4407ga26dg4967bae55a19">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 每轮对每个目标限一次，当你对其造成伤害时，施加两层重创和蹂躏。&lt;br&gt;智慧+10。&lt;/p&gt;</content>
@@ -511,7 +615,7 @@
   <content contentuid="h645dfddeg19d0g5260gb628g54f6f9440324">&lt;font size='19'&gt;迅速向自身[2]半径内每名敌人各掷出一把匕首，造成[1]，并连锁命中8m半径内的另一名敌人。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1: &lt;/font&gt;施放时命中率+5%（每点刺杀学派额外+1%），伤害+25%（每点刺杀学派额外+4%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要刺杀学派 5级）： &lt;/font&gt;在8m范围内重复基础效果。施放时伤害+40%（每点刺杀学派额外+8%）。施放前尝试潜行。&lt;br&gt;&lt;font color='46b195'&gt;3（需要刺杀学派 9级）： &lt;/font&gt;获得「强化刀扇」，可施放3回合。该技能造成1.5倍伤害，消耗3点行动点数，冷却1回合，并会连锁至8m半径内另一名敌人。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h647d2bfbgf988g5ee8gb960g5141faf9930a">恢复/中毒</content>
   <content contentuid="h648b695cgf1b3g4680g9afbg9c578291fb02">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 引爆敌人的易碎状态时，对其3m内的敌人施加最高II级减速，持续2回合，并造成相当于被引爆目标当前生命值7%的冰霜伤害。&lt;/font&gt;</content>
-  <content contentuid="h648e10d9gd1c5g5b66g90aagb0869e9310d2">在该角色的回合之外对其施加带电，会以状态施加者的属性对13m内最近的敌人模拟「闪电术」，随后移除该状态。</content>
+  <content contentuid="h648e10d9gd1c5g5b66g90aagb0869e9310d2">在该角色的回合之外对其施加带电时，会以状态施加者的属性对13m内最近的敌人触发「闪电术」，随后移除该状态。</content>
   <content contentuid="h6495c825g6ce4g5df2g883dgeb34ea545b4a">盟友死亡时</content>
   <content contentuid="h64c7a6beg27fcg553egb324gd6ddb79509c2">激活「缓滞」时，若已有至少3层「适应」，则为8m内每名可见的敌人各消耗1层「适应」，对其造成200%火焰伤害。同时施加烧焦2回合，并在敌人脚下生成火焰地表。</content>
   <content contentuid="h64d385b1ge3dag568fg89b6g8ac34abfc570">:&lt;font size="17"&gt; 未注入的活化护甲在秘源注能1中释放&lt;/font&gt;</content>
@@ -712,7 +816,7 @@
   <content contentuid="h8905f663g96dag406fga241gf29a2dde7b5e">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; &lt;font color="ebc808" size="20" face="Averia Serif"&gt;天界使&lt;/font&gt;反应会移除盟友身上的3层重创或蹂躏，以层数较高者为准。&lt;/p&gt;</content>
   <content contentuid="h8927d685g8ecfg5ccfga634gdecc2259086b">&lt;font size='19'&gt;对自身施加火舌环绕，在你的回合开始时惩戒敌人，且当他们进入或被移动至你[2]半径内时，施加烧焦2回合，并对目标及其1m内的敌人造成[1]伤害。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1: &lt;/font&gt;伤害+25%。对击中的目标施加1层蹂躏。持续时间+1回合。&lt;br&gt;&lt;font color='46b195'&gt;2（需要烈火学派 5级）： &lt;/font&gt;伤害+25%。伤害在5m内的敌人之间额外连锁1次。恢复1点秘源。&lt;br&gt;&lt;font color='46b195'&gt;3（需要烈火学派 9级）： &lt;/font&gt;伤害+25%。伤害额外连锁1次。持续时间+1回合。对击中的目标施加2层重创。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h89365358gcf66g5e05gbf2fg3419cfc7e697">&lt;font size='19'&gt;为武器涂抹恶意剧毒，为武器附加[3]（计算加成前），并使武器技能同时施加3回合中毒。此外，消耗你周围[2]半径内的毒素地表与云雾，根据消耗的地表与云雾面积获得最多[1]。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;持续时间+1回合。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5级地卜学派）：&lt;/font&gt;施放前在你周围制造8m毒云与毒面。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9级地卜学派）：&lt;/font&gt;持续时间+2回合。恢复2 AP与1点秘源。&lt;br&gt;&lt;/font&gt;</content>
-  <content contentuid="h894c8f62ga9b7g587cg95a5g62177859c6e4">在该角色的回合之外对其施加带电，会以状态施加者的属性对13m内最近的敌人模拟「闪电术」，随后该状态降为「导体I」。</content>
+  <content contentuid="h894c8f62ga9b7g587cg95a5g62177859c6e4">在该角色的回合之外对其施加带电时，会以状态施加者的属性对13m内最近的敌人触发「闪电术」，随后该状态降为「导体I」。</content>
   <content contentuid="h896749d3g1969g5973gb7c3g093ca6f96b0e">&lt;font size='19'&gt;对目标角色施加「恢复」，立即治疗[1]，并在之后的每回合持续治疗。清除酸蚀、中毒、流血、窒息和烧焦。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;提供15%已损失生命值再生（每级水占学派额外+1.5%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5级水占学派）：&lt;/font&gt;同时作用于13m内所有不会因治疗受伤的友方。每级水占学派提供+2%已损失生命值再生。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9级水占学派）：&lt;/font&gt;每回合移除1层重创与蹂躏。恢复1点秘源。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h89d36415g3e12g52d9g8eadgda654d267ee4">造成[1]点伤害，并对目标[2]半径内的角色施加最高II级制伏。</content>
   <content contentuid="h8a456909g2562g4f00g8a4cg2aa8d086495f">死灵学派技能。高智慧可提升该技能的效果。阅读本书以学习。</content>
@@ -735,7 +839,7 @@
   <content contentuid="h8d695d73g9c31g58e6g81f2ge9205c89d8b2">幻景</content>
   <content contentuid="h8d7d6269g24e4g5ccag8065g52fa8957e17b">&lt;font size='19'&gt;小心瞄准并从阴影中打击目标角色，造成[1]。在潜行状态下使用时，此攻击造成[2]%的常规伤害。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;若非首领目标剩余的生命值低于此法术造成的伤害，目标直接死亡。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5级神射学派）：&lt;/font&gt;若从潜行中施放，额外造成200%的穿刺武器伤害。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9级神射学派）：&lt;/font&gt;施加「瓦解：穿刺」25%（每点神射学派额外+2.5%），持续1回合。若从潜行中施放，施法时伤害+50%（每点神射学派额外+5%）并恢复1点秘源。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h8d91d249ga808g48dbg9621g04252fa89edd">净源导师骑士</content>
-  <content contentuid="h8dc782dag4879g55ebg8299g6db9d0bbd1bb">&lt;font color="c80000"&gt;破坏免疫力&lt;/font&gt;</content>
+  <content contentuid="h8dc782dag4879g55ebg8299g6db9d0bbd1bb">&lt;font color="c80000"&gt;破坏免疫&lt;/font&gt;</content>
   <content contentuid="h8dc7d07dg5133g5e17gb42cg306ad588f7e6">&lt;font size='19'&gt;震裂大地，对[3]度、长[2]锥形范围内的敌人造成[1]，并清除非诅咒地表和云雾。&lt;br&gt;&lt;br&gt;&lt;font color='b823cb'&gt;脆弱III&lt;/font&gt;消耗7层重创：&lt;br&gt;目标更容易受到重创或蹂躏，并会因治疗而受到伤害。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;施放时命中率+5%（每级战场学派额外+1%），伤害+25%（每级战场学派额外+4%）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5级战场学派）：&lt;/font&gt;施放时伤害+40%（每级战场学派额外+8%）。恢复2 AP。&lt;br&gt;&lt;font color='46b195'&gt;3（需要9级战场学派）：&lt;/font&gt;对10m内所有可见敌人施放。&lt;br&gt;&lt;font color='858580' size='18' face='Averia Serif'&gt;&lt;br&gt;层级状态最高可施加至3级并降低抗性；详情见日志。&lt;/font&gt;&lt;/font&gt;</content>
   <content contentuid="h8ddc8dd4ge8feg4420ga6dag0d87ce8ec743">拥有[1]时，8m内生命值未满的友方重创或蹂躏达到7层即触发「仁慈」。每轮对每位友方限触发一次。此外，敌人无法对你发动借机攻击。&lt;br&gt;&lt;font color="a8a8a8" face="Averia Serif"&gt;「仁慈」可通过飞升增强。&lt;/font&gt;</content>
   <content contentuid="h8de0896cga247g4cabg8f03g71ef5552209a">考古学家</content>
@@ -803,7 +907,7 @@
   <content contentuid="h9d9e0fc1g58f1g4f9bg8fb1g07039d2d6e68">你的心魔保护你免于逃跑。</content>
   <content contentuid="h9db57e4bgaf4bg4410ga62fg13cdfeb2bed6">净源导师塞里</content>
   <content contentuid="h9ddaa69dgc37fg4e55ga456g55c1400c9c7f">影子炼金术士</content>
-  <content contentuid="h9df5aee3g72bag599egb5eeg4a3b74b321a5">人物属性增加。</content>
+  <content contentuid="h9df5aee3g72bag599egb5eeg4a3b74b321a5">角色的属性提高。</content>
   <content contentuid="h9e3fa11cgf43dg5313g9b0bg9c508f66a029">追忆祖先</content>
   <content contentuid="h9e4960e9g2731g55a4gafacgb24188bb2734">造成120点毒素伤害。</content>
   <content contentuid="h9e5c485eg5430g5b15g8467g84de27fec810">韧性</content>
@@ -975,7 +1079,7 @@
   <content contentuid="hbef65676g81c7g5c3cg97efgf1d1450312a2">山岳</content>
   <content contentuid="hbf0a66fagf134g5793gb592g003f3dd0d820">&lt;font size='19'&gt;对自身施加狂暴，持续3回合。在你的回合内持用近战武器时：&lt;br&gt;- 施放战场学派技能时，暴击率+50%。&lt;br&gt;- 施放战场学派技能时，暴击伤害乘算提高30%。&lt;br&gt;- 施放战场学派技能时，无法触发生命偷取。&lt;br&gt;- 每次施放战场学派技能的首次暴击，会扣除你生命值上限20%（每级额外+1%）的生命值。&lt;br&gt;- 普通攻击恢复生命值上限25%的生命值。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;免疫失调。施放战场学派技能时，对命中的敌人施加最高II级制伏。&lt;br&gt;&lt;font color='46b195'&gt;2（需要5级战场学派）：&lt;/font&gt;免疫制伏与减速。施放战场学派技能时，对命中的敌人施加最高III级制伏与流血，持续2回合。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="hbf0b3d89g3950g5bb4gab1ag3d5a932f6ec7">角色造成的伤害提高。</content>
-  <content contentuid="hbf7550fcg3201g5b18ga856g11fcddf19836">&lt;font color="c80000"&gt;缄默免疫力&lt;/font&gt;</content>
+  <content contentuid="hbf7550fcg3201g5b18ga856g11fcddf19836">&lt;font color="c80000"&gt;缄默免疫&lt;/font&gt;</content>
   <content contentuid="hbf95a997g97ebg59dfg8d06ge38c0880367a">*念头如潮水般涌入脑海，搅起翻腾的漩涡。你深吸一口气，一切随即平息。这些念头已经成为你自己的，仿佛从来如此。*</content>
   <content contentuid="hbfc24fb7gb27cg5554ga76cg6f0955a0eb7a">当你激活缓滞时，若被缓滞的伤害超过你最大生命值的40%，则消耗所有适应层数，每消耗一层使被缓滞的伤害降低10%。你无法再从盟友处获得适应层数。</content>
   <content contentuid="hc053c1cfgae9cg4610g870ag8852e57b61f7">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击此节点即可分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 持用近战武器时，每轮有三次你的&lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt;反应动作改为仿效「战争践踏」的效果，而非发动普通攻击。若原本范围不足10m，此次反应动作中&lt;font color="ebc808" size="20" face="Averia Serif"&gt;百夫长&lt;/font&gt;的范围变为10m。若已激活「竞技场」的旋风斩强化效果，范围调整为5m至10m之间。&lt;/p&gt;</content>
