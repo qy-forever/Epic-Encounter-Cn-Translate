@@ -56,7 +56,23 @@ local function registerKeyedL10N()
     return registered
 end
 
+local function applyUIHandles()
+    if not epipStrings.ui_handles or not (Ext and Ext.L10N) then return end
+    for handle, fallbackText in pairs(epipStrings.ui_handles) do
+        local text = getTranslated(handle, "")
+        if text ~= "" then
+            if Ext.L10N.CreateTranslatedStringHandle then
+                pcall(Ext.L10N.CreateTranslatedStringHandle, handle, text)
+            end
+            if Ext.L10N.CreateTranslatedString then
+                pcall(Ext.L10N.CreateTranslatedString, handle, text)
+            end
+        end
+    end
+end
+
 local function syncStatuses()
+    applyUIHandles()
     if not registerKeyedL10N() or not strings.statuses then return end
     local getStat = (Ext.Stats and Ext.Stats.Get) or Ext.GetStat
     local syncStat = Ext.Stats and Ext.Stats.Sync

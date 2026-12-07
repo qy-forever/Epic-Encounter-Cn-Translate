@@ -77,7 +77,23 @@ local function registerKeyedL10N()
     return registered
 end
 
+local function applyUIHandles()
+    if not epipStrings.ui_handles or not (Ext and Ext.L10N) then return end
+    for handle, fallbackText in pairs(epipStrings.ui_handles) do
+        local text = getTranslated(handle, "")
+        if text ~= "" then
+            if Ext.L10N.CreateTranslatedStringHandle then
+                pcall(Ext.L10N.CreateTranslatedStringHandle, handle, text)
+            end
+            if Ext.L10N.CreateTranslatedString then
+                pcall(Ext.L10N.CreateTranslatedString, handle, text)
+            end
+        end
+    end
+end
+
 local function syncStatuses()
+    applyUIHandles()
     if not registerKeyedL10N() or not strings.statuses then return end
     local getStat = (Ext.Stats and Ext.Stats.Get) or Ext.GetStat
     local syncStat = Ext.Stats and Ext.Stats.Sync
@@ -236,7 +252,23 @@ local function registerKeyedL10N()
     return registered
 end
 
+local function applyUIHandles()
+    if not epipStrings.ui_handles or not (Ext and Ext.L10N) then return end
+    for handle, fallbackText in pairs(epipStrings.ui_handles) do
+        local text = getTranslated(handle, "")
+        if text ~= "" then
+            if Ext.L10N.CreateTranslatedStringHandle then
+                pcall(Ext.L10N.CreateTranslatedStringHandle, handle, text)
+            end
+            if Ext.L10N.CreateTranslatedString then
+                pcall(Ext.L10N.CreateTranslatedString, handle, text)
+            end
+        end
+    end
+end
+
 local function syncStatuses()
+    applyUIHandles()
     if not registerKeyedL10N() or not strings.statuses then return end
     local getStat = (Ext.Stats and Ext.Stats.Get) or Ext.GetStat
     local syncStat = Ext.Stats and Ext.Stats.Sync
@@ -363,7 +395,7 @@ def main():
     xml_root = XML.parse(EE_XML_PATH).getroot()
     localized = {c.attrib["contentuid"]: (c.text or "") for c in xml_root.findall("content")}
 
-    # 2. Add/update 53 non-empty Epip Core LSB entries into chinese.xml
+    # 2. Add/update 53 non-empty Epip Core LSB entries and 54 Core AMER_UI_* hover tooltip handles into chinese.xml
     epip_lsb_keys = {}
     for entry in epip_core["lsb"]:
         key, text = entry["key"], entry["zh"]
@@ -372,6 +404,11 @@ def main():
         handle = "h" + str(uuid5(ADDON_ID, f"epip_lsb/{key}")).replace("-", "g")
         localized[handle] = text
         epip_lsb_keys[key] = [handle, ""]
+
+    core_ui_handles = epip_core.get("core_ui_handles", {})
+    for handle, text in core_ui_handles.items():
+        if text:
+            localized[handle] = text
 
     new_xml = XML.Element("contentList")
     for handle, text in sorted(localized.items()):
@@ -416,6 +453,7 @@ def main():
         "epip_json": dict(sorted(epip_core["epip_json"].items())),
         "epip_string_keys": dict(sorted(epip_core["epip_string_keys"].items())),
         "core_osi_ui": dict(sorted(epip_core["core_osi_ui"].items())),
+        "ui_handles": dict(sorted(core_ui_handles.items())),
     }
     EE_EPIP_LUA.write_bytes(("return " + lua_literal(epip_lua_data) + "\n").encode("utf-8"))
 
@@ -428,7 +466,8 @@ def main():
         f"keys={len(merged_keys)} (+{len(epip_lsb_keys)} epip_lsb), "
         f"statuses={len(existing_statuses)}, "
         f"epip_json={len(epip_lua_data['epip_json'])}, "
-        f"core_osi_ui={len(epip_lua_data['core_osi_ui'])}"
+        f"core_osi_ui={len(epip_lua_data['core_osi_ui'])}, "
+        f"ui_handles={len(epip_lua_data['ui_handles'])}"
     )
 
 
