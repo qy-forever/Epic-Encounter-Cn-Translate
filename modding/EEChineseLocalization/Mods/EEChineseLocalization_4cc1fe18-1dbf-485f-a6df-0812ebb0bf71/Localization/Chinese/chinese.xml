@@ -203,6 +203,7 @@
   <content contentuid="h02030ac5g9ac7g4945g9dd6g1654c1d8994d">染色武器</content>
   <content contentuid="h0208b546ga379g444cgb69eg1d916a0af9c1">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; &lt;font color="ebc808" size="20" face="Averia Serif"&gt;掠夺者&lt;/font&gt;施加2回合减速II。&lt;/p&gt;</content>
   <content contentuid="h0209a4aegbeb7g4730g898egf78d6204247b">你调查了周围的环境，发现你是可以逃跑的，但是逃跑可能会失败。</content>
+  <content contentuid="h021194degf8ccg5802g85cfgfe62636a9227">查看秘源点数</content>
   <content contentuid="h0211b5d2g73e6g4238gb41cg483a3b69f80e">适应x9</content>
   <content contentuid="h021904dag2c39g4960g8ea9ga71929f19254">&lt;font size="19"&gt;操纵一只由各种骨头随意结合在一起的手。这个生物都会对它看到的敌人施展近战攻击，同时尝试背刺。&lt;br&gt;死亡时，塑骨跳跃者会爆炸，对[1]范围内的敌人造成伤害。&lt;br&gt;&lt;br&gt;&lt;font color="858580" size="18" face="Averia Serif"&gt;这个召唤物不计入你的召唤物数量。&lt;/font&gt;&lt;/font&gt; </content>
   <content contentuid="h021e0149g91feg46d6g8838g355f95bed497">染色装备</content>
@@ -327,6 +328,7 @@
   <content contentuid="h05420816gf53dg4f14ga6d7g516b7535ea45">当激活纯净时，延长秘源再生1回合。</content>
   <content contentuid="h0548d422g083dg4825g870ag9d60d7a0db5e">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1召唤学派。&lt;/p&gt;</content>
   <content contentuid="h05497d86gd45ag4858g81f0gf9a1844a236e">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;地表和云雾不再影响你的召唤物。&lt;/p&gt;</content>
+  <content contentuid="h0567933cg3d4fg5b1cga118ge6500d0e19c9">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「生命虚空」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="h0568ebaeg3ed8g467cgbfcbg2ca991ef695e">+1.5%最大火焰抗性</content>
   <content contentuid="h0570eedfg7d62g4ba1g8677gcbf7888ff837">数据调整</content>
   <content contentuid="h05775033g2a40g45c0g9495g76b1ffe70ea9">这个装备的词条太多了。</content>
@@ -345,6 +347,7 @@
   <content contentuid="h05b7528cg1ef4g4fa7g9a5fgb892b9ae15a3">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 解锁基础激活：&lt;font color="ebc808" size="20" face="Averia Serif"&gt;不屈&lt;/font&gt;。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; &lt;font color="ebc808" size="20" face="Averia Serif"&gt;不屈&lt;/font&gt;赋予适量的护甲(基于等级)。&lt;/p&gt;</content>
   <content contentuid="h05c216b1ged39g4f98g9c10g5152ff04e968">恶意以软弱为乐。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;点击节点查看其属性。&lt;/font&gt;</content>
   <content contentuid="h05c6d2d7g88feg4811g9c9agd8bd311750a6">击破：元素25</content>
+  <content contentuid="h05ce3dfbg9399g525dg9395g44e442a4d999">&lt;font color="ebc808" size="30"&gt;元素使几率&lt;/font&gt;</content>
   <content contentuid="h05d4822dg7d36g4e41g8bc8g2609856f1901">激活结界</content>
   <content contentuid="h05dcb7e9gfe62g429ag9238g994390d6ad77">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1每轮免费的掠夺者&lt;/p&gt;</content>
   <content contentuid="h05de29c3g9c7ag436bg9fc9g7cbe427e6758">染色护甲</content>
@@ -449,6 +452,7 @@
   <content contentuid="h0941af88g51a3g4c32g85e7g785365447645">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+4%生命偷取。&lt;/p&gt;</content>
   <content contentuid="h094dbd70g5a0cg4580g9b52gcdc6db06fc5f">染色装备</content>
   <content contentuid="h0952e1bbg74d2g4120g9111gefa7256f0a4d">愤怒：单手</content>
+  <content contentuid="h09657248g1c7eg5525g952eg08b27f6ef786">&lt;font color="ebc808" size="20"&gt;史诗敌人（已弃用）&lt;/font&gt;</content>
   <content contentuid="h09666e34gca17g4bfegaf68g4a6211b514ca">毒球</content>
   <content contentuid="h09675d69g0c95g4d47ga593g0f67aa72c51d">前置需求： 3 &lt;font color='e67f7f' size='20' face='Averia Serif'&gt;力&lt;/font&gt;， 2 &lt;font color='73b3f2' size='20' face='Averia Serif'&gt;惯&lt;/font&gt;， 8 &lt;font color='c1a757' size='20' face='Averia Serif'&gt;命&lt;/font&gt;。&lt;br&gt;</content>
   <content contentuid="h096f8788gb20bg41dcga4cfg1f5de945f268">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+9%损失的魔法护甲再生(最高50%)&lt;/p&gt;</content>
@@ -1135,6 +1139,7 @@
   <content contentuid="h1ed4f811g9385g46e2gb375g37d92763c1da">&lt;font size='19'&gt;引爆一具完好的尸体，对[2]半径范围内的角色造成[1]。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;施法时+25%来自能力提供的伤害（+4%每点死灵学派）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要死灵学派5）：&lt;/font&gt;&lt;font color='c80030'&gt;多支付1AP：&lt;/font&gt;对13m范围内所有未爆炸的尸体施放。&lt;br&gt;&lt;font color='46b195'&gt;3（需要死灵学派9）：&lt;/font&gt;恢复1SP。当一个非召唤物角色在你周围13m范围内死亡，你会引爆它（如尸爆），持续3个回合；这个爆炸会施加2回合脆弱III。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h1ee0a8c1g3fb3g41c4g8cbagfd94192f97e6">秘源汲取</content>
   <content contentuid="h1ee73df1g7ac4g4633gb67cg41d66c8e099e">&lt;font size='19'&gt;对目标角色释放[2]箭齐射，每一支箭造成[1]。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1: &lt;/font&gt;+1支箭，会在1m半径范围内爆炸。&lt;br&gt;&lt;font color='46b195'&gt;2（需要神射学派5）：&lt;/font&gt;+2支箭，会在1m半径范围内爆炸。&lt;br&gt;&lt;font color='46b195'&gt;3（需要神射学派9）：&lt;/font&gt;+2支箭，现在额外的箭会在2m半径范围内爆炸。&lt;br&gt; &lt;/font&gt;</content>
+  <content contentuid="h1eea0745g0b4ag57bdga25bged4823614790">&lt;font color="ebc808" size="30"&gt;天界使几率&lt;/font&gt;</content>
   <content contentuid="h1eede070g34f7g4aaeg845cg59878673262c">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 解锁基础激活：&lt;font color="ebc808" size="20" face="Averia Serif"&gt;繁荣&lt;/font&gt;。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 秘源注能1：当你施展风暴斩杀时，激活&lt;font color="ebc808" size="20" face="Averia Serif"&gt;繁荣&lt;/font&gt;，持续2回合，无视你的生命值百分比。&lt;/p&gt;</content>
   <content contentuid="h1f066dbeg19dbg40e8gbfd8gaabfc0780bcb">猩红饥渴光环</content>
   <content contentuid="h1f0dea2egd7fag43efgbc51g0efaa383cf7f">触电I</content>
@@ -1191,6 +1196,7 @@
   <content contentuid="h217d9fc8ge1fcg4b5eg854bgb0768e763815">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;如果你已经激活&lt;font color="ebc808" size="20" face="Averia Serif"&gt;匮乏&lt;/font&gt;，你的普通攻击会施加1回合的&lt;font color="ebc808" size="20" face="Averia Serif"&gt;枯萎&lt;/font&gt;。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;掠夺者&lt;/font&gt;获得(每点&lt;font color='e67f7f' size='20' face='Averia Serif'&gt;力&lt;/font&gt;+5%)额外伤害和(每点&lt;font color='e67f7f' size='20' face='Averia Serif'&gt;力&lt;/font&gt;+3%)生命偷取。&lt;/p&gt;</content>
   <content contentuid="h2184c7ddg3801g48e3g8ad4gcb4a6c03ae80">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 立即恢复5%（+0.75%每点记忆超出10的部分）所受到的伤害，最多恢复30%。当护甲消耗完时不会对护甲生效&lt;/font&gt;</content>
   <content contentuid="h21886b40g9cabg4784g9efcg56dbae83fc3d">可用的飞升点数</content>
+  <content contentuid="h218ac5f7g0796g5a6cgae35gd90e83ff0c7c">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得杂项威能的几率。&lt;/p&gt;</content>
   <content contentuid="h21a4a96cg2153g418dg81e4gc927a80b506e">消耗7层重创堆叠，施加物理的第3级层级状态，其无视护甲，减少元素抗性。&lt;br&gt;&lt;font color="a8a8a8"&gt;默认情况下，在目标遭受相当于他的7.5%总生命值的伤害时，物理伤害施加1层重创堆叠。不足的伤害将在百分比上累积，当伤害总数达到7.5%时，施加1层堆叠。&lt;/font&gt;</content>
   <content contentuid="h21a823fdg2cb5g43fcg99b2gbd672fcc28a5">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每一轮开始时，每个流血状态的敌人使你获得+3先攻&lt;br&gt;- 你施加的流血状态造成双倍伤害&lt;br&gt;- 在潜行时，获得+2移动和+2最大行动点数&lt;/font&gt;</content>
   <content contentuid="h21ad6976ga076g48c8ga9aagecf9b39f4ba1">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+1单手。&lt;/p&gt;</content>
@@ -1417,6 +1423,7 @@
   <content contentuid="h28a1dd9agafd0g4e29g9198g00405aa562ed">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1能力。&lt;/p&gt;</content>
   <content contentuid="h28a83902gc59dg45d7gadcfg22b003e3b213">&lt;font size="19"&gt;对目标位置周围[1]半径范围内的敌人施加嘲讽，增加他们对你施展攻击和法术的可能性。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color="46b195"&gt;秘源注能：&lt;/font&gt;&lt;font size="17"&gt;&lt;br&gt;&lt;font color="46b195"&gt;1: &lt;/font&gt;+1回合持续时间。&lt;br&gt;&lt;font color="46b195"&gt;2（需要战场学派5）：&lt;/font&gt;获得强化挑衅技能，施加2回合嘲讽，无冷却时间，可施放3回合。&lt;br&gt;&lt;font color="46b195"&gt;3（需要战场学派9）：&lt;/font&gt;强化挑衅花费2AP，作用2m半径范围。恢复1SP。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h28b061fbg8f9eg4b20g894bg287644ba6d2f">暴君的成果</content>
+  <content contentuid="h28c68866g2f7eg53eega5adg229b9770f120">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用后，敌方角色在战斗中会随机获得一系列飞升专长（若为首领，还会获得神器威能）。&lt;br&gt;&lt;br&gt;受此设置影响的角色还将获得2点免费通用反应动作充能，「掠夺者」反应动作范围延长至10m（若原范围更高则保留），且发动「元素使」反应动作时不会受到反噬伤害。&lt;/p&gt;</content>
   <content contentuid="h28ce50b4gc1b9g4ef6g88a8gc72e0331befa">紧急</content>
   <content contentuid="h28e28cbdgdd8fg5143g95a4gd4a0d2a4d19a">来自深渊的呼唤</content>
   <content contentuid="h28e77046g1b71g4178gbf81gf735eb6498be">鞭挞之触</content>
@@ -1453,6 +1460,7 @@
   <content contentuid="h29d7a9fbg530ag4a72g839eg6f02b97ae5bf">美杜莎之首</content>
   <content contentuid="h29e04b64gb850g43aaga344g572d630a3683">缓滞堡垒</content>
   <content contentuid="h29e4650fge924g43efg94cagc6218befeaba">&lt;p align="left"&gt;奔腾向前并征服一切。狂喜力量的具象。&lt;/p&gt;</content>
+  <content contentuid="h29e7f794g2564g549bg8b78gc75fdbf8c035">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「掠夺者」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="h29ee8088g34c9g5fc7ga20bg72acdd9016cf">你身上的衣物掩盖了你的亡灵身份，周围的人无法察觉。</content>
   <content contentuid="h29fdfb65g3ed6g4941g8b6fge2762366ba99">数据调整</content>
   <content contentuid="h2a0810a0g2ea2g4bfbg86c7ge1a2723ea29b">治疗22%生命值</content>
@@ -1496,6 +1504,7 @@
   <content contentuid="h2b707b2fgea6bg4b66g941fg31a289ccd9be">染色武器</content>
   <content contentuid="h2b71ee90gd54dg4101gad3egcec07f327442">+11点物抗</content>
   <content contentuid="h2b74f2ebg0746g41e9gaffeg2b6f8da765ca">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+14%损失的物理护甲再生(最高50%)。&lt;/p&gt;</content>
+  <content contentuid="h2b80dd50g10ceg513bg8a13gfac31e4266ac">&lt;font color="ebc808" size="30"&gt;结界几率&lt;/font&gt;</content>
   <content contentuid="h2b818d77gd1fbg4c87gbb37gcc6314e3eeb0">数据调整</content>
   <content contentuid="h2b950cf3ge6d7g41d9g8547ga1ae078318d4">油性覆甲</content>
   <content contentuid="h2b96a248gd58eg4e5eg9e5cg9564502d360e">数据调整</content>
@@ -1538,6 +1547,7 @@
   <content contentuid="h2d077631g58a9g463cg824bg49d02031e23a">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; &lt;font color="ebc808" size="20" face="Averia Serif"&gt;元素使&lt;/font&gt;可以被施展：当队友对你可见的敌人施加你元素从属关系的状态时(失调对大地、制伏对火焰、虚弱对大气、脆弱对水占)。&lt;/p&gt;</content>
   <content contentuid="h2d0c7df3gf881g4f99g8d72g04a1c840cbfa">数据调整</content>
   <content contentuid="h2d0fe7d8g5e32g45d9gbcf7ga0e1306cab70">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你对自己造成伤害，立即恢复相当于其一半的生命值&lt;/font&gt;</content>
+  <content contentuid="h2d168ec5gbe5eg5182gae57gabb421b5b1a1">&lt;font color="ebc808" size="30"&gt;史诗首领难度（非首领）&lt;/font&gt;</content>
   <content contentuid="h2d1ef7b9gecbbg4037g8455gef3b6adb1291">嗜血</content>
   <content contentuid="h2d20d51fgf6dcg4cfcga812g8e7c02c2abbf">&lt;p align="center"&gt;&lt;font color="ebc824" size="26" face="Averia Serif"&gt;烈性护甲：&lt;/font&gt;&lt;/p&gt;&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;任何时候你的护甲承受指定类型的伤害时，对一定范围内的所有角色造成一定比例的指定类型伤害。&lt;/p&gt;</content>
   <content contentuid="h2d26b508gdcc6g412fg9fe9g6dd1dbed8131">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你施展一次爆裂攻击，激活匮乏。&lt;br&gt;- 这件物品没有护甲&lt;/font&gt;</content>
@@ -1704,6 +1714,7 @@
   <content contentuid="h3268fdf6g846ag483agab60gf5034c01dc14">以太潮汐</content>
   <content contentuid="h326bed3fgccb8g4be4g8f8bgab71e0f93cf2">数据调整</content>
   <content contentuid="h326e0821g40dfg4f6bg9690g1a5db9159ab7">亵渎的坟墓印记</content>
+  <content contentuid="h326ec514g7e4ag5182g9237gb0e156a3b230">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 首领从「史诗首领」设置中获得关键词触发器或变体的几率倍率。&lt;/p&gt;</content>
   <content contentuid="h326f40a9ga296g4d52g8699g8b5e39445b99">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;装备盾牌时不再获得来自能力的伤害惩罚。&lt;/p&gt;</content>
   <content contentuid="h3278046ag12d4g4906g819bg146f4b6f07ef">染色护甲</content>
   <content contentuid="h328a5ab3g76d5g440cg9efdgd47d9f82a282">&lt;font color="a8a8a8"&gt;有关层级状态的介绍，请参阅你的日志。&lt;/font&gt;&lt;br&gt;&lt;font color="6CCBFF" size="18"&gt;能被心静神宁、和谐和灵魂挚友清除。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color="da2121"&gt;每一回合花费1AP从敌人处逃跑。&lt;br&gt;&lt;br&gt;无法发现潜行角色。&lt;br&gt;&lt;br&gt;无法施展藉机攻击。&lt;br&gt;&lt;br&gt;物理抗性-15。&lt;br&gt; &lt;/font&gt;</content>
@@ -1838,6 +1849,7 @@
   <content contentuid="h36775740gf48eg4919gacf6g7c2b7fe11201">染色武器</content>
   <content contentuid="h367fe18bg6d61g4a5dgbeabg889fbc2b0de7">|范围内盟友受到武器淬毒效果加成。|</content>
   <content contentuid="h36845271g9acag46e1ga609gd524d75b0b3d">守护技能书</content>
+  <content contentuid="h368842fbg8f8bg5726g8abbg406988932b8c">&lt;font color="ebc808" size="20"&gt;纯净几率&lt;/font&gt;</content>
   <content contentuid="h3689292dg2485g4940g9308g02eed6136341">:&lt;font size="17"&gt; +1 深度冻结注能&lt;/font&gt;</content>
   <content contentuid="h36a0cab6gf9c0g4a8fg906bg2c6900b71ce9">数据调整</content>
   <content contentuid="h36bda226g4f7dg4b7agbbe3g4050254077fb">-14层蹂躏堆叠</content>
@@ -1978,6 +1990,7 @@
   <content contentuid="h3abf1aa8gf919g4d70gb46cg735c97020569">&lt;font color="ebc808" size="25"&gt;命中率&lt;/font&gt;</content>
   <content contentuid="h3acaa0dfg9801g4069ga759ge62a66b58ea8">闪电突袭</content>
   <content contentuid="h3acea3e4g1239g415aga0b9g3033735b4707">降低受到的火属性伤害&lt;br&gt;&lt;font color="a8a8a8" face="Averia Serif"&gt;玩家的抗性被限制在最大50%，这个限制可以通过符文，装备提升，或者在飞升设置里更改。&lt;/font&gt;</content>
+  <content contentuid="h3ae25220g246fg5db4g8d6bgd77e594d598c">&lt;font color="ebc808" size="30"&gt;钻取槽位&lt;/font&gt;</content>
   <content contentuid="h3aeb8402gc3c1g44e5g95dbgc58d0b42649d">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;当你装备一把双手武器，每点双手使你获得+2.5%护甲。&lt;/p&gt;</content>
   <content contentuid="h3aed1f05g2d87g471dg92fdg3d5e22c29d10">&lt;font color="ebc808" size="26" face="Averia Serif"&gt;史诗遭遇&lt;/font&gt;&lt;br&gt;&lt;p align="left"&gt;你发现了一个独特的神器物品！&lt;br&gt;神奇都带有一种"神器威能"这种特殊效果无法从其他地方获得；除非你选择用伟大锻炉去"聚合"这件物品，让它转化成符文，然后你可以把这个能力添加到其他同类装备上。&lt;/p&gt;</content>
   <content contentuid="h3aeeb73cg3a2dg4159g8ba2g6912e23440ec">钢铁头骨庇护着钢铁意志。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;点击节点查看其属性。&lt;/font&gt;</content>
@@ -1987,6 +2000,7 @@
   <content contentuid="h3b01cf9ege0aeg40dagbf55g6f1d1364ac4d">射出冰片，造成[1]。</content>
   <content contentuid="h3b097f87gcb28g444dg87edgc332d134dabd">数据调整</content>
   <content contentuid="h3b0de869g8379g4b43gbe40g135f0b155fc4">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你或你的召唤物施展暴击时，对你自己和目标施加1回合脆弱II&lt;/font&gt;</content>
+  <content contentuid="h3b193960gd92ag5318gbf36g3339bbebe28b">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「结界」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="h3b1acf80g6231g47a3g9d21g19a3186dc1dc">+10%全部最大抗性</content>
   <content contentuid="h3b1d075ag46cdg45f1g8de3g8990e90075ec">悼念</content>
   <content contentuid="h3b1d2038g64f7g4d5cgbceeg675257900829">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1刺杀学派。&lt;/p&gt;</content>
@@ -2082,6 +2096,7 @@
   <content contentuid="h3dc98b39g2165g4467g9903gea5c159d4751">+1%最大毒素抗性</content>
   <content contentuid="h3dd40eebga9a1g4a0bg8fe9gd97ef75767d1">带电: 2</content>
   <content contentuid="h3dd4183bgd111g4199g84c3g6e9f0812cfbb">在目标[2]半径范围内造成[1]，制造一片诅咒浸毒地表。</content>
+  <content contentuid="h3dd9d0aag17f1g5f44g86c9ge6fb4ed55a0d">&lt;font color="ebc808" size="20"&gt;结界几率&lt;/font&gt;</content>
   <content contentuid="h3dee9944gebf5g4740ga131gc8fea9e617d1">数据调整</content>
   <content contentuid="h3df0fa76g1911g450fgbb69g20079f479478">&lt;font size='19'&gt;对自己施加3回合狂暴，沉默自己，但是使你无论何时通过对他人造成伤害施加重创或蹂躏时，额外+1层堆叠。另外，你每回合开始时会遭受1层重创和蹂躏叠加。&lt;br&gt;移除冷静。&lt;br&gt;&lt;br&gt;&lt;font color='858580' size='18' face="Averia Serif"&gt;通过再次使用这个技能且不使用秘源注能，能让这些效果提前结束。&lt;/font&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;对制伏、恐惧、减速免疫。&lt;br&gt;&lt;font color='46b195'&gt;2（需要战场学派5）：&lt;/font&gt;获得+10%（+2%每点战场学派）生命偷取。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h3df2c4dbgb9d8g494dg8203ge9d78624fb8e">&lt;font size='19'&gt;对目标角色施加灵魂挚友，当你的生命值或护甲恢复或治疗时，灵魂挚友让受影响的角色受到等量效果。&lt;font color='c80030'&gt;最多支付3AP：&lt;/font&gt;每一点未支付的AP会对你自己施加2层重创和蹂躏堆叠。&lt;br&gt;清除易碎、带电、失调、脆弱和恐惧状态。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;你在施法后至少还会剩下1AP。+1回合持续时间。&lt;br&gt;&lt;font color='46b195'&gt;2（需要召唤学派5）：&lt;/font&gt;支付失败的AP不再施加重创或蹂躏。获得一个强化灵魂挚友法术，在你的回合结束之前可以施放，且只能瞄准你的召唤物。&lt;br&gt;&lt;font color='46b195'&gt;3（需要召唤学派9）：&lt;/font&gt;强化灵魂挚友可以被施放3个回合。恢复1SP。&lt;br&gt; &lt;/font&gt;</content>
@@ -2132,6 +2147,7 @@
   <content contentuid="h3f273796gb029g47e1gac34ge77666c24da8">数据调整</content>
   <content contentuid="h3f44fb29ge399g4a3dga3c7g76697daa8a60">染色护甲</content>
   <content contentuid="h3f51a074g433bg4d04g98fegf96cc2f692a4">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+3% 生命值再生。&lt;/p&gt;</content>
+  <content contentuid="h3f56c913g8d29g5506g9bdbgb7d0e50b11fd">&lt;font size='19'&gt;查看一名角色当前的秘源点数。&lt;/font&gt;</content>
   <content contentuid="h3f58eea7g35e5g4d8cgaa30g643aa0f439f4">冰川覆盖</content>
   <content contentuid="h3f860d7eg1721g4ff4g906fg18724ba68617">&lt;font color="ebc808" size="30"&gt;保留一种非固有词条并重置该装备&lt;/font&gt;</content>
   <content contentuid="h3f936bccg3f5cg4f55gac86g35f63bec12b3">灵视</content>
@@ -2221,6 +2237,7 @@
   <content contentuid="h426e4402g7e86g463dg8036g956187042d11">闪避疲劳</content>
   <content contentuid="h426f2ab6g05efg4b33ga650gd60a32156d2b">数据调整</content>
   <content contentuid="h42740962g7108g453fgb943g2c03e35ac004">国王之心</content>
+  <content contentuid="h427546cfgf8b9g5e22g856fg2a53f6598573">查看抗性</content>
   <content contentuid="h4277f544g6e4dg43caga72bgbb42f43e66a4">:&lt;font size="17"&gt; +1 迷魂大法注能&lt;/font&gt;</content>
   <content contentuid="h428f0096g57adg4b62gb6f0g76794478b57c">噬血再生</content>
   <content contentuid="h428fd933g2faag4e08gb638g891c23b6b553">+16%生命偷取</content>
@@ -2314,6 +2331,7 @@
   <content contentuid="h45c3551cg849dg4a70g8ce5g8bbdc533fb77">终末之日，唯有一人独存。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;点击节点查看其属性。&lt;/font&gt;</content>
   <content contentuid="h45c58001gc1d5g419fgad96gf86fe480292a">击破：物理110</content>
   <content contentuid="h45c6d5d1g237cg44d5g8b14gb14cc08a8063">+0.5%最大火焰抗性</content>
+  <content contentuid="h45d00540g7659g5defgacf3g663bcd7da949">&lt;font size='19'&gt;查看一名角色的各项抗性。&lt;/font&gt;</content>
   <content contentuid="h45d1b2deg9da1g42afgaafcgbea1136f4037">慈悲之靴</content>
   <content contentuid="h45e1cd4bgd5dag416agbd87g7548375698fb">隔空取物</content>
   <content contentuid="h45fbd3c2ge558g4b0ega2c5ge01231838f0a">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 每当你施展百夫长反应动作时，激活结界&lt;br&gt;- 你的结界获得额外+5%物理和穿刺抗性。&lt;/font&gt;</content>
@@ -2403,6 +2421,7 @@
   <content contentuid="h488bdf9fg73ceg431cgb75fg933984489630">+1.5%最大穿刺抗性</content>
   <content contentuid="h48903562g040eg4ee6ga26bg90a8e24c7ee3">化身为蜥蜴人形态，切换种族天赋、技能和标签。</content>
   <content contentuid="h489b93bfgd4b1g4e91ga45fg3c8857f95394">&lt;font color="c7a758" size="36"&gt;神器！！&lt;/font&gt;</content>
+  <content contentuid="h48b04ae9g8fd7g5f04g8312g92278f0c029c">这件装备已经历过3次液压钻孔。继续强行穿孔可能会导致其内部结构崩塌。</content>
   <content contentuid="h48bb54fage979g42d4ga441gf2e2e3c69798">&lt;font color="ebc808" size="20"&gt;关闭第2级层级状态&lt;/font&gt;</content>
   <content contentuid="h48bd196agf070g599egab4egb8adc15aa800">后裔诅咒</content>
   <content contentuid="h48bf2087ge305g499cgb811gb57f97fb3890">数据调整</content>
@@ -2776,6 +2795,7 @@
   <content contentuid="h53f68b60g69a7g485ega987g255f0f47f499">血毒</content>
   <content contentuid="h53fb2c65g3874g4225gb439g0ff16c22005d">风帽</content>
   <content contentuid="h54017a0dg1680g4f86gbffag7a0cc0832476">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+5% 大地抗性。&lt;/p&gt;</content>
+  <content contentuid="h54092deeg8b78g577dga591gdc588d7f6183">&lt;font color="ebc808" size="20"&gt;普通敌人几率倍率&lt;/font&gt;</content>
   <content contentuid="h54278c03g4b17g440cg9384g2773b9d7bc30">死亡邮件</content>
   <content contentuid="h542c386bgfe08g4db2g8520gde8c4a553881">召唤尖刺树干</content>
   <content contentuid="h5436120ag219eg439cga318g8b4caa4ac714">普通</content>
@@ -2837,6 +2857,7 @@
   <content contentuid="h55e1da56gd56eg4d38gb922g7b04e44d3c18">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 首领开始从“每级抗性”设置中获得抗性的最低等级。&lt;/p&gt;</content>
   <content contentuid="h55e1e803g4110g5119gbaccg8c680c995ec6">燃烧瓶</content>
   <content contentuid="h55e7990eg94cfg465agb8c2g499f7b74fc79">染色装备</content>
+  <content contentuid="h55f98fe7ge70dg50c5ga889g005219e156f3">&lt;font color="ebc808" size="20"&gt;史诗首领难度&lt;/font&gt;</content>
   <content contentuid="h55fd0057ge1e0g46d6gbf3bg3e89f5d5d5b5">可怕献祭</content>
   <content contentuid="h5601292cgae26g4a27g834fg74a5aae3b7eb">&lt;font size='19'&gt;对[1]范围内的目标队友施加大气，获得云雾免疫、窒息免疫和和缄默免疫。&lt;br&gt;清除制伏状态。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;获得+10%（+2%每点大气学派）元素抗性。&lt;br&gt;&lt;font color='46b195'&gt;2（需要大气学派5）：&lt;/font&gt;对13m范围内的所有队友施加。&lt;br&gt;&lt;font color='46b195'&gt;3（需要大气学派9）：&lt;/font&gt;恢复2AP和1SP。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h560777d8gad07g4c50ga32agc76d9efc1c92">+1%最大火焰抗性</content>
@@ -3022,6 +3043,7 @@
   <content contentuid="h5bbd0305g4fe2g4e21ga5cfg94fb601b87ba">首领拥有独特的特性：&lt;br&gt;- 无限秘源再生。&lt;br&gt;- 承受伤害时获得的重创和蹂躏层数比其他敌人减少50%。&lt;br&gt;- 不会同时受到失调III和缄默III的影响。&lt;br&gt;- 来自按最大生命值百分比治疗所造成的伤害减少60%。</content>
   <content contentuid="h5bbd4055g0611g4f50gb982gadcce6a16e37">你用攻击和法术打到的目标，-6%火焰抗性，直到你的回合结束</content>
   <content contentuid="h5bd45142g2635g4a01g8498g88b4d5f7be54">击碎：元素75%</content>
+  <content contentuid="h5bdd1d0ag3f8eg5876gb08dg9940a2d2fdba">&lt;font color="ebc808" size="30"&gt;杂项增益几率&lt;/font&gt;</content>
   <content contentuid="h5bddf6c3g00e9g4b2bg88f0gf19f76a0d480">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1地卜学派。&lt;/p&gt;</content>
   <content contentuid="h5be772b3ga009g4d43g9892gf27883f936ab">幻象会消散，却不会流血。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;点击节点查看其属性。&lt;/font&gt;</content>
   <content contentuid="h5be8b005g7952g4903gacb2ga75e9bda7b1a">数据调整</content>
@@ -3330,6 +3352,7 @@
   <content contentuid="h65775195g9aefg4a36g8692g1a2dbb5307e5">单纯的暴力远远不够，唯有绝对的统治方能令人满足。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;点击节点查看其属性。&lt;/font&gt;</content>
   <content contentuid="h6578e0b3gde93g4b42ga395g49882dd03400">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;+5%雷电抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;+5%大地抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+1%物理抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;+5%穿刺抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;5) &lt;/font&gt;+5%冰霜抗性。&lt;/p&gt;</content>
   <content contentuid="h657cbfacgce46g4a19gb674ge2a3478ccd38">消耗7层蹂躏堆叠，施加魔法的第3级层级状态，其无视护甲，减少物理抗性。&lt;br&gt;&lt;font color="a8a8a8"&gt;默认情况下，在目标遭受相当于他的7.5%总生命值的伤害时，元素伤害施加1层蹂躏堆叠。不足的伤害将在百分比上累积，当伤害总数达到7.5%时，施加1层堆叠。&lt;/font&gt;</content>
+  <content contentuid="h65903219g0891g5543g9404g77ab8e070c63">&lt;p align="left"&gt;向装备施加液压，使其表面形成可用于镶嵌符文的孔槽。&lt;br&gt;&lt;br&gt;每件装备最多可拥有3个符文槽位，单手武器最多只能拥有2个槽位。&lt;/p&gt;</content>
   <content contentuid="h659301cfg7377g4404g8b83g448758d621a3">&lt;p align="center"&gt;&lt;font color="ebc808" size="22" face="Averia Serif"&gt;— 先天天赋 —&lt;/font&gt;&lt;/p&gt;[1]使你获得+[2]记忆。</content>
   <content contentuid="h65962ae8g1688g405cg8a1fgd64cacea5f38">数据调整</content>
   <content contentuid="h6599ad31gae8ag4e13g865ag5f8a7087fac2">钙化 x3</content>
@@ -3342,6 +3365,7 @@
   <content contentuid="h65cdca2dg2793g464cg8066g17e4c381e994">隐龙</content>
   <content contentuid="h65d08f03g13d3g4c64g9c62gdeb6fb57b58a">|被诅咒的雷电注能|</content>
   <content contentuid="h65dbbf67g9038g41cagbc29g7e6f53318515">&lt;font size='19'&gt;在目标位置，石头尖刺从地里涌出，造成[1]，在[2]半径范围内制造一个浸油地表。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;施法时+25%伤害（+4%每点地卜学派）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要地卜学派5）：&lt;/font&gt;在目标周围2m范围内重复1次。施加2回合流血状态。&lt;br&gt;&lt;font color='46b195'&gt;3（需要地卜学派9）：&lt;/font&gt;&lt;font color='c80030'&gt;多支付1AP：&lt;/font&gt;在目标周围2m范围内重复3次。&lt;br&gt; &lt;/font&gt;</content>
+  <content contentuid="h65e20164g9dd8g5d17gbe72gc80eb0713a9f">&lt;font color="ebc808" size="20"&gt;掠夺者几率&lt;/font&gt;</content>
   <content contentuid="h65e2c3f4g3110g4d94g95a5gc3116b9c9958">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1每轮免费的百夫长&lt;/p&gt;</content>
   <content contentuid="h65f17ad0g27eag4108ga76eg935a67dffc80">数据调整</content>
   <content contentuid="h65fe62a3g731dg45f9ga1e1ge26c02b414ad">+12点全抗性</content>
@@ -3617,6 +3641,7 @@
   <content contentuid="h6e91cceeg8d07g42f0gaf98g1e4885813463">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+14%毒素抗性。&lt;/p&gt;</content>
   <content contentuid="h6e9aa5b9g5c60g4ac9ga180g0f0744f28db5">+2%最大毒素抗性</content>
   <content contentuid="h6e9d6923g4607g4005gb9adgc035611fb3e6">缠绕III</content>
+  <content contentuid="h6e9f12a9g86c7g5a66g8422g46fec1c5d21d">&lt;font color="ebc808" size="30"&gt;史诗敌人（已弃用）&lt;/font&gt;</content>
   <content contentuid="h6ea28a64gfd11g4901ga248g1c66ff617dd8">回归原始形态</content>
   <content contentuid="h6ea2da15g3375g4893g8d95g4ac1217805d2">栩栩如生</content>
   <content contentuid="h6ea48f47g35cfg4784gbbaeg892ffcb73b4f">击破：元素105</content>
@@ -3653,6 +3678,7 @@
   <content contentuid="h6f916331g2dc0g41e3ga100gb9f29081caee">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+6%召唤物命中率。&lt;/p&gt;</content>
   <content contentuid="h6f97dadcg047cg40e1g8fa9g7fd0ab11a10d">&lt;font size='19'&gt;寒风吹过这个区域，对[3]度[2]长的锥形范围内的目标造成[1]。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;施法时+25%伤害（+4%每点水占学派）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要水占学派5）：&lt;/font&gt;若非首领目标的剩余生命值低于本次施法造成的伤害，它会立即死亡。&lt;br&gt;&lt;font color='46b195'&gt;3（需要水占学派9）：&lt;/font&gt;施法时+25%伤害（+4%每点水占学派）。恢复1SP。&lt;br&gt;&lt;font color='858580' size='18' face="Averia Serif"&gt;&lt;br&gt;最多可施加层级状态至第3级并减少抗性。查看你的日志以获得完整的描述。&lt;/font&gt;&lt;/font&gt;</content>
   <content contentuid="h6f9b1190g2458g4a58gbd7dg4d3c05ae7785">染色武器</content>
+  <content contentuid="h6f9b4e72ga1ddg5957g9acagd5947a8b69c9">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「爆裂攻击」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="h6faf1936g5c5ag45e3gad95gafda5213b632">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当你或你的召唤物引爆一具尸体，引爆者获得2回合火灵附魔光环（如同火焰附魔技能）&lt;/font&gt;</content>
   <content contentuid="h6fb28663gd8f5g444bg8890g8041ab685a89">&lt;font color="ebc808" size="30"&gt;第3级层级状态变成控制技能&lt;/font&gt;</content>
   <content contentuid="h6fb41073g2bcag4d67g8f52g52786a9bdc78">圣殿</content>
@@ -3817,6 +3843,7 @@
   <content contentuid="h74ab1b9cg3ed2g4ed3gb7b5g2875ec0b80de">修正后的物理抗性当前值减少125%。</content>
   <content contentuid="h74ac7c7ag5ffdg497dg99e3ge998518717a1">施加失调II，并造成[1]。</content>
   <content contentuid="h74b98800g824dg4016g9c7dg66adc7f5f77b">攀丝</content>
+  <content contentuid="h74c14273g8e37g5ec4gabfcga1b0672d67e3">&lt;font color="ebc808" size="20"&gt;百夫长几率&lt;/font&gt;</content>
   <content contentuid="h74c202c0g8d83g450cg9020g8a3eb9703d2c">绞架</content>
   <content contentuid="h74c2dbcegff8bg4c74g8c1bg9bdec4221102">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 阻止由于第3级层级状态施加失败而造成第2级层级状态。&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 这个选项使得层级状态更加流线型，不过会减少施加层级状态的技能的威力，并让护甲感觉起来没那么有效了。&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; &lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;这不会阻止直接施加的第2级层级状态。&lt;/font&gt;&lt;/p&gt;</content>
   <content contentuid="h74cf0ea3gdfc4g47d3gae25g463543c12f18">染色装备</content>
@@ -4311,6 +4338,7 @@
   <content contentuid="h8628a2f3g7f32g4b24ga5e5g8fe99f689f48">数据调整</content>
   <content contentuid="h8630105cgae53g4080ga6e9gc4cf619cf751">&lt;font size='19'&gt;在目标位置召唤一只魔妖，获得对应的"注能" 从它召唤的地表来决定它的攻击伤害类型、抗性和法术。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;魔妖获得2回合的秘源再生。&lt;br&gt;&lt;font color='46b195'&gt;2（需要召唤学派5）：&lt;/font&gt;魔妖继承你的技能能力加成和获得相应的元素法术：致盲之光/天降霹雳，腐蚀喷雾/剧毒污染，火球术/引燃，毒藤之墙/魔盔甲，传染疾病/沉默凝视以及粉碎/冰川覆盖。&lt;br&gt;&lt;font color='46b195'&gt;3（需要召唤学派9）：&lt;/font&gt;魔妖不再计入你的召唤物数量。魔妖获得1SP。恢复1SP。&lt;br&gt; &lt;/font&gt;</content>
   <content contentuid="h863d8df2ga334g4594g9e43g1c4d25acff6a">第四个月亮</content>
+  <content contentuid="h8640a07eg3abag585fg8f0egf1d384c316be">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「元素使」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="h864424b3g9664g46f1gb718gfa99aa70c195">消耗7层重创堆叠，施加物理的第3级层级状态，其无视护甲，减少元素抗性。&lt;br&gt;&lt;font color="a8a8a8"&gt;默认情况下，在目标遭受相当于他的7.5%总生命值的伤害时，物理伤害施加1层重创堆叠。不足的伤害将在百分比上累积，当伤害总数达到7.5%时，施加1层堆叠。&lt;/font&gt;</content>
   <content contentuid="h86453508g1b77g4962ga5e2g21a248e128d1">10层重创堆叠</content>
   <content contentuid="h86470dd1g04cdg4fe5g9af4g54c1f4ad9440">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 如果你在回合结束时激活了繁荣，你会承受等同于90%总生命值的伤害，平分为大地伤害与物理伤害。同时，你周围3m范围内的敌人会承受等同于你40%总生命值的相同伤害。&lt;/font&gt;</content>
@@ -4340,6 +4368,7 @@
   <content contentuid="h872c45e8g6d98g4e93ga8c4g5c1209d5657b">简朴</content>
   <content contentuid="h8737c1d9g2197g4c56g8596gd5593024689a">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;+5%雷电抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;+5%火焰抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+5%毒素抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;+5%冰霜抗性。&lt;/p&gt;</content>
   <content contentuid="h8738133bgb52ag4330gaea4g884667c09e03">&lt;font color="c80000"&gt;重创x8&lt;/font&gt;</content>
+  <content contentuid="h873a781dg5705g5857gad04g17c11e38b8a3">&lt;font color="ebc808" size="30"&gt;百夫长几率&lt;/font&gt;</content>
   <content contentuid="h873eaa39g5973g41fcg8ccegaaa526a154c0">染色武器</content>
   <content contentuid="h8748503cg23dfg4a59g895fg28819232b650">数据调整</content>
   <content contentuid="h874898d5gbf93g437eg9c74ge0b28c82d1d6">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 当一个队友对另一个你可见的队友施展天界使反应动作，对其施加2回合祝福，花费1AP（反应动作）&lt;br&gt;- 当一个队友对一个你可见的敌人施展秘术师反应动作，对其施加2回合诅咒，花费1AP（反应动作）&lt;/font&gt;</content>
@@ -4468,6 +4497,7 @@
   <content contentuid="h8a9fc301g982ag431dga2e9g7df41c80e2fd">不朽诅咒</content>
   <content contentuid="h8aa86ae5g5611g43e1g969fg2483aaf44598">染色装备</content>
   <content contentuid="h8aacfc54g59a7g4390g991eg4c1a91737b25">|你对雷电免疫，但是降低了对毒素和大地伤害的抗性。|</content>
+  <content contentuid="h8aae7a07g8237g5839ga4dag8c117a9752d2">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;已弃用！请改用原版设置菜单访问此功能。&lt;/p&gt;</content>
   <content contentuid="h8ab44ffbg4930g4c9ega0b1gf040293727ee">神枪手</content>
   <content contentuid="h8ab778b6g9d0cg4c82gb93fg2026856dd96a">&lt;font color="ebc808" size="25"&gt;物理抗性&lt;/font&gt;</content>
   <content contentuid="h8ad3a822g4a6fg4d65g9929g182909e33688">数据调整</content>
@@ -4641,6 +4671,7 @@
   <content contentuid="h902c55ebge26cg4f93gb552g6212f00b68ac">数据调整</content>
   <content contentuid="h9031552ag1f41g4443gb7bfgcc33556174cf">海妖外壳</content>
   <content contentuid="h90495501g7aacg400bg95dag5de50dff0d13">光明希望</content>
+  <content contentuid="h904dff89g2ec8g5c71g9d24g2273be5c1692">&lt;font color="ebc808" size="30"&gt;爆裂攻击几率&lt;/font&gt;</content>
   <content contentuid="h905d5c3bgb789g481fg895eg1d6b444873c1">层级状态</content>
   <content contentuid="h90613c93g18f8g4cb8ga3ffg8524f64aa1e3">凯诺兰的地壳</content>
   <content contentuid="h9067be94g2f29g41c4g9d02g9839fe9e9340">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt; »&lt;/font&gt;+3%全抗性。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;并且，你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;+14% 雷电抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;+14%火焰抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+3%物理抗性。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;掌控魔法(选择节点获取详细信息)。&lt;/p&gt;</content>
@@ -4880,6 +4911,7 @@
   <content contentuid="h971d57c6g7bf2g4013g92a5g4f4ac907c055">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1记忆。&lt;/p&gt;</content>
   <content contentuid="h97386dc8g4d3fg4669gaa97gf6f4a4a77405">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt; »&lt;/font&gt;+1%物理抗性。&lt;br&gt;&lt;font color='cb9780'&gt; »&lt;/font&gt;+3% 大地抗性。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;并且，你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;+1大气学派。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;+1地卜学派。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+1水占学派。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;+1战场学派。&lt;/p&gt;</content>
   <content contentuid="h9750a0e6g3922g4571ga099g03a6bd1d05b2">数据调整</content>
+  <content contentuid="h9773b15fg869eg5fa7gbf21g6d2d05918f48">&lt;font color="ebc808" size="30"&gt;史诗敌人&lt;/font&gt;</content>
   <content contentuid="h9776cc17g14e4g4903ga49dg4148973e25d7">八足奇迹的诱惑</content>
   <content contentuid="h977ce370g5403g4fdfga7b7gd4524be13284">死神的调戏</content>
   <content contentuid="h9796a847gc746g457eg8387gdbffc5bb0289">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; &lt;/p&gt;</content>
@@ -4993,6 +5025,7 @@
   <content contentuid="h9b1623bcgba62g428cg9667g2680f814141b">融合</content>
   <content contentuid="h9b171cb3ga2ccg423agb70dgf389e2c685ec">-12层蹂躏堆叠</content>
   <content contentuid="h9b1e1650gf7afg4d5agb4edgb2fd244aecee">分裂</content>
+  <content contentuid="h9b28ed88gb859g5e28g9dccgb6c6823abe6f">&lt;font color="ebc808" size="30"&gt;史诗首领&lt;/font&gt;</content>
   <content contentuid="h9b2a9167g1501g4001g8631g8010ed5f4816">麻风病人</content>
   <content contentuid="h9b2e9cb0gb92cg4780gaf8bg327b58dc7c2c">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1&lt;font color='c1a757' size='20' face='Averia Serif'&gt;命&lt;/font&gt;。&lt;/p&gt;</content>
   <content contentuid="h9b31aa11g14c0g4a6bgad77g4c84d52e533c">毒蛇</content>
@@ -5353,6 +5386,7 @@
   <content contentuid="ha65b6d07g4ab9g480eg90d2geaf18b6ffe33">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+14%毒素抗性。&lt;/p&gt;</content>
   <content contentuid="ha6697c79g4cbag413aga9c5g7ca8bb33e818">缄默I</content>
   <content contentuid="ha66cdac6g6f45g462cg98e8g76e214340d95">&lt;font color="ebc808" size="20"&gt;降低抗性收益比例&lt;/font&gt;</content>
+  <content contentuid="ha6701952g5565g5e41ga86bg4ed086bb0f93">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「纯净」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="ha6730b77g4c7cg4066ga27egf201d0d66cef">命运的抉择</content>
   <content contentuid="ha67aeb0dg7355g4cbbg9aafgdbb5abdbc962">缄默III</content>
   <content contentuid="ha67b0d42ge2dcg4a02g936agd7ba7b55a889">吸引来自友方环电结界施法者的闪电。</content>
@@ -5569,6 +5603,7 @@
   <content contentuid="hadee1dd1g86ddg41f6g9cf5g69cff0ae8579">&lt;font size='19'&gt;向目标扬尘，造成[1]。清除目标所在区域[2]半径范围内的地表和云雾效果。&lt;br&gt;&lt;br&gt;&lt;font color='797980'&gt;目眩III&lt;/font&gt;消耗7蹂躏：&lt;br&gt;减少目标的命中率和闪避几率，并使目标失明。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1: &lt;/font&gt;施法时+25%伤害（+4%每点地卜学派）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要地卜学派5）：&lt;/font&gt;重复1次基础效果。施加2层蹂躏（+0.35每点地卜学派）。&lt;br&gt;&lt;font color='46b195'&gt;3（需要地卜学派9）：&lt;/font&gt;获得强化扬尘法术，花费3AP，施加1回合枯萎，施加1层蹂躏。冷却时间1回合，可施法3个回合。&lt;font color='c80030'&gt;多支付2AP：&lt;/font&gt;对你的目标4m范围内的随机位置重复6次基础效果。&lt;br&gt;&lt;font color='858580' size='18' face="Averia Serif"&gt;&lt;br&gt;最多可施加层级状态到第3级并减少抗性。查看你的日志以获得完整的描述。&lt;/font&gt;&lt;/font&gt;</content>
   <content contentuid="hadf13672ge565g4567gb16eg23be1467b358">染色装备</content>
   <content contentuid="hadf5e99cg4ccdg4a9fg9471gebc15a721d3b">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+1双持。&lt;/p&gt;</content>
+  <content contentuid="hae06da97g3dbdg5719g9acfg08561bc4c2a5">&lt;font color="ebc808" size="30"&gt;生命虚空几率&lt;/font&gt;</content>
   <content contentuid="hae0a1fdcg5c15g4625g8a11ga58bfabf39e3">小型黑曜石符文</content>
   <content contentuid="hae0cd2ccg426cg4cfbgaeb2g74e5d21f9f28">数据调整</content>
   <content contentuid="hae190968g7a74g4d16gbbe0gee57067dcc84">染色护甲</content>
@@ -5704,6 +5739,7 @@
   <content contentuid="hb26db5afge553g49c2gab80g5824beda114a">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt; »&lt;/font&gt;+3%雷电抗性。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;并且，你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;+1体质。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;+1记忆。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+1能力。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;+1智慧。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;5) &lt;/font&gt;+5%召唤物的伤害。&lt;/p&gt;</content>
   <content contentuid="hb27160d9g814eg4d08g89a6g2ec9405c8358">邪灵之右眼</content>
   <content contentuid="hb27cfab1g7060g4e9ag8c8ag3bf9ebc12d13">数据调整</content>
+  <content contentuid="hb2886b2egce50g541eg942ag8dbd5b186d19">这件装备已经历过2次液压钻孔。继续强行穿孔可能会导致其内部结构崩塌。</content>
   <content contentuid="hb28b4fb9gae37g4decg93e7ga9679bd8014f">化身人类</content>
   <content contentuid="hb28e922bg125eg4cb1g8d8cg430a4a8f13b4">染色装备</content>
   <content contentuid="hb293cb20g4c64g4c1bgb442gcd4efce96db0">神权</content>
@@ -5731,6 +5767,7 @@
   <content contentuid="hb33eeb9cg7e0fg4ea4g9615g8403ed0aa0f1">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1记忆。&lt;/p&gt;</content>
   <content contentuid="hb34eeabcgc03fg42d8g97b1g7456b81f42e1">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1力量。&lt;/p&gt;</content>
   <content contentuid="hb35dbcecg6404g4cbeg832bg76286637d82d">神器威能：&lt;font size="17"&gt;&lt;br&gt;- 获得亡者的面孔技能，可摧毁尸体来激活你的贪婪效果，同时对尸体6m范围内的敌人施加恐惧III&lt;/font&gt;</content>
+  <content contentuid="hb3657a4cg693bg5990ga6ecg0baacf48576d">&lt;font color="ebc808" size="20"&gt;生命虚空几率&lt;/font&gt;</content>
   <content contentuid="hb36c5c4bg8efdg40a5gb9dagc82bfa652add">极致的匮乏能化白骨为面包，酿骨髓作美酒。&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;点击节点查看其属性。&lt;/font&gt;</content>
   <content contentuid="hb36f61a8g3966g4e9fg8c60g0d4a6db9b29a">数据调整</content>
   <content contentuid="hb38024f7g3f74g524fg8329g7ce534199e3e">&lt;font color="00a9008"&gt;预备状态+11&lt;/font&gt;</content>
@@ -6121,6 +6158,7 @@
   <content contentuid="hc00b9f90g3f81g4918g8c5bg113c133fabfc">神秘长矛</content>
   <content contentuid="hc00ec0f4g7a42g44eag82d2gb12fe106cf62">修正后的物理抗性当前值减少35%。</content>
   <content contentuid="hc0151af0ge630g4614g96b9g7fa201585150">仪式反应动作！</content>
+  <content contentuid="hc01e8ce5gd213g5f8dgacf5g0008f12180fb">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「百夫长」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="hc02d9f4dgcb02g425dga8edg291709f00a86">钢铁之心</content>
   <content contentuid="hc02da89fg7914g41fcg948ag5b7bef2f9fdc">&lt;font color="d1b3ff"&gt;炼金催化剂 XXVIII&lt;/font&gt;</content>
   <content contentuid="hc0467d38g555fg436cg9712g1ef90d34f304">数据调整</content>
@@ -6360,6 +6398,7 @@
   <content contentuid="hc84bb757g5944g41c8g8f65gd88d3a46d60d">巨型雷电符文</content>
   <content contentuid="hc84e30d1gfd8fg49e9g8040gb09a30920193">伏火</content>
   <content contentuid="hc85fa6a1g644fg4ec6ga9d7g7452e1488bfe">&lt;font color="d1b3ff"&gt;炼金催化剂 XXII&lt;/font&gt;</content>
+  <content contentuid="hc868deacgb6f7g5f80gb956g777805fd8837">&lt;font color="ebc808" size="20"&gt;爆裂攻击几率&lt;/font&gt;</content>
   <content contentuid="hc8698b2ag3f03g445aga942g0e9f96c666a2">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;匮乏&lt;/font&gt;赋予一个13m的光环，每点领袖对敌人施加-1%命中率和-1.5%移动速度。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;枯萎&lt;/font&gt;对其目标2m范围内的敌人施加1回合的腐蚀。&lt;font color="ebc808" size="20" face="Averia Serif"&gt;枯萎&lt;/font&gt;施加-10%(每点&lt;font color='beb3ff' size='20' face='Averia Serif'&gt;熵&lt;/font&gt;， &lt;font color='e67f7f' size='20' face='Averia Serif'&gt;力&lt;/font&gt;，&lt;font color='4ae88c' size='20' face='Averia Serif'&gt;形&lt;/font&gt;额外-1%)体质。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;习得秘源秘源占卜：消耗2AP，1回合冷却时间，13m范围。支付50%你的最大生命值，引爆一具尸体并获得1SP。&lt;/p&gt;</content>
   <content contentuid="hc86b8b6fgb8a7g47e3g83f1gafa8ce936bf1">数据调整</content>
   <content contentuid="hc86e35efg5f27g41bcgadbdg0ee726c708bb">数据调整</content>
@@ -6525,6 +6564,7 @@
   <content contentuid="hce050621g4be6g482egb2f3g864b1c842d3e">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+8%召唤物的命中率。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+11%召唤物的暴击率。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+12%召唤物的伤害。&lt;/p&gt;</content>
   <content contentuid="hce1221bag42a1g4b26g9596ga749f1e98e33">群体苦痛枷锁</content>
   <content contentuid="hce12f051g06edg4e57gab77g97104f2cf6fc">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;当你激活&lt;font color="ebc808" size="20" face="Averia Serif"&gt;生命虚空&lt;/font&gt;时，释放冰川覆盖。&lt;/p&gt;</content>
+  <content contentuid="hce17e6ebg38ceg553ag934dg2ae0344d5943">&lt;font color="ebc808" size="30"&gt;纯净几率&lt;/font&gt;</content>
   <content contentuid="hce2a7fd8g30b6g4c0bg8e09g07f4c9f58670">末日审判</content>
   <content contentuid="hce2d9c57gd50fg4432g9701g5de1acb2982d">+22 全抗性</content>
   <content contentuid="hce3c97cfg8fafg4f7cg8b76gbcc579b49500">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+1%物理抗性。&lt;/p&gt;</content>
@@ -6637,6 +6677,7 @@
   <content contentuid="hd19d66adgf13cg45e7g9a8dg544f74035642">乘风之势</content>
   <content contentuid="hd1b8ce10gfbd5g4c97g96dcg85ed9bc686a6">珊瑚染料</content>
   <content contentuid="hd1c04a83g7af1g4840g9a76gfd7ed946a7c3">染色装备</content>
+  <content contentuid="hd1d173a4g317fg5d71gaa5agca805781c904">&lt;font color="ebc808" size="30"&gt;史诗首领难度&lt;/font&gt;</content>
   <content contentuid="hd1d3b5b6gb70bg48f5g8628gc5c59d190abc">需要一个转换触媒。</content>
   <content contentuid="hd1dfb480gcbd6g446fg9b5cgf36d7d5044af">强化幽冥换位</content>
   <content contentuid="hd1efdb22gc5e1g4ea2g9b79g1e529f4449b3">骸骨爬虫的复仇</content>
@@ -6677,6 +6718,7 @@
   <content contentuid="hd357f1eag3d02g4dfdga9aag41a4326f4a71">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;当你施展占星师之杖时，获得野蛮施法直到你的下一个回合。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;威仪&lt;/font&gt;赋予+2%元素抗性(每点领袖)。&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;如果你已经有了这个效果：&lt;/font&gt;&lt;font color="ebc808" size="20" face="Averia Serif"&gt;威仪&lt;/font&gt;赋予+1%伤害(每点领袖)。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+12%损失的魔法护甲再生(最高50%)。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;4) &lt;/font&gt;+9%召唤物损失的生命值再生(最高50%)。&lt;/p&gt;</content>
   <content contentuid="hd35d5059g5f52g4e0bga56fg060dd005b427">葬火</content>
   <content contentuid="hd35f3e7fg9eeeg4e2dgaf09ged698edb1543">染色装备</content>
+  <content contentuid="hd361e51ag2eabg5964gbfa9g6b8fb4163e8a">&lt;font color="ebc808" size="30"&gt;掠夺者几率&lt;/font&gt;</content>
   <content contentuid="hd36bd5c2g7af0g42fag8d1bg106b02ff1068">灵骨护体</content>
   <content contentuid="hd372b3bbgebb2g45c6g9043ga8b9fec888ba">逃兵</content>
   <content contentuid="hd3784cd2g9dcfg433dg9a90g5195424ad11a">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1单手。&lt;/p&gt;</content>
@@ -6753,6 +6795,7 @@
   <content contentuid="hd574e838g1c36g45fagb5ebg56ffc86dfe49">数据调整</content>
   <content contentuid="hd59b8503gaddbg4a68g936bgb3b5bd63de0e">数据调整</content>
   <content contentuid="hd5b7bcf4gf6edg44e3gbcb7g9772c8ef7326">前置需求：1&lt;font color='e67f7f' size='20' face='Averia Serif'&gt;力&lt;/font&gt;。&lt;br&gt;完整飞升可获得：3&lt;font color='e67f7f' size='20' face='Averia Serif'&gt;力&lt;/font&gt;，2&lt;font color='beb3ff' size='20' face='Averia Serif'&gt;熵&lt;/font&gt;。</content>
+  <content contentuid="hd5b96f27gfa0cg54b0g91d7g57a7d97b29a1">&lt;font color="ebc808" size="20"&gt;天界使几率&lt;/font&gt;</content>
   <content contentuid="hd5ce50b0g36dfg4439gab9cg022c2c303a6e">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+1双手。&lt;/p&gt;</content>
   <content contentuid="hd5ceffd4gae7ag4f47gbdc1g60b086c386c8">击碎：物理 75%</content>
   <content contentuid="hd5d4fe28g09a1g4593g9567g84f384cff8a3">黑渊中心</content>
@@ -6879,6 +6922,7 @@
   <content contentuid="hd8f8f3a8g6f8cg45dbgae43g58e5df87d02f">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;秘源注能1：当你施展&lt;font color="ebc808" size="20" face="Averia Serif"&gt;秘术师&lt;/font&gt;时，释放石化的面容。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+7%伤害。&lt;/p&gt;</content>
   <content contentuid="hd902e4e7gefd8g4c88gb705g1ddabdacdb37">牛头怪</content>
   <content contentuid="hd9046ed7g5ae7g49bbg8e48ge113ace5c11f">抉择</content>
+  <content contentuid="hd90cfa3dge41cg5e3dg9c17g5104c6569584">&lt;font color="ebc808" size="20"&gt;史诗首领&lt;/font&gt;</content>
   <content contentuid="hd91ca34fg5104g4d8ag8ecag315cd1d265b9">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+1坚毅。&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;+2%最大生命值。&lt;/p&gt;</content>
   <content contentuid="hd920d6efgc107g4a0aga055g6bc788ac3db4">层级状态</content>
   <content contentuid="hd922880ag55e1g4f59g806dg6d94be5ab1e9">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1&lt;font color='beb3ff' size='20' face='Averia Serif'&gt;熵&lt;/font&gt;。&lt;/p&gt;</content>
@@ -6917,6 +6961,7 @@
   <content contentuid="hda2f44a4gb526g4b0ag92e9g4ba1cc6ef3e7">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1大气学派。&lt;/p&gt;</content>
   <content contentuid="hda309d1fg2edcg4f1bgadeegf80f81dbbf6e">当你从孔中强行取出符文，它会在你的手中猛烈爆炸——永远失去它。&lt;br&gt;&lt;br&gt;你感觉到了，在未来你需要在正确的地方才能成功取出符文。无论如何，如果你在将来发现有必要销毁它们，那就为爆炸做好准备。</content>
   <content contentuid="hda34f96agaa11g48a6g9f4eg5ce2912db205">&lt;font size='19'&gt;召唤一股酸蚀洪流，摧毁[3]度[2]长锥形范围内角色身上的[1]。&lt;br&gt;&lt;br&gt;&lt;font color='b823cb'&gt;脆弱III&lt;/font&gt; 消耗7重创：&lt;br&gt;目标更容易被施加重创或蹂躏，同时会因治疗受到伤害。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1: &lt;/font&gt;施法时+25%来自能力提供的伤害（+4%每点地卜学派）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要地卜学派5）：&lt;/font&gt;在你的回合结束前，对目标施加25%（+2.5%每点地卜学派）物理瓦解效果：被瓦解的目标在效果结束时，再次遭受到该效果期间受到的所有伤害百分比转化的物理伤害。&lt;br&gt;&lt;font color='46b195'&gt;3（需要地卜学派9）：&lt;/font&gt;重复施加基础效果，并全部转化为物理伤害。施加2个回合的腐蚀状态，恢复1SP。&lt;br&gt;&lt;font color='858580' size='18' face="Averia Serif"&gt;&lt;br&gt;最多可施加层级状态到第3级并减少抗性。查看你的日志以获得完整的描述。&lt;/font&gt;&lt;/font&gt;</content>
+  <content contentuid="hda3ac3a4g137eg5b5bgb81fg1a668ec83b23">&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;与「史诗敌人」选项相关的设置。&lt;br&gt;&lt;br&gt;仅在启用「史诗敌人」时生效。&lt;/font&gt;</content>
   <content contentuid="hda43760egcbf7g4a55gb547gea42dcba4b3a">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1大气学派。&lt;/p&gt;</content>
   <content contentuid="hda47f7bbg14d5g431bg9370g365892c50628">前置需求：1&lt;font color='73b3f2' size='20' face='Averia Serif'&gt;惯&lt;/font&gt;。&lt;br&gt;完整飞升可获得：3&lt;font color='73b3f2' size='20' face='Averia Serif'&gt;惯&lt;/font&gt;，1&lt;font color='c1a757' size='20' face='Averia Serif'&gt;命&lt;/font&gt;。</content>
   <content contentuid="hda48c29agd59eg4372g9009g81c571994f4b">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;当敌人使你激活&lt;font color="ebc808" size="20" face="Averia Serif"&gt;结界&lt;/font&gt;时，在敌人的附近召唤一个塑骨跳跃者。&lt;/p&gt;</content>
@@ -7037,6 +7082,7 @@
   <content contentuid="hde155ffbgc93ag4cbbg924agddfc02c63bb4">数据调整</content>
   <content contentuid="hde16f488g607dg403bg9e1fg1f56828d50dd">数据调整</content>
   <content contentuid="hde20e3e6g463eg43b4g957cge4ba49f810b4">&lt;font size='19'&gt;对目标角色射出一支神秘的箭矢，在[2]半径的范围内分裂并射向最多[3]个目标，对每个目标造成[1]。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1: &lt;/font&gt;施法时+5%命中率（+1%每点神射学派），+20%伤害（+4%每点神射学派）。&lt;br&gt;&lt;font color='46b195'&gt;2（需要神射学派5）：&lt;/font&gt;瞄准原目标周围3m范围内的随机目标，重复1次。&lt;br&gt;&lt;font color='46b195'&gt;3（需要神射学派9）：&lt;/font&gt;瞄准原目标周围3m范围内的随机目标，重复2次。&lt;br&gt; &lt;/font&gt;</content>
+  <content contentuid="hde317af3gc080g5acfgbf94g231c8ced505d">&lt;font color="ebc808" size="20"&gt;元素使几率&lt;/font&gt;</content>
   <content contentuid="hde479768g7d7bg4500gb55cgcdbdf55984b0">染色盾牌</content>
   <content contentuid="hde4b63d5gb9a1g439ag89ffg9ed96097f71e">这个装备需要至少一种非固有词条来杰作</content>
   <content contentuid="hde4ca673gece8g4eaega76dg0c62c78df762">数据调整</content>
@@ -7102,6 +7148,7 @@
   <content contentuid="hdfce8592gdf15g414cg8fb8g2a2d601e8251">+21点全抗性</content>
   <content contentuid="hdfcebc36g94d8g4dbegaa59gc7abb3096d9c">天使之蛋</content>
   <content contentuid="hdfd64d9cg7fe1g4026gb953g3039b9a0803c">数据调整</content>
+  <content contentuid="hdfe86ab6gcc19g52a9ga87cg81d86e4ac579">&lt;font color="ebc808" size="20"&gt;史诗首领难度（非首领）&lt;/font&gt;</content>
   <content contentuid="hdfe8ad38g85b0g4e6ag90fbg2cfc7acf136b">下一个施放的法术将被注能2点秘源点数，如果可以的话。</content>
   <content contentuid="hdfec5278g57d5g4812g92edgbc9e18f78cfa">赏金猎人</content>
   <content contentuid="hdff216c9g8ec1g4206g8f85gd40d4f91d310">召唤被诅咒的宿主</content>
@@ -7298,10 +7345,12 @@
   <content contentuid="he58686ecgd550g4a9ag8754gb2157a15fe15">数据调整</content>
   <content contentuid="he5907b11g20f0g4a33g9a4cgbc9a30f586ef">染色装备</content>
   <content contentuid="he592f137gf38fg4efdgad1eg286e3e81e982">抚慰寒波</content>
+  <content contentuid="he5934365g9b1ag59abg8bd8g7b7633d4fe84">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 启用「史诗敌人」设置时，角色获得「天界使」关键词的几率。&lt;/p&gt;</content>
   <content contentuid="he5a05bcag9476g4526ga170gb2e7807248e1">强化刀扇</content>
   <content contentuid="he5ace34bgfb8dg4ef6g9bd0g2b0c4586c141">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1大气学派。&lt;/p&gt;</content>
   <content contentuid="he5af6943g93d5g4a16g933dgc1ac170cb766">数据调整</content>
   <content contentuid="he5bf7699g5837g4e80ga7f3gf3c72cf581fe">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;秘源注能1：当一名队友死亡时，&lt;font color="ebc808" size="20" face="Averia Serif"&gt;天界使&lt;/font&gt;可以被施展：在你的位置复活倒下的角色并恢复50%最大生命值，你受到7层重创和蹂躏。&lt;/p&gt;</content>
+  <content contentuid="he5c3fc87g5fcdg5e3cg9875ge7d8c116ab44">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 普通敌人从「史诗首领」设置中获得关键词触发器或变体的几率倍率。&lt;br&gt;&lt;br&gt;设为0可使普通敌人不获得任何「史诗首领」增益（普通敌人永远不会获得神器威能）。&lt;/p&gt;</content>
   <content contentuid="he5da890dg4e22g4498gbaa8gf008d956ff0d">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt; 你的&lt;font color="ebc808" size="20" face="Averia Serif"&gt;天界使&lt;/font&gt;反应动作使你的&lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt;剩余冷却时间减少1回合&lt;/p&gt;</content>
   <content contentuid="he5dde369g4779g4c8ag8957g7e0f84cfed9f">:&lt;font size="17"&gt;每轮+1无AP花费的秘术师反应动作。&lt;br&gt;秘术师反应动作立即造成75%基础结算伤害&lt;/font&gt;</content>
   <content contentuid="he5e0ff2bg117fg42ffg83aagc14a42b6455d">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+20%投入的体质。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+20%投入的力量。&lt;/p&gt;</content>
@@ -7484,6 +7533,7 @@
   <content contentuid="heb46c61bg5469g40dbgbbfdg733913f37e20">典范</content>
   <content contentuid="heb73df2dg0940g47d1g81b2gddbe12faaf4b">&lt;font size='19'&gt;将目标位置[1]半径范围内的水面和血液表面变为油，并使敌人减速。&lt;br&gt;&lt;br&gt;&lt;font color='c80030'&gt;减速III&lt;/font&gt;消耗7蹂躏：&lt;br&gt;减少目标的移动和AP恢复能力。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font color='46b195'&gt;秘源注能：&lt;/font&gt;&lt;font size='17'&gt;&lt;br&gt;&lt;font color='46b195'&gt;1：&lt;/font&gt;对自己施加3回合毒性肌肤。&lt;br&gt;&lt;font color='46b195'&gt;2（需要地卜学派5）：&lt;/font&gt;获得减速免疫。对目标半径范围内的敌人2回合施加虚弱III。&lt;br&gt;&lt;font color='858580' size='18' face="Averia Serif"&gt;&lt;br&gt;最多可施加层级状态到第3级并减少抗性。查看你的日志以获得完整的描述。&lt;/font&gt;&lt;/font&gt;</content>
   <content contentuid="heb757233g99e3g4dd4gbe84gf21e5036ba65">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt; »&lt;/font&gt;+2 体质。&lt;br&gt;&lt;font color='cb9780'&gt; »&lt;/font&gt;+0.7%被重创和蹂躏阈值&lt;br&gt;&lt;br&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;并且，你可以选择：&lt;/font&gt;&lt;br&gt;&lt;font color='ebc808' size='21'&gt;1) &lt;/font&gt;+7%闪避率。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;2) &lt;/font&gt;+0.8移动速度。&lt;br&gt;&lt;font color='ebc808' size='21'&gt;3) &lt;/font&gt;+6%最大物理护甲。&lt;/p&gt;</content>
+  <content contentuid="heb780199gd2ebg548cg86d3g1c7f97b093ca">造成的伤害取决于你的武器伤害数值。</content>
   <content contentuid="heb7a8668g5c37g4f4fg8144g8e3662a01437">&lt;p align="left"&gt;&lt;font color="a8a8a8" size="21" face="Averia Serif"&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt;当&lt;font color="ebc808" size="20" face="Averia Serif"&gt;缓滞&lt;/font&gt;激活时，移除你身上所有I和II级异常状态。&lt;/p&gt;</content>
   <content contentuid="heb7c96abg7d24g4aadga213gb3b9c92dad1c">击碎：物理50%</content>
   <content contentuid="heba3f14cg04f6g58e9g8761gfb6921683141">这个看似无害的瓶子会在[2]半径内造成[1]伤害。</content>
@@ -7564,9 +7614,11 @@
   <content contentuid="hedfaac69gb04dg4d5ega7c1g4f656220d00c">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1&lt;font color='c1a757' size='20' face='Averia Serif'&gt;命&lt;/font&gt;。&lt;/p&gt;</content>
   <content contentuid="hee08a6ddg4254g40a4g8282g922424ef5619">校规</content>
   <content contentuid="hee114a23g5f22g474bg9d13gb6f19229e29b">染色护甲</content>
+  <content contentuid="hee1df5e7ga6e3g54dfg9f99g518a254a1ece">&lt;font color="ebc808" size="30"&gt;普通敌人几率倍率&lt;/font&gt;</content>
   <content contentuid="hee28e27eg1dcdg4a94g98ebg6c42db409c12">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+1坚毅。&lt;/p&gt;</content>
   <content contentuid="hee53aa1fg7473g4d51gbcacg0ea90a72f02c">你用攻击和法术打到的目标，-10%冰霜抗性，直到你的回合结束</content>
   <content contentuid="hee5a2ac8g3522g4e4cgb454g886d0de02450">数据调整</content>
+  <content contentuid="hee5f1b5egf4beg587dgaf04g92651352f7c1">&lt;p align="left"&gt;&lt;font color="cb9780"&gt;»&lt;/font&gt; 普通敌人从「史诗首领」设置中获得关键词触发器或变体的几率倍率。&lt;br&gt;&lt;br&gt;设为0可使普通敌人不获得任何「史诗首领」增益（普通敌人永远不会获得神器威能）。&lt;/p&gt;</content>
   <content contentuid="hee6449f3g94b9g4ef3g8a2eg48329c22a9f5">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;每轮一次，当你激活冷却中的&lt;font color="ebc808" size="20" face="Averia Serif"&gt;纯净&lt;/font&gt;时，会转而减少其1轮冷却。&lt;/p&gt;</content>
   <content contentuid="hee767becgbb00g4f8agb482ga53fa29b5262">数据调整</content>
   <content contentuid="heea3be02g7cf1g4bd0g98c5gb4e4b51702d0">&lt;p align='left'&gt;&lt;font color='a8a8a8' size='21' face='Averia Serif'&gt;再次点击该节点进行分配，获得：&lt;/font&gt;&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+13%伤害。&lt;br&gt;&lt;font color='cb9780'&gt;»&lt;/font&gt;+0.6移动速度。&lt;/p&gt;</content>
@@ -7981,6 +8033,7 @@
   <content contentuid="hfae1d443g9dadg49f1gb917g20288382b12a">元素使：x4</content>
   <content contentuid="hfaeb7d87g3ac5g43e7g9ca7gec58582e39b7">染色武器</content>
   <content contentuid="hfaed57fag1e6dg48e8gb0a0gf9ed40213705">&lt;font color="ebc808" size="30"&gt;符合游戏设定的秘源再生&lt;/font&gt;</content>
+  <content contentuid="hfaf173dcg68c9g5728g9e7dgf364b8cc6cd5">&lt;font color="ebc808" size="20"&gt;杂项增益几率&lt;/font&gt;</content>
   <content contentuid="hfaf88016gcedag4f2cgbbffg762cd7064a7c">狂暴</content>
   <content contentuid="hfaf97fdbgbad2g40aag9d08g890521d1f31a">这个角色可以又1次再生秘源。&lt;br&gt;当拥有最大秘源点数时，暂停再生。</content>
   <content contentuid="hfb009de5g5552g49b2g8d31g80ca64be659e">&lt;p align="center"&gt;&lt;font color="ebc808" size="22" face="Averia Serif"&gt;— 先天天赋 —&lt;/font&gt;&lt;/p&gt;[1]使你获得[2]%暴击几率和[3]%暴击系数。</content>

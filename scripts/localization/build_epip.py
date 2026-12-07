@@ -29,6 +29,7 @@ MODULE = Path("Mods", FOLDER)
 LOCALIZATION = Path("Public", FOLDER, "Localization")
 CATALOG = UNPACKED / ".epip-catalog.json"
 TRANSLATIONS = Path(__file__).with_name("epip.json")
+EPIP_CORE_TRANSLATIONS = Path(__file__).with_name("epip_core.json")
 FIELDS = ("DisplayName", "Description", "StatsDescription", "ExtraDescription", "OnUseDescription")
 # The original story references these keys without shipping their localization tables.
 CRAFT_MESSAGES = {
@@ -135,6 +136,26 @@ def build(catalog_only=False):
             raise ValueError(f"Conflicting translation: {key}")
         if path is not None:
             tables[path][key] = (text, handle)
+
+    # Integrate EpipEncounters core LSB translations (Greatforge AddSockets, EpicEnemies ModSettings, PIP_META skills)
+    epip_core = json.loads(EPIP_CORE_TRANSLATIONS.read_text(encoding="utf-8")) if EPIP_CORE_TRANSLATIONS.is_file() else {}
+    for entry in epip_core.get("lsb", []):
+        key, english, text = entry["key"], entry["en"], entry["zh"]
+        if not text:
+            continue
+        if TAG.findall(english) != TAG.findall(text):
+            raise ValueError(f"Tag mismatch in epip_core.json LSB entry: {key}")
+        src_file = entry["file"]
+        if "/Localization/Stats/" in src_file:
+            lsb_path = LOCALIZATION / "Stats" / Path(src_file).name
+        else:
+            lsb_path = MODULE / "Localization" / Path(src_file).name
+        handle = "h" + str(uuid5(ADDON_ID, f"{lsb_path.name}/{key}")).replace("-", "g")
+        previous = localized.setdefault(handle, text)
+        if previous != text:
+            raise ValueError(f"Conflicting epip_core translation: {key}")
+        tables[lsb_path][key] = (text, handle)
+
     # Collect upstream Core LSB handles for overridden keys (e.g. artifact power statuses & HEALING)
     core_handles = {}
     core_dir = UNPACKED / CORE
@@ -181,6 +202,19 @@ def build(catalog_only=False):
         MODULE / "Localization/Chinese/chinese.xml": xml_bytes(xml),
         MODULE / "Story/RawFiles/Lua/Translations.lua": ("return " + lua_literal(lua_data) + "\n").encode("utf-8"),
     }
+    epip_json_entries = epip_core.get("epip_json", {})
+    if epip_json_entries:
+        epip_payload = {
+            "FileFormatVersion": 0,
+            "ModTable": "EpipEncounters",
+            "TranslatedStrings": {
+                h: {"TranslatedText": t}
+                for h, t in sorted(epip_json_entries.items())
+            },
+        }
+        epip_bytes = (json.dumps(epip_payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        files[MODULE / "Localization/Epip/Simplified Chinese/EpipEncounters.json"] = epip_bytes
+        files[MODULE / "Localization/Epip/Chinese/EpipEncounters.json"] = epip_bytes
     for path, entries in tables.items():
         files[path] = keyed_lsb(entries)
     for path, data in files.items():

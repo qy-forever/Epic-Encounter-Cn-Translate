@@ -1,5 +1,11 @@
 local strings = Ext.Require("Translations.lua")
+local okEpipReq, epipStrings = pcall(Ext.Require, "EpipTranslations.lua")
+if not okEpipReq or type(epipStrings) ~= "table" then
+    epipStrings = {}
+end
+
 local LANG_HANDLE = "h4cc1fe18g1dbfg485fga6dfg0812ebb0bf71"
+local EPIP_SC_JSON = "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Epip/Simplified Chinese/EpipEncounters.json"
 
 local function getTranslated(handle, fallback)
     if not handle or handle == "" then return fallback or "" end
@@ -68,8 +74,80 @@ local function syncStatuses()
     end
 end
 
+local function applyEpipTranslations()
+    if getTranslated(LANG_HANDLE, "") == "" then return end
+    if not epipStrings.epip_json then return end
+
+    local epip = Mods and Mods.EpipEncounters
+    local textLib = epip and epip.Text
+    local curLang = nil
+    if textLib and textLib.GetCurrentLanguage then
+        local okLang, lang = pcall(textLib.GetCurrentLanguage)
+        if okLang and type(lang) == "string" and lang ~= "" then
+            curLang = lang
+        end
+    end
+    if curLang and curLang ~= "Chinese" and curLang ~= "Simplified Chinese" then
+        return
+    end
+    local targetLang = curLang or "Chinese"
+
+    if textLib and targetLang == "Chinese" and textLib.LoadLocalization then
+        pcall(textLib.LoadLocalization, "Chinese", EPIP_SC_JSON)
+    end
+
+    for handle, cnText in pairs(epipStrings.epip_json) do
+        if type(cnText) == "string" and cnText ~= "" then
+            if textLib and textLib.SetTranslatedStringTranslation then
+                pcall(textLib.SetTranslatedStringTranslation, handle, targetLang, cnText)
+            end
+            if Ext and Ext.L10N then
+                if Ext.L10N.CreateTranslatedStringHandle then
+                    pcall(Ext.L10N.CreateTranslatedStringHandle, handle, cnText)
+                end
+                if Ext.L10N.CreateTranslatedString then
+                    pcall(Ext.L10N.CreateTranslatedString, handle, cnText)
+                end
+            end
+        end
+    end
+
+    if epipStrings.epip_string_keys and Ext and Ext.L10N then
+        for key, handle in pairs(epipStrings.epip_string_keys) do
+            local cnText = epipStrings.epip_json[handle]
+            if cnText and cnText ~= "" then
+                if Ext.L10N.CreateTranslatedStringKey then
+                    pcall(Ext.L10N.CreateTranslatedStringKey, key, handle)
+                end
+                if Ext.L10N.CreateTranslatedString then
+                    pcall(Ext.L10N.CreateTranslatedString, key, cnText)
+                end
+            end
+        end
+    end
+end
+
+local function applyCoreOsiUI()
+    if getTranslated(LANG_HANDLE, "") == "" then return end
+    if not epipStrings.core_osi_ui then return end
+    if not (Osi and Osi.PROC_AMER_GEN_TSK_Add) then return end
+    for key, cnText in pairs(epipStrings.core_osi_ui) do
+        if type(cnText) == "string" and cnText ~= "" then
+            pcall(Osi.PROC_AMER_GEN_TSK_Add, "EN", key, cnText)
+        end
+    end
+end
+
 Ext.RegisterListener("StatsLoaded", syncStatuses)
+
+local osiHooksRegistered = false
 Ext.RegisterListener("SessionLoaded", function()
     if getTranslated(LANG_HANDLE, "") == "" then return end
     syncStatuses()
+    applyEpipTranslations()
+    if not osiHooksRegistered and Ext.Osiris and Ext.Osiris.RegisterListener then
+        pcall(Ext.Osiris.RegisterListener, "GameStarted", 2, "after", applyCoreOsiUI)
+        pcall(Ext.Osiris.RegisterListener, "SavegameLoaded", 4, "after", applyCoreOsiUI)
+        osiHooksRegistered = true
+    end
 end)

@@ -1,0 +1,509 @@
+{
+  "lsb": [
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_Greatforge_AddSockets_InvalidSelection2Sockets",
+      "en": "This item has already gone through 2 hydraullic drilling sessions. Attempting to perforate it any further might cause its atomic structure to collapse.",
+      "zh": "这件装备已经历过2次液压钻孔。继续强行穿孔可能会导致其内部结构崩塌。"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_Greatforge_AddSockets_InvalidSelection3Sockets",
+      "en": "This item has already gone through 3 hydraullic drilling sessions. Attempting to perforate it any further might cause its atomic structure to collapse.",
+      "zh": "这件装备已经历过3次液压钻孔。继续强行穿孔可能会导致其内部结构崩塌。"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_Greatforge_Desc_AddSockets",
+      "en": "<p align=\"left\">Apply liquid pressure onto an item to create fissures within it suitable for inserting runes.<br><br>An item may have a maximum of 3 rune sockets, except single-handed weaponry, which can only hold 2 sockets.</p>",
+      "zh": "<p align=\"left\">向装备施加液压，使其表面形成可用于镶嵌符文的孔槽。<br><br>每件装备最多可拥有3个符文槽位，单手武器最多只能拥有2个槽位。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_Greatforge_Title_AddSockets",
+      "en": "<font color=\"ebc808\" size=\"30\">Drill Sockets</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">钻取槽位</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Celestial_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Celestial keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「天界使」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Celestial_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Celestial Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">天界使几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Celestial_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Celestial Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">天界使几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Centurion_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Centurion keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「百夫长」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Centurion_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Centurion Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">百夫长几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Centurion_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Centurion Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">百夫长几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Elementalist_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Elementalist keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「元素使」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Elementalist_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Elementalist Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">元素使几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Elementalist_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Elementalist Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">元素使几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Other_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining miscellaneous powers if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得杂项威能的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Other_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Misc Boons Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">杂项增益几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Other_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Misc Boons Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">杂项增益几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Predator_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Predator keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「掠夺者」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Predator_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Predator Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">掠夺者几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Predator_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Predator Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">掠夺者几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Purity_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Purity keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「纯净」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Purity_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Purity Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">纯净几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Purity_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Purity Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">纯净几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_ViolentStrikes_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Violent Strikes keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「爆裂攻击」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_ViolentStrikes_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Violent Strikes Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">爆裂攻击几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_ViolentStrikes_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Violent Strikes Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">爆裂攻击几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_VitalityVoid_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Vitality Void keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「生命虚空」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_VitalityVoid_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Vitality Void Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">生命虚空几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_VitalityVoid_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Vitality Void Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">生命虚空几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Ward_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Chance of a character gaining the Ward keyword if the Epic Enemies setting is enabled.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用「史诗敌人」设置时，角色获得「结界」关键词的几率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Ward_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Ward Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">结界几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_Chances_Ward_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Ward Chance</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">结界几率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_EpicBossesChanceMultiplierNormies_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Multiplier for the chance of regular enemies gaining a keyword activator and/or mutator from the Epic Bosses setting.<br><br>Set to 0 to effectively exclude normal enemies from gaining any benefits from the Epic Bosses setting (normal enemies never get Artifact powers).</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 普通敌人从「史诗首领」设置中获得关键词触发器或变体的几率倍率。<br><br>设为0可使普通敌人不获得任何「史诗首领」增益（普通敌人永远不会获得神器威能）。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_EpicBossesChanceMultiplierNormies_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Normal Enemy Chance Multiplier</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">普通敌人几率倍率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_EpicBossesChanceMultiplierNormies_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Normal Enemy Chance Multiplier</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">普通敌人几率倍率</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_EpicEnemies_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> If enabled, enemy characters will gain a randomized assortment of Ascension perks (and Artifact powers, if they're a boss) in combat.<br><br>Characters affected by this setting also gain 2 free generic reaction charges, have their Predator reaction range extended to 10m (unless higher), and perform Elementalist reactions without receiving self-damage.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 启用后，敌方角色在战斗中会随机获得一系列飞升专长（若为首领，还会获得神器威能）。<br><br>受此设置影响的角色还将获得2点免费通用反应动作充能，「掠夺者」反应动作范围延长至10m（若原范围更高则保留），且发动「元素使」反应动作时不会受到反噬伤害。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_EpicEnemies_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Epic Enemies (DEPRECATED)</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">史诗敌人（已弃用）</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_EpicEnemies_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Epic Enemies (DEPRECATED)</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">史诗敌人（已弃用）</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_NoSelection_Desc",
+      "en": "<font color=\"a8a8a8\" size=\"21\" face=\"Averia Serif\">Settings related to the Epic Enemies option.<br><br>These only have an effect if Epic Enemies is enabled.</font>",
+      "zh": "<font color=\"a8a8a8\" size=\"21\" face=\"Averia Serif\">与「史诗敌人」选项相关的设置。<br><br>仅在启用「史诗敌人」时生效。</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_NoSelection_FrameTitle",
+      "en": "",
+      "zh": ""
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_EpicEnemies_NoSelection_Title",
+      "en": "<font color=\"ebc808\" size=\"30\">Epic Enemies</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">史诗敌人</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBossesChanceMultiplierNormies_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Multiplier for the chance of regular enemies gaining a keyword activator and/or mutator from the Epic Bosses setting.<br><br>Set to 0 to effectively exclude normal enemies from gaining any benefits from the Epic Bosses setting (normal enemies never get Artifact powers).</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 普通敌人从「史诗首领」设置中获得关键词触发器或变体的几率倍率。<br><br>设为0可使普通敌人不获得任何「史诗首领」增益（普通敌人永远不会获得神器威能）。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBossesChanceMultiplierNormies_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Epic Bosses Difficulty (Non-bosses)</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">史诗首领难度（非首领）</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBossesChanceMultiplierNormies_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Epic Bosses Difficulty (Non-bosses)</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">史诗首领难度（非首领）</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBossesChanceMultiplier_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font> Multiplier for the chance of a boss gaining a keyword activator and/or mutator from the Epic Bosses setting.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font> 首领从「史诗首领」设置中获得关键词触发器或变体的几率倍率。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBossesChanceMultiplier_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Epic Bosses Difficulty</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">史诗首领难度</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBossesChanceMultiplier_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Epic Bosses Difficulty</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">史诗首领难度</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBosses_Desc",
+      "en": "<p align=\"left\"><font color=\"cb9780\">»</font>DEPRECATED! Please use the vanilla settings menu to access this feature instead.</p>",
+      "zh": "<p align=\"left\"><font color=\"cb9780\">»</font>已弃用！请改用原版设置菜单访问此功能。</p>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBosses_DescTitle",
+      "en": "<font color=\"ebc808\" size=\"30\">Epic Bosses</font>",
+      "zh": "<font color=\"ebc808\" size=\"30\">史诗首领</font>"
+    },
+    {
+      "file": "Mods/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Miscellaneous.lsb",
+      "key": "AMER_UI_ModSettings_Global_EpicBosses_FrameTitle",
+      "en": "<font color=\"ebc808\" size=\"20\">Epic Bosses</font>",
+      "zh": "<font color=\"ebc808\" size=\"20\">史诗首领</font>"
+    },
+    {
+      "file": "Public/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Stats/Projectile_StatsDescription.lsb",
+      "key": "Projectile_ArrowSpray_StatsDescription",
+      "en": "Damage dealt depends on your weapon's damage rating.",
+      "zh": "造成的伤害取决于你的武器伤害数值。"
+    },
+    {
+      "file": "Public/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Stats/Target_Description.lsb",
+      "key": "Target_PIP_META_Resistances_Description",
+      "en": "<font size='19'>Check the resistances of a character.</font>",
+      "zh": "<font size='19'>查看一名角色的各项抗性。</font>"
+    },
+    {
+      "file": "Public/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Stats/Target_Description.lsb",
+      "key": "Target_PIP_META_SP_Description",
+      "en": "<font size='19'>Check the current Source Points of a character.</font>",
+      "zh": "<font size='19'>查看一名角色当前的秘源点数。</font>"
+    },
+    {
+      "file": "Public/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Stats/Target_DisplayName.lsb",
+      "key": "Target_PIP_META_Resistances_DisplayName",
+      "en": "Check Resistances",
+      "zh": "查看抗性"
+    },
+    {
+      "file": "Public/EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356/Localization/Stats/Target_DisplayName.lsb",
+      "key": "Target_PIP_META_SP_DisplayName",
+      "en": "Check Source Points",
+      "zh": "查看秘源点数"
+    }
+  ],
+  "epip_json": {
+    "h0095bd8ag2e26g4cc3gb6e0gb86d38e65b3a": "反应动作剩余充能：%s",
+    "h04e67320g1c67g41c8g860dg178b4d512d29": "轮",
+    "h081c501bg1799g4484g805cg32d128aa0f90": "%s：雌鹿",
+    "h0f95f877gfddfg459eg8113geb4dd8f316a8": "%s：老虎",
+    "h11cf3af7gc893g4c8cga65cg2413ab490b6e": "施加恐惧时触发",
+    "h136f12f3g44abg4ff1gb98dg881a8ba70ba1": "%s：苍蝇",
+    "h13bbc4f0g191dg485eg990agd6f5ec58c4d7": "自定义其他各类界面与小组件。",
+    "h14e4e4e2gbfe2g49ecg8854g6271530bf5be": "%s：隼",
+    "h158030fbg06bbg41a2gb3c2g12aa909a883d": "%s：狮鹫",
+    "h167a1cdfg859fg4c05gab86g1acf11a9e62b": "丰厚奖励",
+    "h17e23748gdcb0g4555g817bga83ec3f3176d": "常规镜头",
+    "h1b930e38g1f4bg430bgb9f9g368f666c6db5": "%s：卫兵",
+    "h1c9e3b7dga5f2g4d18g8e7cgf2a6d4c1b9e3": "反应动作充能",
+    "h1f1e612cg81e7g42f9g9f0dge68da29d7901": "%s：捍卫者",
+    "h206d69a7g9033g4ba9gb553g806e279da47b": "橙色",
+    "h210cf852gf864g4c7dgb1f8gcec415573b8b": "掠夺者变体",
+    "h22488442gbbbcg41efga8e2g3ae781f53b9e": "微型首领",
+    "h280fc43cgcdfag4a57g83a5gfecd9e6d376c": "单次造成超过总生命值20%的伤害后触发",
+    "h28960efcg10f7g4482g8563gd91ee9bffe89": "生命虚空触发器",
+    "h2b630d44gbb94g4336g8124gf510cedcb449": "施加脆弱III时触发",
+    "h2d7f4a9egb1c8g4e47g9a6dgc3f8e1b5d2a7": "秘源再生/注能",
+    "h2e0dd640gb3b8g4eb2ga012gb9e60601636a": "自动掷骰加值",
+    "h2f769914gfc48g478bg8334g1658c61893a2": "%s：弓箭手",
+    "h2f961697gc8bcg40a0ga032g2bba5e498778": "每层提供+10%来自能力的伤害",
+    "h3158d4d2ga92ag4d54gab02g7b3c80050494": "每次命中15%几率触发",
+    "h319a6617geab6g42efg943dgf6086e1f4b5f": "右键点击装备并选择「提取符文」，即可如同在伟大锻炉中一样回收符文。",
+    "h33316445g8084g4ddbga2c7g81d73403f66d": "施法者敏捷",
+    "h334fa434gca71g4723g864bg55c79e5f08b4": "角度值 %s",
+    "h36275f5ag2a80g4f6dgb19dg79184fc09839": "施放地卜学派或烈火学派技能时触发",
+    "h37258013g671cg4548g89ebgcd7c144ce710": "吸附至快捷栏",
+    "h37831f03g8ba1g473agb7f7g8118315cb64a": "百夫长触发器",
+    "h3793ded0g7ef1g4f73ga0a8g2f2b9bb05727": "回合提示",
+    "h37a8a223g5123g4baeg9459g9273671626b0": "已从属性附加 %s%d。",
+    "h37e691e4g9d5eg4a14g8e9agd76a02fb955f": "必出神器",
+    "h37eee33bgb5bdg4ea2g89c7g3553daef3a14": "高难任务奖励",
+    "h3a1d4228ga393g44d8g8588ga5a2d81ca956": "秘源注能",
+    "h3a1fa582g7217g4722gbcc5gc835c482d94a": "<p align=\"left\">在物品上刻下名字，以彰显你与它之间的特殊羁绊。<br><font color=\"a8a8a8\" size=\"21\" face=\"Averia Serif\">纯外观效果。</font></p>",
+    "h3a8d17fdg5b5fg4014g87f2g1d110bb7a4f2": "小首领",
+    "h3b085ee9g7e53g4d41gb55fg7c035b5a44d1": "《史诗遭遇2》（EE2）专属设置。",
+    "h3b641590gbf77g4000g83b2gbe2ecedb6219": "自定义镜头俯仰角、缩放距离与镜头行为。",
+    "h3cc80872g92d7g4428gb272gdb1c7f86c255": "%s：蝎狮",
+    "h3de98ca0gc819g459ag8d96g60f9c0950790": "施加石化时触发",
+    "h3e8e86e9g661eg4a3dga574ged9d4b424610": "Epip",
+    "h3f4e1c2bgf4edg4b8bg9f5fg2d3e1e2f6b2a": "秘源注能已清除",
+    "h3f5d8c2agb9e1g4a74g8d3bgf7c2e5a4b8d1": "AP保留",
+    "h40ce8995g1bbeg40d6gb009g3c9e8a9c7b38": "战利品：%s",
+    "h4129a99egbc81g4f46g836eg187fc4e03a73": "巨型首领",
+    "h415eaa70gb07fg4759g9ee8gdf426115da3f": "每消耗1点秘源时触发",
+    "h43088c55g78c4g4cadg90ceg15b4b979274f": "自定义快捷栏及相关小组件。",
+    "h44b68871gd69eg4326gb38ag7f21c34ef0a4": "繁荣触发器",
+    "h4560bb6bg439eg43f8g9db8gebfcaa3c008c": "天界使触发器",
+    "h470d8e3eg7fcfg4136g8f86g8c6813a3e43d": "设置玩家角色掷骰请求时自动附加的数值加值。仅对单个角色的掷骰请求生效，不影响GM掷骰。",
+    "h48374cacg3393g41d0g8a75gfc04db881e13": "塑骨摧毁者",
+    "h4843a923ga322g4e29gacd6g816fe5c8d9d5": "自定义 Epip 各项功能的快捷键绑定。",
+    "h48e0051bg2cc7g4ef2gbea8gbe8152ee6413": "Team Pinewood",
+    "h4e8c6b2dga9f1g4735g8c2egb4d7f1e3a5c8": "生命偷取",
+    "h4febc429g2bf4g4307g9a87g358cdeb603ea": "%s：隼",
+    "h4ffcae73g362bg484bgadfege805c6835061": "触发爆裂攻击时同时触发生命虚空",
+    "h53d36548g5ce7g460cg8a6fgffe81bdc7cf0": "必出千变装备",
+    "h55e06232g49d9g42aegbe39g422c9cfa234d": "神器几率：%s%%",
+    "h57bd9a78g6f13g42d0gb379g1983838f129d": "极难任务奖励",
+    "h58d447e9gf7e7g4299gbae7gbc1c9e70adda": "显示状态",
+    "h590e55ddgad50g43bfga1f2g1049cb7ac792": "AP降至0时触发",
+    "h5c2d8e4agb7f3g4926g8a1dg3f6e9c2b4d5a": "反弹伤害",
+    "h5fa98726g2c12g453fg80afg6d315b23be7c": "%s 失去了状态：%s",
+    "h61bd66f1g96dag4036gb7deg2a0944c69d5b": "达到2层及以上时触发爆裂攻击",
+    "h61c8dac4ge489g4a0dga7e6gd42e7c0f8ddb": "%s：钥匙",
+    "h62429127g04c8g406fga3cag4a440c430c2f": "%s 获得了状态：%s",
+    "h625ba67fg0f0eg42e2g8250gd9578153f662": "施加目眩时触发",
+    "h63ae98ebg0fcbg49fbg877dg957622cdf46c": "%s：隼",
+    "h66c830b8geefbg42afgb501g0942d3a13036": "<font color='ebc808' size='30'>铭刻</font>",
+    "h68096433g8e54g4a81g9894g4be5096d2cdc": "功能未启用",
+    "h68a2c359g6d13g4c26g8cf9g4e50f2e815e6": "小首领",
+    "h68c538dbgf229g40b5ga826gb23b92c4f5c7": "秘源注能：",
+    "h6b8490dcg409dg47c7gb49bg76989ace163f": "左键拾取，右键作为货物拾取。",
+    "h6b97d443g4ae2g45f1gac2dgaecddd543ca1": "施加石化或灼烧时触发",
+    "h6d73a6cbg2e37g406dg8059gf047e7bcbaf1": "秘源注能：%s",
+    "h6dadd464g7e6eg4f1fg9ddagd165c29bc648": "%s：死亡",
+    "h6f017814g60ffg42cag980ag754cf8a028f4": "千变装备几率：%s%%",
+    "h6f1fb76dgb892g44a3gb6ffge807500fd288": "小型首领",
+    "h6f3a9d1bg8c7eg4b52ga9d3ge7c1f4b2a8d6": "暴击与闪避",
+    "h6f4a5e88g9ac4g4d9dg9788g6f16cc3f7a82": "自定义提示与通知消息。",
+    "h71b98ee8ga15cg4cabgab1eg78d809fb0bda": "%s：雌鹿",
+    "h757b89dbg52a1g401cgb040gc6a0489ac60b": "会破坏装备属性，且伟大锻炉本身已提供装备升级功能，因此无需此选项。",
+    "h75a36550gb2b4g454eg8e2cg946b4a037fa3": "繁荣变体",
+    "h775b02a6gb863g4905g8236gb25783da02b0": "基于属性",
+    "h78c3cb94g6af7g4cd4g822agafb87add26be": "将装备拖放到伟大锻炉槽位中即可进行处理。",
+    "h7a4b9e2fg1d6cg4895ga2f7gd5e3c8b1a4f9": "通用/脚本日志",
+    "h7af499c7g872ag4c68gaf53g67561291f807": "拉远视角角度",
+    "h7b9e3a1cg2f4dg4c8egad7bg6e5f4c3b2a19": "地表伤害",
+    "h7bd0bfa2g0555g41e1gbb63gc57e456c3513": "敏捷的AP恢复效果同样适用于法术",
+    "h7cd46932ga606g4d18g99dcg3545b9770930": "极难任务奖励",
+    "h7eef9e20g4f25g463egbaa7gbbd250b554c8": "爆裂攻击变体",
+    "h7fda32ffg167cg43e5gad2dg8672bc83a0ba": "控制战斗中每次新回合开始时，是否在底部生命条旁显示提示条。",
+    "h8a409ad5gfe18g4736g9f65gfbb6ce1f8513": "手柄镜头",
+    "h8b644327gb5dag4a16ga237g8208c5db6f32": "%s<br>右键将全部物品作为货物拾取。",
+    "h8c210f40gc030g4895g8015gc60256ccc7d8": "目标重创或蹂躏达到7层时触发",
+    "h8f6b67aaga9fag4c62gbd92g0f4d43fd8855": "打开飞升与伟大锻炉界面时，隐藏快捷栏和小地图。",
+    "h951a2633ge5d9g4452g8b7bg87c66176f938": "元素使触发器",
+    "h96b347e8g8044g4f64ga0f5gad88b6e6f204": "%s：征服者",
+    "h96ccf541g6010g4649g8365gc4c6ec771ba8": "%s：奥术师",
+    "h96ed79f6gc2cdg4355g83bcg8bca076dc98c": "自定义各类与界面无关的便利性功能。",
+    "h97e3c6feg4307g498cgb694gbfaa21a51800": "触发掠夺者或脆弱III时触发",
+    "h9803bbbcg2bfbg4a05gb06bgc995e48590f6": "若目标正在流血则施加出血",
+    "h98db5bdfgc091g4214gbea8g9c637abe8464": "%s：海怪",
+    "h9d1f7a3egc5b2g4e81gb3f6g2a7c4e8d9b1f": "治疗",
+    "h9dae206fg1544g488agbbcdg173edc63773a": "战术镜头",
+    "ha02014dfg8648g443agb83agf6fbe7a05e1c": "启用后，战斗日志中对比度偏低的关键词颜色会自动调亮以提升可读性。<br>影响魔法护甲恢复、地卜学派/死灵学派/召唤学派技能，以及敌人与暴击文本颜色。",
+    "ha16ffc0agfb05g4dbeg8bbbg0a1696de3c31": "百夫长变体",
+    "ha278dabdg5febg46f4gbb76g82435dd2883a": "已消耗 %s 金币完成拆解。",
+    "ha29d7114g7e3ag4ff3g9297g11f7159c2255": "终极首领",
+    "ha388e4dfg01b9g4c71g8114g49a1d94a940b": "这里面可能有神器！！！！<br><font size='42'>立刻</font>打开它",
+    "ha3f8b2c1g4d5eg4a7bgb8c9gf1e2d3c4b5a6": "伤害",
+    "ha407da41gc23dg48d6g84e7gcf7d32870e47": "自定义屏幕侧边的角色头像界面及其状态栏。",
+    "ha948c2f6gc504g4317ga7f0g0afacddef535": "%s：蛇怪",
+    "hacb3ef1bg1d2ag4432g9a4fg060f794c0314": "战斗奖励",
+    "hace7c5feg45c7g4d47ga27cg3d18d2597ffc": "小首领",
+    "had871e76g2f2eg46eeg98cegf12bca05d7e3": "优化关键词颜色对比度",
+    "haf6a360fg632eg4da1g9b55g2ab6ca582059": "爆裂攻击触发器",
+    "hb33f449eg7c79g403aga592gab78dc3cd532": "提供已损失生命值恢复、伤害与抗性加成",
+    "hb7ca1bb4g9911g4d08gafabgdbc9f8762c5e": "%s：征服者",
+    "hb909e1ceg8636g48afg8672g2acc5a1ce44e": "施法后摇取消允许在技能效果生效后提前中断施法动画，从而加快战斗节奏。",
+    "hba96f941g3f15g4b61g8ff0gcfd688243b5d": "元素使变体",
+    "hbb7f4c8bgf1a1g4b2bg8e6fgc6e2e4e2d3e4": "%s反应动作剩余充能：%s",
+    "hbc1b3c20g0846g4f88g8856g59cad7d56b7d": "快速检视界面可查看角色的更多详细信息。将鼠标悬停在角色上并按下「快速检视」快捷键即可打开。",
+    "hbe7663beg1066g45bag9dbcg27bdf6d18421": "自定义提示框行为以及哪些物品显示场景提示标签。",
+    "hbfa93b2eg8fa6g4e2fgb241gc64e7c4708ec": "———— 筛选器 ————",
+    "hc1ee75b0gff4dg4dc5ga322g725a35121842": "结界触发器",
+    "hc3d4397fgb1ffg4cd2g8e3bg52b67ec37424": "必须先在设置菜单中启用「改进战斗日志」并重新读档，才能使用自定义筛选器。",
+    "hc4043848g4c14g42cfg9d89g3b7c21c98b28": "已消耗 %s 个神匠碎片提取符文。",
+    "hc494217ag176ag48d8g9e98g3032373a316d": "%s：奥术师",
+    "hc53e69e8ge732g435dg84dcgfb0541f33326": "全部拆解",
+    "hc608e22eg5881g4020ga070g8e820c8ea451": "%s：老虎",
+    "hcce330e6gf2b8g4c49gba57ge8a920543146": "中等奖励",
+    "hcd5b9f12gedb3g403bg8e7bge411ec7d5c70": "每层提供+5%暴击率",
+    "hcef1a00bg41a1g4afagade1gca98b9906f14": "%s：隼",
+    "hd0ca255cg4598g4a16g8a9ag89f96981f52f": "拆解",
+    "hd1aec727g0761g4a05g85c4gdbdb777fb7e6": "%s：蝎子",
+    "hd356a0ecg68aeg41e6g85deg6a4684a644da": "%s：天马",
+    "hd4768ef1g4729g4cd6gbcdag38396e85cff3": "自定义背包与物品栏界面。",
+    "hd606a082g2984g4b6bg976eg155d5613b92a": "%s：斧头",
+    "hd73c51b6g059cg41c3g8c07g891c74834f8c": "威仪变体",
+    "hd82e9005g842cg41daga3efgfc1f0e999e44": "神器",
+    "hd8528c79g1e8ag48f3g8241g38332e78cc95": "显示召唤物",
+    "he046b554gc9f0g467dg8496g161c51d24b5f": "战斗镜头",
+    "he37d0176g8178g468cga11fg746dc1937a81": "黄色",
+    "he60622c5g07adg4b95g9df4g673e55c5d33a": "—— 玩家状态 ——",
+    "he69bf5c8g91b4g4210gb48cg34e1824c00d1": "最高施加减速II",
+    "he7fe3b89g3a58g4478ga9b1g28be15da9498": "闪避一次攻击后触发",
+    "he8b4b102g4280g45c0g9ebag15c97ee8c6a3": "提取符文",
+    "hea58117dg1c87g4327g8141gca29322b66ab": "方形",
+    "heb1b963bg108fg4cf7ga4d0g8e3424fc3891": "查看技能提示时按住 Shift 键，可快速查阅对应学派等级与已解锁的秘源注能效果。",
+    "heb8e464cg6305g46aeg8fbag240af8560ebe": "松开左键，将此装备放入伟大锻炉。",
+    "heeee531cgacb1g4226g9d49g4f2d87eed723": "最高施加恐惧II",
+    "hefa60c94g6371g4fdag8becg8d5be01ab245": "%s 标签",
+    "hf09d887cgd6bbg43e9g9947g7bbbcb4f661f": "（共 %s 次命中）",
+    "hf1a464a4g4d51g4e6fg9af7g484197b1daf0": "拉近视角角度",
+    "hf23c6ab7gd9afg4086g9dc8g3f13c5ceb3b4": "右键点击装备并选择「拆解」，无需前往伟大锻炉即可快速拆解装备。",
+    "hf4fe45e4g3e55g48a3gb2acgd025803a0dfa": "掠夺者触发器",
+    "hf50fcf99gd7dag42b7g96d3gf212e81c8be5": "枯萎触发器",
+    "hf5330d15gde4bg4ae2g93f6g2bd57bc4cede": "施放大气学派或水占学派技能时触发",
+    "hf6eb07b9ga55cg4954g97c3gad49be926b0a": "%s：斧头",
+    "hfc2baeaeg3443g491cg97e4g895a23400f2d": "欢迎使用战斗日志。右键点击可打开筛选菜单。",
+    "hfd0211e7g675cg4c8ag91ebge0b25d23e97f": "角色获得「召唤塑骨摧毁者」技能",
+    "hfd888170g85c7g4345g9530g5b40bfad71f1": "施放神射学派或战场学派技能时触发"
+  },
+  "epip_string_keys": {
+    "AMER_UI_Greatforge_Title_PIP_Engrave": "h66c830b8geefbg42afgb501g0942d3a13036",
+    "AMER_UI_Greatforge_Desc_PIP_Engrave": "h3a1fa582g7217g4722gbcc5gc835c482d94a"
+  },
+  "core_osi_ui": {
+    "AMER_UI_Greatforge_Masterwork_LevelTooHigh": "将此词条强化为杰作至少需要装备等级 ",
+    "AMER_UI_Greatforge_Combine_ModLevelTooHigh": "融合此词条至少需要装备等级 ",
+    "AMER_UI_ModSettings_NPCStats_PageTitle": "敌人属性",
+    "AMER_UI_ModSettings_BossStats_PageTitle": "首领属性",
+    "AMER_UI_ModSettings_Global_PageTitle": "全局",
+    "AMER_UI_ModSettings_NPCSkills_PageTitle": "敌人技能",
+    "AMER_UI_ModSettings_Player_PageTitle": "玩家",
+    "AMER_UI_ModSettings_ORI_DifficultyPresets_PageTitle": "预设"
+  }
+}
