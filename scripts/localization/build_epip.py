@@ -155,6 +155,9 @@ def build(catalog_only=False):
         if previous != text:
             raise ValueError(f"Conflicting epip_core translation: {key}")
         tables[lsb_path][key] = (text, handle)
+    for handle, text in epip_core.get("epip_item_handles", {}).items():
+        if text:
+            localized[handle] = text
 
     # Collect upstream Core LSB handles for overridden keys (e.g. artifact power statuses & HEALING)
     core_handles = {}

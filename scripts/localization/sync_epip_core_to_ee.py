@@ -405,10 +405,12 @@ def main():
         localized[handle] = text
         epip_lsb_keys[key] = [handle, ""]
 
-    core_ui_handles = epip_core.get("core_ui_handles", {})
-    for handle, text in core_ui_handles.items():
-        if text:
-            localized[handle] = text
+    core_ui_handles = {}
+    for section in ("core_ui_handles", "rune_handles", "gem_handles", "artifact_desc_handles", "epip_item_handles"):
+        for handle, text in epip_core.get(section, {}).items():
+            if text:
+                core_ui_handles[handle] = text
+                localized[handle] = text
 
     new_xml = XML.Element("contentList")
     for handle, text in sorted(localized.items()):

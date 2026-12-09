@@ -1,187 +1,493 @@
 <?xml version='1.0' encoding='utf-8'?>
 <contentList>
   <content contentuid="ResStr_12b58cf">你的命</content>
+  <content contentuid="ResStr_1333ea1c">&lt;font size="19"&gt;「永恒复仇」&lt;/font&gt;</content>
+  <content contentuid="ResStr_141af41c">&lt;font size="19"&gt;「无论寒冬拥抱了谁，它的心都永不融化。」&lt;/font&gt;</content>
   <content contentuid="ResStr_145fbea9">神器符文：冰川</content>
+  <content contentuid="ResStr_1530a367">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「……从地狱的中心，我向你刺出利刃；为了仇恨，我向你吐出最后一口气。」&lt;/font&gt;</content>
   <content contentuid="ResStr_15ef8e39">你的惯</content>
   <content contentuid="ResStr_16b58f31">点击了解「瓦解」</content>
   <content contentuid="ResStr_17039db8">你的形</content>
   <content contentuid="ResStr_170e939">神器符文：丰饶</content>
   <content contentuid="ResStr_17ab2f93">神器符文：黄道十二宫</content>
+  <content contentuid="ResStr_18ad3ed0">&lt;font size="19"&gt;「德罗格在烈焰中起舞，命运亦向他展颜微笑。」&lt;/font&gt;</content>
   <content contentuid="ResStr_18c0bb40">神器符文：眩晕</content>
+  <content contentuid="ResStr_191446f">&lt;font size="19"&gt;「身处熔炉之中，谁还会抱怨寒冷？」&lt;/font&gt;</content>
   <content contentuid="ResStr_1951d1fc">伟大锻炉</content>
+  <content contentuid="ResStr_196e50b4">&lt;font size="19"&gt;「宁在地狱为王，不在天堂为奴。」&lt;br&gt;特别鸣谢 Pip 协助制作。&lt;/font&gt;</content>
   <content contentuid="ResStr_19a71704">神器符文：苦难</content>
   <content contentuid="ResStr_1a998512">神器符文：亡者的面孔</content>
+  <content contentuid="ResStr_1acbb834">巨型精钢符文</content>
+  <content contentuid="ResStr_1b52fd">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「比黑暗更古老，比时间更残酷。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_1b9e7006">&lt;font color="C80030"&gt;仅可镶嵌于项链。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「永恒之爱」&lt;/font&gt;</content>
+  <content contentuid="ResStr_1d18761c">&lt;font size="19"&gt;「苦修肉身，驾驭永恒。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_1d713e">&lt;font size="19"&gt;「死寂将万物牵引向有去无回的中心。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_1dfa34cd">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「死寂将万物牵引向有去无回的中心。」&lt;/font&gt;</content>
   <content contentuid="ResStr_1f4ac0a4">点击了解「枯萎」</content>
+  <content contentuid="ResStr_1f92209f">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「只需一次失手，鲜血便会染上瘟疫与寒冰。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_1fa8a310">&lt;font size="19"&gt;「如洪流般奔涌向前，冲垮一切堤岸，抹平一切海岸。」&lt;/font&gt;</content>
   <content contentuid="ResStr_20e047d0">点击了解「生命虚空」</content>
+  <content contentuid="ResStr_2115c8a4">&lt;font size="19"&gt;「无中不能生有，万物却终归于无。」&lt;/font&gt;</content>
   <content contentuid="ResStr_21c2b9cf">领取奖励</content>
+  <content contentuid="ResStr_21cc42c5">&lt;font color="C80030"&gt;仅可镶嵌于盾牌。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「让黑暗降临吧。我已准备就绪。」&lt;/font&gt;</content>
   <content contentuid="ResStr_227fa326">施加2回合减速II。施加2回合易碎。</content>
   <content contentuid="ResStr_23d2e438">点击了解「爆裂攻击」</content>
   <content contentuid="ResStr_257c6f8">神器符文：死灵法师法袍</content>
+  <content contentuid="ResStr_25af539c">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「移开你的视线。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_25f22963">小型花岗岩符文</content>
+  <content contentuid="ResStr_26c5606f">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「征服世间一切顽疾后，这位药剂大师转而倾尽才智，调制出连他自己也无法治愈的剧毒。」&lt;/font&gt;</content>
   <content contentuid="ResStr_275d195d">施加1回合加速。清除带电和烧焦。</content>
+  <content contentuid="ResStr_27a181b8">&lt;font size="19"&gt;「你的憎恨让我更强大。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_27c0d521">使用以消耗2块朦胧记忆，凝结为一件新神器。&lt;br&gt;&lt;br&gt;&lt;i&gt;里面似乎藏着什么，不是吗？&lt;/i&gt;</content>
+  <content contentuid="ResStr_27eee43d">&lt;font size="19"&gt;「卷了你的刀锋，碎了你的战斧。山岳永不动摇。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_280a9607">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「不浪费，便不匮乏。」&lt;/font&gt;</content>
   <content contentuid="ResStr_287dbc43">神器符文：流光丝绸</content>
+  <content contentuid="ResStr_2972335">&lt;font color="C80030"&gt;仅可镶嵌于戒指。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「……让大地生发万物……」&lt;/font&gt;</content>
   <content contentuid="ResStr_29a834ed">向右翻页</content>
+  <content contentuid="ResStr_2a05a0ac">&lt;font size="19"&gt;「暗影之海无法淹没光明。」&lt;/font&gt;</content>
   <content contentuid="ResStr_2a2575">神器符文：大角星</content>
+  <content contentuid="ResStr_2aa8331f">洞穿猎物，欺瞒猎手。</content>
   <content contentuid="ResStr_2c61c3fa">神器符文：棱镜屏障</content>
+  <content contentuid="ResStr_2ce96fce">中型蓝宝石符文</content>
+  <content contentuid="ResStr_3065fe75">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「无中不能生有，万物却终归于无。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_30c48108">中型玛瑙符文</content>
+  <content contentuid="ResStr_30cb1c2e">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「凛冬将至。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_30da9772">小型红宝石符文</content>
+  <content contentuid="ResStr_30e5f7ae">&lt;font size="19"&gt;「欲铸命运，世间再无铁料胜过鲜血所炼。」&lt;/font&gt;</content>
   <content contentuid="ResStr_3157f817">神器符文：贱民</content>
+  <content contentuid="ResStr_31cec777">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「丰足拥抱匮乏。」&lt;/font&gt;</content>
   <content contentuid="ResStr_31f38bc2">神器符文：金炉</content>
+  <content contentuid="ResStr_31f518d3">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「只要此柱屹立不倒，你的敌人必将覆灭。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_327637f">&lt;font size="19"&gt;「生命之泉中，流淌的唯有苦咸之水。」&lt;/font&gt;</content>
   <content contentuid="ResStr_329b1ce1">神器符文：铁处女</content>
   <content contentuid="ResStr_340d6649">神器符文：涅墨西斯</content>
   <content contentuid="ResStr_349a06b1">神器符文：荆棘光环</content>
   <content contentuid="ResStr_34e50062">施加2回合减速I。施加2回合钙化。</content>
+  <content contentuid="ResStr_35079609">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「卷了你的刀锋，碎了你的战斧。山岳永不动摇。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_36213f4">&lt;font size="19"&gt;「天怒之日已至，苍穹之钢前，无人得以屹立。」&lt;/font&gt;</content>
   <content contentuid="ResStr_363880f4">神器符文：窒息</content>
   <content contentuid="ResStr_36af237b">神器符文：德罗格的幸运</content>
+  <content contentuid="ResStr_36b871b">&lt;font size="19"&gt;「正义命中目标之迅捷，更胜离弦之箭。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_36bc1e79">&lt;font color="C80030"&gt;仅可镶嵌于戒指。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「克己苦肉，升华灵性。」&lt;/font&gt;</content>
   <content contentuid="ResStr_3793f8dd">神器符文：紧迫</content>
+  <content contentuid="ResStr_37c01a0f">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「……我是自己灵魂的主宰。」&lt;/font&gt;</content>
   <content contentuid="ResStr_3824c388">神器符文：温迪戈</content>
+  <content contentuid="ResStr_384c5a65">&lt;font size="19"&gt;「如大海般不朽而冷漠。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_38601b5e">小型虎眼石符文</content>
+  <content contentuid="ResStr_38e3b4b6">大型精铁符文</content>
+  <content contentuid="ResStr_39b6668d">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「如无必要，勿增实体——是时候削去几个了。」&lt;/font&gt;</content>
   <content contentuid="ResStr_3a30745e">施加2回合减速I。</content>
+  <content contentuid="ResStr_3ae06cf6">&lt;font size="19"&gt;「比黑暗更古老，比时间更残酷。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_3d3b4cc7">&lt;font size="19"&gt;「待到时机圆满。」&lt;/font&gt;</content>
   <content contentuid="ResStr_3e995d22">神器符文：缓滞权杖</content>
   <content contentuid="ResStr_3f76f874">神器符文：屠夫的信徒</content>
+  <content contentuid="ResStr_3f9463c7">大型黑曜石符文</content>
+  <content contentuid="ResStr_408f2082">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「你的憎恨让我更强大。」&lt;/font&gt;</content>
   <content contentuid="ResStr_40a6b454">神器符文：女巫之锤</content>
+  <content contentuid="ResStr_41f7d9aa">&lt;font size="19"&gt;「这笔账先记在你头上。」&lt;/font&gt;</content>
   <content contentuid="ResStr_4232f69c">点击了解「贪婪」</content>
+  <content contentuid="ResStr_42456ef5">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「织网者已去，罗网犹存。」&lt;/font&gt;</content>
   <content contentuid="ResStr_43133225">神器符文：蝗虫王冠</content>
   <content contentuid="ResStr_43b6df23">模组设置</content>
+  <content contentuid="ResStr_43c8463">中型青金石符文</content>
+  <content contentuid="ResStr_448d1a29">&lt;font size="19"&gt;「我的时刻到了。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_44ff9dc4">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「坚如金刚，柔若思绪。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_4554775d">&lt;font size="19"&gt;「就在你脱身的那一瞬，我已然降临。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_45ba5cca">&lt;font size="19"&gt;「人总要勇于尝试新鲜滋味。」&lt;/font&gt;</content>
   <content contentuid="ResStr_464512a5">神器符文：融合</content>
+  <content contentuid="ResStr_46c23e79">中型花岗岩符文</content>
   <content contentuid="ResStr_471fd8ba">神器符文：销魂</content>
+  <content contentuid="ResStr_4787528a">这种漆黑黏稠的液体倾倒时如丝线般舒展，触感冰凉丝滑，隐隐低鸣着原始潜能。
+此物质常用于驱动深渊导航。</content>
   <content contentuid="ResStr_49358f00">神器符文：动力</content>
+  <content contentuid="ResStr_498b1684">&lt;font size="19"&gt;「……从地狱的中心，我向你刺出利刃；为了仇恨，我向你吐出最后一口气。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_49d40723">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「永不知足的贪欲，终将滋长为疯狂。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_4a1fa06b">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「没有任何烈焰能焚尽这段记忆。」&lt;/font&gt;</content>
   <content contentuid="ResStr_4a204c58">神器符文：以太潮汐</content>
+  <content contentuid="ResStr_4a29dda3">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「身处熔炉之中，谁还会抱怨寒冷？」&lt;/font&gt;</content>
   <content contentuid="ResStr_4a3cadd8">点击了解「繁荣」</content>
+  <content contentuid="ResStr_4a6d366b">&lt;font size="19"&gt;「诸神的磨盘转得虽慢，却磨得极其精细。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_4a6d7d53">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「正义命中目标之迅捷，更胜离弦之箭。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_4a9a6146">&lt;font size="19"&gt;「……更卓绝的智识，更广博的胸襟，更专一的意志。」&lt;/font&gt;</content>
   <content contentuid="ResStr_4ab15a12">神器符文：山岳</content>
+  <content contentuid="ResStr_4ae050d0">大型花岗岩符文</content>
+  <content contentuid="ResStr_4c10ea54">小型蓝宝石符文</content>
   <content contentuid="ResStr_4d7582ef">神器符文：蝾螈</content>
   <content contentuid="ResStr_4d9c9c8c">施加治疗。清除脆弱和烧焦。</content>
+  <content contentuid="ResStr_4f66335c">中型黄玉符文</content>
+  <content contentuid="ResStr_4f71dbf9">&lt;font size="19"&gt;「翠步低语，绿刃饥渴；林间灾厄起，诸国皆为食。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_5044572f">巨型花岗岩符文</content>
+  <content contentuid="ResStr_50eaa667">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「适者生存。」&lt;/font&gt;</content>
   <content contentuid="ResStr_524cf5a4">需要具象点数</content>
   <content contentuid="ResStr_53b5c943">施加治疗和潮湿。清除脆弱。</content>
+  <content contentuid="ResStr_547ad208">&lt;font size="19"&gt;「一切如设计般运转。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_55598648">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「暴君除自己之外，唯一容得下的声音便是沉默。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_557bc407">大型精钢符文</content>
+  <content contentuid="ResStr_55a957f4">小型珍珠符文</content>
+  <content contentuid="ResStr_55f5ff95">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「配得上它的人以血肉换烈焰，而不信者只剩腐朽。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_563383f0">巨型陶土符文</content>
+  <content contentuid="ResStr_568df2bf">&lt;font size="19"&gt;「将珍贵之物藏于己身，否则终将失去。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_56a0eec4">巨型白银符文</content>
   <content contentuid="ResStr_5811f6da">神器符文：秘库</content>
+  <content contentuid="ResStr_59328189">大型孔雀石符文</content>
+  <content contentuid="ResStr_598d557">大型陶土符文</content>
   <content contentuid="ResStr_59d4d3cf">神器符文：热情</content>
   <content contentuid="ResStr_5cc54151">点击了解「适应」</content>
   <content contentuid="ResStr_5d70816c">神器符文：典范</content>
+  <content contentuid="ResStr_5d7aec6a">小型精钢符文</content>
+  <content contentuid="ResStr_5e2a3306">&lt;font size="19"&gt;「唯有最坚韧的脊梁，方能背负财富的重担而不弯折。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_5e35affa">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「……只要每月五百块，你想让我杀谁都行。不过记住一件事：杀你我可是分文不取、乐意至极。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_5e5e3151">超赞足球</content>
+  <content contentuid="ResStr_5f19f98d">&lt;font color="C80030"&gt;仅可镶嵌于戒指。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「肉身筑起圣殿，继而化作神明。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_600d59fd">因其与气流和箭矢的奇特亲和而深受弓箭手珍视。</content>
+  <content contentuid="ResStr_602d826d">&lt;font size="19"&gt;「无刃能斩灵魂之钢。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_6040f75d">&lt;font color="C80030"&gt;仅可镶嵌于盾牌。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「逝者已矣，铭记犹存。」&lt;/font&gt;</content>
   <content contentuid="ResStr_628a5b4f">点击了解「不屈」</content>
+  <content contentuid="ResStr_62c96d8c">&lt;font size="19"&gt;「凝神专注。」&lt;/font&gt;</content>
   <content contentuid="ResStr_63325313">神器符文：预言</content>
+  <content contentuid="ResStr_6384768d">大型白骨符文</content>
+  <content contentuid="ResStr_6393e98c">小型黄玉符文</content>
   <content contentuid="ResStr_63af04">点击查看此节点</content>
   <content contentuid="ResStr_64063ad9">神器符文：信念权杖</content>
   <content contentuid="ResStr_64948469">神器符文：幻景</content>
+  <content contentuid="ResStr_64a3e0e4">&lt;font size="19"&gt;「抛弃你的美梦吧，恐惧已降临。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_64bec747">&lt;font size="19"&gt;「没有任何烈焰能焚尽这段记忆。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_65a40a06">大型血石符文</content>
+  <content contentuid="ResStr_66d23c92">大型珍珠符文</content>
   <content contentuid="ResStr_66ec6a58">神器符文：巨人的颅骨</content>
+  <content contentuid="ResStr_671f7556">中型血石符文</content>
+  <content contentuid="ResStr_67996a17">&lt;font size="19"&gt;「待灰烬散尽，唯我独存。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_684e5801">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「世间没有任何瘟疫比绝望蔓延得更快。」&lt;/font&gt;</content>
   <content contentuid="ResStr_68b78ea0">神器符文：顶点</content>
+  <content contentuid="ResStr_693ea8ce">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「志念纯粹，身躯圆满。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_69ee3f10">&lt;font size="19"&gt;「……只要每月五百块，你想让我杀谁都行。不过记住一件事：杀你我可是分文不取、乐意至极。」&lt;/font&gt;</content>
   <content contentuid="ResStr_6a057236">神器符文：葬火</content>
+  <content contentuid="ResStr_6b307d41">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「直到所剩无几，你才明白自己究竟拥有多少可以失去。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_6bf8bbe1">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「翠步低语，绿刃饥渴；林间灾厄起，诸国皆为食。」&lt;/font&gt;</content>
   <content contentuid="ResStr_6d8d7ef7">施加2回合虚弱II和带电。</content>
+  <content contentuid="ResStr_6db03f8c">小型白骨符文</content>
+  <content contentuid="ResStr_6dbc69e8">巨型白骨符文</content>
+  <content contentuid="ResStr_6df24131">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「生命之泉中，流淌的唯有苦咸之水。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_6eff66d7">&lt;font color="C80030"&gt;仅可镶嵌于戒指。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「……伟人们啊，瞻仰我的功业，然后绝望吧！」&lt;/font&gt;</content>
+  <content contentuid="ResStr_6f2b049e">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「暗影之海无法淹没光明。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_6ff6bee0">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「以良善为代价换取伟大。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_706d4b72">身佩翡翠者在战场上鲜少失血过多。</content>
+  <content contentuid="ResStr_70ab69cf">世间鲜有材质如此乐于被磨出锋刃。</content>
+  <content contentuid="ResStr_7125bc32">大型翡翠符文</content>
   <content contentuid="ResStr_7127c9b5">点击了解「元素使」</content>
+  <content contentuid="ResStr_714cb4a4">&lt;font color="C80030"&gt;仅可镶嵌于项链。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「永恒庇护」&lt;/font&gt;</content>
   <content contentuid="ResStr_7169941d">点击了解「结界」</content>
   <content contentuid="ResStr_71e5c9a6">神器符文：饕餮</content>
   <content contentuid="ResStr_7248f4e8">神器符文：天使之蛋</content>
+  <content contentuid="ResStr_738878fe">大型青金石符文</content>
+  <content contentuid="ResStr_738c5190">朦胧记忆</content>
   <content contentuid="ResStr_7410a851">神器符文：寒冬之握</content>
   <content contentuid="ResStr_745f24ec">神器符文：奥卡姆</content>
+  <content contentuid="ResStr_74735392">&lt;font size="19"&gt;「逝者已矣，铭记犹存。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_74d09748">&lt;font color="C80030"&gt;仅可镶嵌于项链。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「德罗格在烈焰中起舞，命运亦向他展颜微笑。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_75397ba2">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「天怒之日已至，苍穹之钢前，无人得以屹立。」&lt;/font&gt;</content>
   <content contentuid="ResStr_755f1860">使用以将此物品转化为神器。&lt;br&gt;&lt;br&gt;完美的器物既无需双手操持，亦无需心智引领，它只须化作必然本身。</content>
+  <content contentuid="ResStr_757cfa19">&lt;font size="19"&gt;「志念纯粹，身躯圆满。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_760aec0d">&lt;font size="19"&gt;「以脊骨换取一道闪电。」&lt;/font&gt;</content>
   <content contentuid="ResStr_765a976e">神器符文：怨恨</content>
+  <content contentuid="ResStr_76719531">&lt;font size="19"&gt;「……让大地生发万物……」&lt;/font&gt;</content>
+  <content contentuid="ResStr_7681b81b">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「一段恢弘宿命的记忆。」&lt;/font&gt;</content>
   <content contentuid="ResStr_77ec0f31">神器符文：绝望</content>
+  <content contentuid="ResStr_7805dd2b">&lt;font size="19"&gt;「颅骨与顽石并无多大差别，不过石头聊起天来更讨喜些。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_784011">&lt;font size="19"&gt;「流沙将吞噬你。」&lt;/font&gt;</content>
   <content contentuid="ResStr_78b7961d">神器符文：上古之甲</content>
+  <content contentuid="ResStr_78de9ba9">&lt;font size="19"&gt;「让黑暗降临吧。我已准备就绪。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_7aa5e132">&lt;font size="19"&gt;「……我是自己灵魂的主宰。」&lt;/font&gt;</content>
   <content contentuid="ResStr_7af360a4">点击了解「秘术师」</content>
+  <content contentuid="ResStr_7b479e1">中型精铁符文</content>
+  <content contentuid="ResStr_7c41b491">&lt;font size="19"&gt;「看哪，那白马骑士头戴疫冠，不费一兵一刃，便能斩落诸王。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_7c88526e">大型黄金符文</content>
   <content contentuid="ResStr_7ca1147d">施加1回合恢复。清除中毒和酸蚀。</content>
   <content contentuid="ResStr_7ca146b7">神器符文：坚石</content>
   <content contentuid="ResStr_7d6ff1ab">你的熵</content>
   <content contentuid="ResStr_7d721e59">神器符文：黑曜烙印</content>
   <content contentuid="ResStr_7d9f93f3">神器符文：蛰伏</content>
+  <content contentuid="ResStr_7dc9780a">&lt;font size="19"&gt;「你的血肉正在排斥你。」&lt;/font&gt;</content>
   <content contentuid="ResStr_7dcca5bb">神器符文：风暴之眼</content>
+  <content contentuid="ResStr_7e74d191">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「……这里的人很尊重个人隐私，尤其是腰缠万贯之人。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_7ea30050">&lt;font size="19"&gt;「配得上它的人以血肉换烈焰，而不信者只剩腐朽。」&lt;/font&gt;</content>
   <content contentuid="ResStr_7ed016e7">神器符文：渴望</content>
   <content contentuid="ResStr_7f591bfe">神器符文：梦魇</content>
+  <content contentuid="ResStr_7fa0227b">&lt;font size="19"&gt;「万物归一。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_80f9eeb8">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「理性的迷雾遮不住虔诚的双眼。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_81350628">&lt;font size="19"&gt;「唯有历经时间，方能征服时间。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_8191f004">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「莫名获得生命后，泥偶将惊愕化作怒火，先焚向造物主，继而毁灭自身。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_81ce73ce">&lt;font size="19"&gt;「一段恢弘宿命的记忆。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_828a3b2c">中型白银符文</content>
+  <content contentuid="ResStr_843e2327">&lt;font size="19"&gt;「理性的迷雾遮不住虔诚的双眼。」&lt;/font&gt;</content>
   <content contentuid="ResStr_87759a8">施加1回合魔盔甲。清除带电和钙化。</content>
   <content contentuid="ResStr_87fef64c">施加潮湿。</content>
   <content contentuid="ResStr_8884060d">施加2回合脆弱III。</content>
+  <content contentuid="ResStr_8895450">大型黄玉符文</content>
   <content contentuid="ResStr_89439f4b">神器符文：深渊</content>
   <content contentuid="ResStr_89474c57">神器符文：远征</content>
+  <content contentuid="ResStr_894f1e9d">&lt;font size="19"&gt;「萨费尔的珍宝。」&lt;/font&gt;</content>
   <content contentuid="ResStr_8a17e285">施加2回合烧焦，但可能不会导致烧焦引爆。</content>
   <content contentuid="ResStr_8abfb019">神器符文：猩红收割</content>
+  <content contentuid="ResStr_8b26833c">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「我无名无姓；我从未在此。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_8b28578c">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「以脊骨换取一道闪电。」&lt;/font&gt;</content>
   <content contentuid="ResStr_8b328d33">点击了解「天界使」</content>
+  <content contentuid="ResStr_8b8e47db">如孕育它的大地般沉静坚忍；它比你和你的敌人都更长久。</content>
+  <content contentuid="ResStr_8baef956">&lt;font size="19"&gt;「寒冬从不匆忙。」&lt;/font&gt;</content>
   <content contentuid="ResStr_8c56d7d5">点击了解「烈性护甲」</content>
+  <content contentuid="ResStr_8ca95f0d">巨型血石符文</content>
+  <content contentuid="ResStr_8dc2d03a">小型精铁符文</content>
+  <content contentuid="ResStr_8dc3f6a0">中型黄金符文</content>
+  <content contentuid="ResStr_8e9c313">分裂箭技能书</content>
   <content contentuid="ResStr_912f0dbe">点击了解「威仪」</content>
   <content contentuid="ResStr_915cbb6">向左翻页</content>
+  <content contentuid="ResStr_91637ff7">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「这笔账先记在你头上。」&lt;/font&gt;</content>
   <content contentuid="ResStr_91cabf0c">塑形武器</content>
+  <content contentuid="ResStr_9262a1af">小型青金石符文</content>
   <content contentuid="ResStr_93044be5">神器符文：虚无</content>
   <content contentuid="ResStr_93d55b0f">神器符文：美洲豹</content>
+  <content contentuid="ResStr_93d97834">&lt;font color="C80030"&gt;仅可镶嵌于盾牌。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「萨费尔的珍宝。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_943568bc">&lt;font size="19"&gt;「来自更文明纪元的典雅遗物。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_946e8187">决斗者之石，据说能赋予佩戴者行云流水般的身法。</content>
+  <content contentuid="ResStr_9510e0f6">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「幸运的家伙，丢掉的不过是钱袋里的金币。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_956cad05">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「无休无止，无所软弱，绝不宽恕，唯有复仇。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_959007fb">&lt;font size="19"&gt;「指引此手，剖开血肉，显露其中荣光。」&lt;/font&gt;</content>
   <content contentuid="ResStr_95c6e5ec">神器符文：势能</content>
   <content contentuid="ResStr_95de3562">将装备与此组合以显示锻造选项</content>
   <content contentuid="ResStr_9678cee5">施加1回合加速。</content>
+  <content contentuid="ResStr_97b2c3da">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「……更卓绝的智识，更广博的胸襟，更专一的意志。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_98cb809f">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「苦难铸就超脱。」&lt;/font&gt;</content>
   <content contentuid="ResStr_9979b731">神器符文：苍天法衣</content>
   <content contentuid="ResStr_9993b7ad">神器符文：摇曳之刃</content>
+  <content contentuid="ResStr_99e9a70a">因能抑制并驱散魔法能量而闻名于奥术师之间。</content>
   <content contentuid="ResStr_9a055cba">你的力</content>
+  <content contentuid="ResStr_9a4a451b">巨型蓝宝石符文</content>
+  <content contentuid="ResStr_9a8bccd7">&lt;font size="19"&gt;「群星恒常微笑。」&lt;/font&gt;</content>
   <content contentuid="ResStr_9b6f7aee">神器符文：审判</content>
+  <content contentuid="ResStr_9ce03a17">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「你的血肉正在排斥你。」&lt;/font&gt;</content>
   <content contentuid="ResStr_9cf7a0df">神器符文：践踏</content>
+  <content contentuid="ResStr_9d257d06">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「如宿命般恒常不移。」&lt;/font&gt;</content>
   <content contentuid="ResStr_9da7c9b3">神器符文：赏金猎人</content>
   <content contentuid="ResStr_9df4cfb8">神器符文：异常</content>
   <content contentuid="ResStr_9e56effe">点击了解「仁慈」</content>
+  <content contentuid="ResStr_9ea5eb99">&lt;font size="19"&gt;「苦难铸就超脱。」&lt;/font&gt;</content>
   <content contentuid="ResStr_9f376934">神器符文：号令权杖</content>
+  <content contentuid="ResStr_9f51f6ab">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「我的时刻到了。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_9f9eaeec">&lt;font size="19"&gt;「直到所剩无几，你才明白自己究竟拥有多少可以失去。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a01bb480">&lt;font size="19"&gt;「无休无止，无所软弱，绝不宽恕，唯有复仇。」&lt;/font&gt;</content>
   <content contentuid="ResStr_a048d345">神器符文：饥荒</content>
+  <content contentuid="ResStr_a1199588">中型祖母绿符文</content>
+  <content contentuid="ResStr_a13f251d">&lt;font size="19"&gt;「宁静之魂，收割凡尘。」&lt;br&gt;特别鸣谢 Derpy Moa 协助制作。&lt;/font&gt;</content>
+  <content contentuid="ResStr_a1b58fba">&lt;font size="19"&gt;「不浪费，便不匮乏。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a285f1b7">中型黑曜石符文</content>
+  <content contentuid="ResStr_a347108">&lt;font size="19"&gt;「幸运的家伙，丢掉的不过是钱袋里的金币。」&lt;/font&gt;</content>
   <content contentuid="ResStr_a3c08a56">神器符文：疾风迅击</content>
   <content contentuid="ResStr_a473001">施加2回合虚弱II和带电。</content>
   <content contentuid="ResStr_a47e903">神器符文：屠夫的意志</content>
+  <content contentuid="ResStr_a4a36d20">追忆</content>
+  <content contentuid="ResStr_a54effca">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「苦修肉身，驾驭永恒。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a58a345a">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「来自更文明纪元的典雅遗物。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a59ef2b2">&lt;font size="19"&gt;「泥偶一时忘了本分，妄想直立行走；就让此物替它记起自己的归宿。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a65f6f6f">大型红宝石符文</content>
   <content contentuid="ResStr_a6795ec5">神匠碎片</content>
   <content contentuid="ResStr_a6e737da">施加2回合带电。</content>
+  <content contentuid="ResStr_a7063ee5">&lt;font size="19"&gt;「我无名无姓；我从未在此。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a72c00b8">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「女巫之锤，审判庭之铁拳。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a7795b12">中型珍珠符文</content>
   <content contentuid="ResStr_a7854957">神器符文：地狱契约</content>
+  <content contentuid="ResStr_a8ac4a73">&lt;font size="19"&gt;「我将让你在一把尘土中看见恐惧。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a98c72a1">&lt;font size="19"&gt;「求你遮蔽我们，躲避那坐宝座者的面容。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_a9c4bc63">&lt;font size="19"&gt;「永恒之饥」&lt;/font&gt;</content>
   <content contentuid="ResStr_a9e6275a">神器符文：瘟疫</content>
   <content contentuid="ResStr_abf4ca35">神器符文：施舍</content>
+  <content contentuid="ResStr_aca405dc">巨型黄玉符文</content>
   <content contentuid="ResStr_ad0c9306">神器符文：格拉姆，哀叹之剑</content>
+  <content contentuid="ResStr_ada0ff27">&lt;font size="19"&gt;「……这里的人很尊重个人隐私，尤其是腰缠万贯之人。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_ada6ca26">中型虎眼石符文</content>
   <content contentuid="ResStr_ae42d969">神器符文：利维坦</content>
+  <content contentuid="ResStr_aec07f2">&lt;font size="19"&gt;「女巫之锤，审判庭之铁拳。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_aee0b7a1">&lt;font size="19"&gt;「比希望更耀眼，比败亡更迅疾。」&lt;/font&gt;</content>
   <content contentuid="ResStr_af8c9938">点击了解「纯净」</content>
+  <content contentuid="ResStr_afd3bd2e">小型陶土符文</content>
+  <content contentuid="ResStr_b0237449">巨型黄金符文</content>
+  <content contentuid="ResStr_b1cb6c66">&lt;font color="C80030"&gt;仅可镶嵌于项链。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「永恒复仇」&lt;/font&gt;</content>
   <content contentuid="ResStr_b20b89fd">神器符文：缺席</content>
+  <content contentuid="ResStr_b2598a3b">&lt;font size="19"&gt;「丰足拥抱匮乏。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_b442f810">&lt;font size="19"&gt;「永恒之爱」&lt;/font&gt;</content>
   <content contentuid="ResStr_b466e94d">神器符文：日蚀</content>
   <content contentuid="ResStr_b49f1be0">飞升点数</content>
+  <content contentuid="ResStr_b5948b8e">&lt;font size="19"&gt;「看哪，那黑马骑士手持天平，裁决谁当受苦，谁当丰饶。」&lt;/font&gt;</content>
   <content contentuid="ResStr_b5a0400">施加2回合减速II。</content>
   <content contentuid="ResStr_b6853094">神器符文：奉献</content>
   <content contentuid="ResStr_b79404e5">神器符文：坩埚</content>
+  <content contentuid="ResStr_b7a2d87d">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「如大海般不朽而冷漠。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_b7db3f58">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「宁静之魂，收割凡尘。」&lt;br&gt;特别鸣谢 Derpy Moa 协助制作。&lt;/font&gt;</content>
+  <content contentuid="ResStr_b8567a21">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「比希望更耀眼，比败亡更迅疾。」&lt;/font&gt;</content>
   <content contentuid="ResStr_b87f732d">施加潮湿和2回合脆弱III。</content>
+  <content contentuid="ResStr_b93f2ff1">&lt;font color="C80030"&gt;仅可镶嵌于戒指。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「仅容一人。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_b9cf4458">&lt;font size="19"&gt;「暴君除自己之外，唯一容得下的声音便是沉默。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_ba6966b7">小型祖母绿符文</content>
+  <content contentuid="ResStr_baae6c88">&lt;font color="C80030"&gt;仅可镶嵌于盾牌。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「无刃能斩灵魂之钢。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_bb04fb39">巨型虎眼石符文</content>
   <content contentuid="ResStr_bb9095a3">神器符文：支配</content>
+  <content contentuid="ResStr_bbccb461">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「流沙将吞噬你。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_bc65c6d1">小型翡翠符文</content>
+  <content contentuid="ResStr_bc6c54ba">&lt;font size="19"&gt;「不可阻挡的灵魂暗流，席卷奔向吞噬一切之海。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_bc77947e">&lt;font size="19"&gt;「优雅的杀手：迅捷、无情、致命之美。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_bcb7820b">小型黄金符文</content>
+  <content contentuid="ResStr_bcdcd5c8">&lt;font size="19"&gt;「织网者已去，罗网犹存。」&lt;/font&gt;</content>
   <content contentuid="ResStr_bcf9acca">施加2回合脆弱III。</content>
+  <content contentuid="ResStr_bd708c04">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「愿明月因鲜血而绯红。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_bd731841">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「群星恒常微笑。」&lt;/font&gt;</content>
   <content contentuid="ResStr_be67df0d">点击了解「匮乏」</content>
   <content contentuid="ResStr_bef42b9d">点击了解「百夫长」</content>
   <content contentuid="ResStr_bfbfc480">神器符文：血炉</content>
   <content contentuid="ResStr_bfdfe5bb">神器符文：六翼天使</content>
+  <content contentuid="ResStr_bfe84293">巨型黑曜石符文</content>
   <content contentuid="ResStr_bff140b0">神器符文：衔尾蛇</content>
+  <content contentuid="ResStr_c12ae72f">&lt;font color="C80030"&gt;仅可镶嵌于戒指。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「唯有历经时间，方能征服时间。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_c15d01be">巨型孔雀石符文</content>
+  <content contentuid="ResStr_c17df0eb">&lt;font size="19"&gt;「肉身筑起圣殿，继而化作神明。」&lt;/font&gt;</content>
   <content contentuid="ResStr_c1f14b68">神器符文：麻风病人</content>
+  <content contentuid="ResStr_c1f70e0e">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「求你遮蔽我们，躲避那坐宝座者的面容。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_c223a83">&lt;font size="19"&gt;「只要此柱屹立不倒，你的敌人必将覆灭。」&lt;/font&gt;</content>
   <content contentuid="ResStr_c24528c5">神器符文：光之尖塔</content>
+  <content contentuid="ResStr_c249e618">巨型红宝石符文</content>
   <content contentuid="ResStr_c32e2e75">神器符文：食人者</content>
   <content contentuid="ResStr_c3866f1e">神器符文：药剂师的诡计</content>
+  <content contentuid="ResStr_c46ef112">&lt;font size="19"&gt;「仅容一人。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_c4df9c60">小型玛瑙符文</content>
+  <content contentuid="ResStr_c57c2450">&lt;font size="19"&gt;「运动中的物体会一直保持运动——直到挨了这玩意儿一箭。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_c58abc57">游玩</content>
+  <content contentuid="ResStr_c5c84c28">小型白银符文</content>
+  <content contentuid="ResStr_c69c42ee">大型蓝宝石符文</content>
+  <content contentuid="ResStr_c7c65d05">&lt;font size="19"&gt;「移开你的视线。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_c7d311ec">&lt;font size="19"&gt;「只需一次失手，鲜血便会染上瘟疫与寒冰。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_c7ebf998">&lt;font size="19"&gt;「凛冬将至。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_c7ed68a3">小型黑曜石符文</content>
+  <content contentuid="ResStr_c7f97355">&lt;font size="19"&gt;「世间没有任何瘟疫比绝望蔓延得更快。」&lt;/font&gt;</content>
   <content contentuid="ResStr_c8959e83">神器符文：幽冥</content>
+  <content contentuid="ResStr_c8f5750a">巨型精铁符文</content>
   <content contentuid="ResStr_c92565ff">冥想自身（飞升）</content>
+  <content contentuid="ResStr_ca59c06a">&lt;font size="19"&gt;「省了戒尺，宠坏孩子。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_caf6c5e9">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「吞噬一切，征服一切。」&lt;/font&gt;</content>
   <content contentuid="ResStr_cc473c2f">你在此处已投入的点数。</content>
+  <content contentuid="ResStr_cca31e10">&lt;font size="19"&gt;「征服世间一切顽疾后，这位药剂大师转而倾尽才智，调制出连他自己也无法治愈的剧毒。」&lt;/font&gt;</content>
   <content contentuid="ResStr_cd5be77d">转化为神器</content>
+  <content contentuid="ResStr_cdc9aa89">大型虎眼石符文</content>
+  <content contentuid="ResStr_ce2685e4">&lt;font size="19"&gt;「迈出家门，本就是桩危险的行当。」&lt;/font&gt;</content>
   <content contentuid="ResStr_cf1bae36">点击了解「缓滞」</content>
+  <content contentuid="ResStr_cf218418">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「抛弃你的美梦吧，恐惧已降临。」&lt;/font&gt;</content>
   <content contentuid="ResStr_cf9cd06d">杰作强化所需的神匠碎片。</content>
+  <content contentuid="ResStr_cfa4d191">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「泥偶一时忘了本分，妄想直立行走；就让此物替它记起自己的归宿。」&lt;/font&gt;</content>
   <content contentuid="ResStr_d0acefef">点击了解「掠夺者」</content>
+  <content contentuid="ResStr_d0ec09a9">小型血石符文</content>
+  <content contentuid="ResStr_d221538b">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「优雅的杀手：迅捷、无情、致命之美。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_d27091f5">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「溅落的第一滴血总令人惊愕，可随后便会食髓知味，甚至纳闷从前怎能缺了它。」&lt;/font&gt;</content>
   <content contentuid="ResStr_d3842c3b">难度加成</content>
+  <content contentuid="ResStr_d38e4de8">巨型玛瑙符文</content>
+  <content contentuid="ResStr_d446699">大型白银符文</content>
+  <content contentuid="ResStr_d455c010">&lt;font size="19"&gt;「适者生存。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_d4bb996c">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「省了戒尺，宠坏孩子。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_d4e0003">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「无论寒冬拥抱了谁，它的心都永不融化。」&lt;/font&gt;</content>
   <content contentuid="ResStr_d5c075de">神器符文：色欲</content>
+  <content contentuid="ResStr_d5fa1832">在它如镜的表面中，你只能看见最不堪的自己。</content>
+  <content contentuid="ResStr_d67d5a4">巨型青金石符文</content>
   <content contentuid="ResStr_d69605d1">点击查看更多</content>
+  <content contentuid="ResStr_d6ac87ce">佩戴它的人无需畏惧剧毒或阴毒侵蚀。</content>
+  <content contentuid="ResStr_d74eee5e">大型祖母绿符文</content>
   <content contentuid="ResStr_d7c1791a">施加2回合恐惧I和烧焦。</content>
+  <content contentuid="ResStr_d7da77be">神器符文：神祇偶像</content>
+  <content contentuid="ResStr_d91560d9">中型红宝石符文</content>
+  <content contentuid="ResStr_d96c6600">&lt;font size="19"&gt;「莫名获得生命后，泥偶将惊愕化作怒火，先焚向造物主，继而毁灭自身。」&lt;/font&gt;</content>
   <content contentuid="ResStr_da09b6fe">重置所有飞升点数</content>
+  <content contentuid="ResStr_da3f719c">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「诸神的磨盘转得虽慢，却磨得极其精细。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_dac8d1b3">中型精钢符文</content>
   <content contentuid="ResStr_dade38f">神器符文：幽灵</content>
   <content contentuid="ResStr_db47250d">神器符文：猩红祷言</content>
   <content contentuid="ResStr_db556db">50%概率施加1回合冰霜护甲。清除烧焦。</content>
+  <content contentuid="ResStr_dc692ee2">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「万物归一。」&lt;/font&gt;</content>
   <content contentuid="ResStr_dc6af606">神器符文：攀丝</content>
+  <content contentuid="ResStr_dd1a994f">&lt;font size="19"&gt;「溅落的第一滴血总令人惊愕，可随后便会食髓知味，甚至纳闷从前怎能缺了它。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_dd73055d">&lt;font size="19"&gt;「永不知足的贪欲，终将滋长为疯狂。」&lt;/font&gt;</content>
   <content contentuid="ResStr_ddc310be">虚空碎片</content>
   <content contentuid="ResStr_ddd3e80">神器符文：恐惧</content>
+  <content contentuid="ResStr_dec93db8">&lt;font size="19"&gt;「以良善为代价换取伟大。」&lt;/font&gt;</content>
   <content contentuid="ResStr_df2aa06a">冥想装备（伟大锻炉）</content>
+  <content contentuid="ResStr_df3e6557">小型孔雀石符文</content>
+  <content contentuid="ResStr_df5602f1">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「颅骨与顽石并无多大差别，不过石头聊起天来更讨喜些。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_dfbbc0d">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「运动中的物体会一直保持运动——直到挨了这玩意儿一箭。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_e0726e2a">&lt;font color="C80030"&gt;仅可镶嵌于项链。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「将珍贵之物藏于己身，否则终将失去。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_e19662a9">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「待到时机圆满。」&lt;/font&gt;</content>
   <content contentuid="ResStr_e1fb58ab">神器符文：方尖碑</content>
   <content contentuid="ResStr_e2afd0b1">神器符文：神速</content>
+  <content contentuid="ResStr_e3df2517">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「寒冬从不匆忙。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_e4ac6093">&lt;font size="19"&gt;「契约已成。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_e5c081fa">中型白骨符文</content>
   <content contentuid="ResStr_e5f17ef3">神器符文：腐朽之拳</content>
   <content contentuid="ResStr_e71c8e21">此处已分配节点</content>
   <content contentuid="ResStr_e7554c3d">神器符文：冻土</content>
+  <content contentuid="ResStr_e79c8bb8">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「看哪，那黑马骑士手持天平，裁决谁当受苦，谁当丰饶。」&lt;/font&gt;</content>
   <content contentuid="ResStr_e7bb1b08">神器符文：永生壁垒</content>
+  <content contentuid="ResStr_e7ef5f51">切勿与「神界之球」混淆——后者固然史诗，却称不上超赞。</content>
   <content contentuid="ResStr_e7f67e20">神器符文：野蛮人</content>
+  <content contentuid="ResStr_e84db3b5">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「凝神专注。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_e85bee68">&lt;font color="C80030"&gt;仅可镶嵌于盾牌。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「契约已成。」&lt;/font&gt;</content>
   <content contentuid="ResStr_e8834a79">点击查看内部节点。</content>
+  <content contentuid="ResStr_e8a974b2">巨型祖母绿符文</content>
   <content contentuid="ResStr_e9813ba7">神器符文：简朴</content>
+  <content contentuid="ResStr_e9c5c9a2">&lt;font size="19"&gt;「……伟人们啊，瞻仰我的功业，然后绝望吧！」&lt;/font&gt;</content>
+  <content contentuid="ResStr_ea91a42c">&lt;font size="19"&gt;「如宿命般恒常不移。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_eb3667b2">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「唯有最坚韧的脊梁，方能背负财富的重担而不弯折。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_eb92fb05">&lt;font size="19"&gt;「永恒庇护」&lt;/font&gt;</content>
+  <content contentuid="ResStr_ec65b120">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「人总要勇于尝试新鲜滋味。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_ecb64b9a">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「死亡的熔炉百般淬炼，直至只余炽白之魂。」&lt;/font&gt;</content>
   <content contentuid="ResStr_ecb8b232">点击放入要锻造的装备</content>
   <content contentuid="ResStr_ecbd62f6">施加1回合治疗和神圣火。</content>
+  <content contentuid="ResStr_ecd8176f">中型孔雀石符文</content>
   <content contentuid="ResStr_ecf2e1">神器符文：漩涡</content>
+  <content contentuid="ResStr_ed8008e5">&lt;font size="19"&gt;「吞噬一切，征服一切。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_edcf6cee">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「迈出家门，本就是桩危险的行当。」&lt;/font&gt;</content>
   <content contentuid="ResStr_eea9fe4f">可以像符文一样镶在装备上，或者用作制作材料。可以在战斗外消耗来获得1秘源，或者在战斗中延长1回合秘源再生。</content>
+  <content contentuid="ResStr_f03c4272">&lt;font size="19"&gt;「愿明月因鲜血而绯红。」&lt;/font&gt;</content>
   <content contentuid="ResStr_f0abbf81">神器符文：傀儡</content>
+  <content contentuid="ResStr_f1f75395">&lt;font color="C80030"&gt;仅可镶嵌于靴子。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「如洪流般奔涌向前，冲垮一切堤岸，抹平一切海岸。」&lt;/font&gt;</content>
   <content contentuid="ResStr_f2062ae">立即复活持有者到45%生命值。一个角色一场战斗中只能被这个物品复活一次。</content>
   <content contentuid="ResStr_f249367b">神器符文：激变</content>
+  <content contentuid="ResStr_f249fc60">巨型珍珠符文</content>
+  <content contentuid="ResStr_f24ac43e">&lt;font size="19"&gt;「克己苦肉，升华灵性。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_f364bc77">&lt;font color="C80030"&gt;仅可镶嵌于戒指。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「我将让你在一把尘土中看见恐惧。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_f3a59758">&lt;font size="19"&gt;「坚如金刚，柔若思绪。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_f48d0bfc">巨型翡翠符文</content>
   <content contentuid="ResStr_f4940bad">神器符文：升华</content>
   <content contentuid="ResStr_f582be2a">黑色凝胶</content>
   <content contentuid="ResStr_f601186e">点击查看内部节点</content>
+  <content contentuid="ResStr_f65e81f8">中型翡翠符文</content>
+  <content contentuid="ResStr_f66dd365">塑骨摧毁者</content>
+  <content contentuid="ResStr_f74bfb06">&lt;font size="19"&gt;「死亡的熔炉百般淬炼，直至只余炽白之魂。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_f77c8da4">&lt;font size="19"&gt;「动手吧。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_f7d3f25a">大型玛瑙符文</content>
   <content contentuid="ResStr_f7e120d7">神器符文：幽冥火</content>
+  <content contentuid="ResStr_f7f74a42">&lt;font color="C80030"&gt;仅可镶嵌于手套。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「不可阻挡的灵魂暗流，席卷奔向吞噬一切之海。」&lt;/font&gt;</content>
   <content contentuid="ResStr_f82ba5f8">塑形护甲</content>
+  <content contentuid="ResStr_f82e5f90">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「欲铸命运，世间再无铁料胜过鲜血所炼。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_f86da9d2">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「就在你脱身的那一瞬，我已然降临。」&lt;/font&gt;</content>
   <content contentuid="ResStr_f8ed4d10">可以被带电或冻结。施加潮湿。</content>
   <content contentuid="ResStr_f91b0b9a">神器符文：野葛</content>
   <content contentuid="ResStr_fb379d62">50%概率施加2回合减速II。</content>
+  <content contentuid="ResStr_fb486018">&lt;font size="19"&gt;「如无必要，勿增实体——是时候削去几个了。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_fb5719c">&lt;font color="C80030"&gt;仅可镶嵌于头盔。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「宁在地狱为王，不在天堂为奴。」&lt;br&gt;特别鸣谢 Pip 协助制作。&lt;/font&gt;</content>
   <content contentuid="ResStr_fbf36163">神器符文：宁静</content>
   <content contentuid="ResStr_fc49b6e4">塑形技能书</content>
+  <content contentuid="ResStr_fc765384">征服者的饰物；此石渴求鲜血。</content>
+  <content contentuid="ResStr_fc788fd5">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「指引此手，剖开血肉，显露其中荣光。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_fcae594a">&lt;font color="C80030"&gt;仅可镶嵌于胸甲。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「动手吧。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_fcbf508">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「待灰烬散尽，唯我独存。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_fd2a56e7">&lt;font color="C80030"&gt;仅可镶嵌于武器。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「看哪，那白马骑士头戴疫冠，不费一兵一刃，便能斩落诸王。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_fdb76b42">&lt;font color="C80030"&gt;仅可镶嵌于项链。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「一切如设计般运转。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_fede6ece">&lt;font color="C80030"&gt;仅可镶嵌于项链。&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font size="19"&gt;「永恒之饥」&lt;/font&gt;</content>
+  <content contentuid="ResStr_ffb459f3">&lt;font size="19"&gt;「我所创造的名为『想象』的力量，正是我赐予你们一族的神祇偶像。」&lt;/font&gt;</content>
+  <content contentuid="ResStr_ffcb306e">中型陶土符文</content>
   <content contentuid="h0000523bga97dg46dcgb6aagcbfa0cbc361c">数据调整</content>
   <content contentuid="h000b1058g188ag4ee1gaaa0gd184b8db9838">&lt;font color="ebc808" size="20"&gt;快速秘源注能&lt;/font&gt;</content>
   <content contentuid="h0011fe13g2885g47c9ga4bfgad4f690d6db1">赤火</content>
